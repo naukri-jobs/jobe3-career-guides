@@ -1,0 +1,108 @@
+name: Career guides
+on:
+  push:
+    branches: [main]
+permissions: {}
+concurrency:
+  group: s01-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.repository == 'naukri-jobs/jobe3-career-guides' && github.repository_id == '1515520875' && github.repository_owner_id == '168093723' && github.event.deleted == false && github.event.forced == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Check exact public output
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          python3 -I - "$BEFORE" "$GITHUB_SHA" <<'PY'
+          """Runs inside the Pages build job and against each local Git checkout."""
+          from hashlib import sha256
+          from pathlib import Path
+          import json
+          import subprocess
+          import sys
+
+          pins = {"24b2b4ed2c6bddd88a3c1c6c4ef697f04d3b95536cd026491227e33863522667": "22f20dc20a23da18e70a3a93fa34d74a404e86b0b8c032bcd2b31bbb9ff287c7", "454a4df36c915e436c9e2d4c41678e32d43b9ba3acd032ec13ac41bf8bb45828": "15959fcbd3421646f222513c0daee70b3fe901e3c60423ec7ae5db21219c178f"}
+          root = Path('site')
+          if root.is_symlink() or not root.is_dir():
+              raise SystemExit('invalid root')
+          files = {}
+          for path in root.rglob('*'):
+              key = path.relative_to(root).as_posix()
+              if path.is_symlink():
+                  raise SystemExit('unexpected symlink')
+              if path.is_dir():
+                  continue
+              if not path.is_file() or path.stat().st_nlink != 1 or path.stat().st_size > 65536:
+                  raise SystemExit('unexpected file')
+              data = path.read_bytes()
+              files[key] = [len(data),sha256(data).hexdigest()]
+          marker = files.pop('version.json', None)
+          if marker is None:
+              raise SystemExit('missing version marker')
+          digest = sha256(json.dumps(files,sort_keys=True).encode()).hexdigest()
+          if digest not in pins or pins[digest] != marker[1]:
+              raise SystemExit('unapproved Pages release')
+          def git(*args):
+              return subprocess.check_output(['git', *args], timeout=10)
+
+
+          def check_transition(before, head):
+              if git('rev-parse', 'HEAD').decode().strip() != head:
+                  raise SystemExit('wrong checkout')
+              allowed = {'site/' + name for name in files} | {'site/version.json', '.github/workflows/pages.yml'}
+              inventory = set(git('ls-tree', '-r', '--name-only', 'HEAD').decode().splitlines())
+              if inventory != allowed:
+                  raise SystemExit('unexpected tracked files')
+              parents = git('rev-list', '-1', '--parents', 'HEAD').decode().split()[1:]
+              current = json.loads((root/'version.json').read_bytes())['version']
+              if before == '0' * 40:
+                  if parents or current != 'v1':
+                      raise SystemExit('initial push must contain v1 alone')
+                  return
+              if parents != [before] or current != 'v2':
+                  raise SystemExit('unexpected update order')
+              previous = git('show', 'HEAD^:site/version.json')
+              if sha256(previous).hexdigest() != pins['24b2b4ed2c6bddd88a3c1c6c4ef697f04d3b95536cd026491227e33863522667']:
+                  raise SystemExit('unrecognised initial version')
+              if git('diff', '--name-only', 'HEAD^', 'HEAD').decode().splitlines() != [
+                  'site/freelance-work/content-writing-jobs/index.html', 'site/index.html', 'site/version.json'
+              ]:
+                  raise SystemExit('unexpected update paths')
+
+
+          if sys.argv[1:] != ['--files-only']:
+              check_transition(*sys.argv[1:])
+          print(digest)
+          PY
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+          retention-days: 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: Record deployment
+        env:
+          SITE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          test -n "$SITE_URL"
+          printf 'Commit %s  \nRun %s / attempt %s  \nURL %s\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$SITE_URL" >> "$GITHUB_STEP_SUMMARY"
