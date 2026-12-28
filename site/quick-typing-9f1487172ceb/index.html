@@ -168,7 +168,7 @@ window.createJobeApi = function ({base, timeout, enabled}) {
         launch.hidden = true;
         launch.disabled = true;
         record('click');
-        status('loading','Loading the exercise...');
+        status('loading','Loading the exercise. This temporary connection can take up to two minutes.');
         measured = viewed = ready = false;
         frame = document.createElement('iframe');
         frame.inert = true;
@@ -181,7 +181,7 @@ window.createJobeApi = function ({base, timeout, enabled}) {
             frame.contentWindow.postMessage('jobe3:measure:1', main);
             frame.contentWindow.postMessage('jobe3:challenge-check:1', main);
         };
-        watchdog = setTimeout(failed,45000);
+        watchdog = setTimeout(failed,150000);
         get('stage').replaceChildren(frame);
     };
     if(Date.now() < Date.parse('2026-12-28T20:12:00Z')) connect(); else status('expired','Practice session has ended.');
