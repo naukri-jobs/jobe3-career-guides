@@ -23,13 +23,64 @@ jobs:
           BEFORE: ${{ github.event.before }}
         run: |
           python3 -I - "$BEFORE" "$GITHUB_SHA" <<'PY'
-          import hashlib, pathlib, subprocess, sys
-          def git(*a): return subprocess.check_output(['git',*a]).decode().strip()
-          if sys.argv[1]!='42e841c9f698e031f3239ea882a226dcfabfb2de' or git('rev-list','--parents','-n','1','HEAD').split()!=[sys.argv[2],sys.argv[1]]: raise SystemExit('parent mismatch')
-          manifest={'site/404.html': '823e7c0fbfb5e618bc4c1f6344baa5e07e9faae173fd75163a1346ba456cbac0', 'site/assets/guide-77ebdc0a28bd2b70.css': '77ebdc0a28bd2b7013f79af9fe5dcbdc983695a91b3d3fe0051bda572ac044ac', 'site/freelance-work/content-writing-jobs/index.html': '71d40774c1919927857396b485af98a60d0ec46530a7459ef774957684a96c61', 'site/freelance-work/index.html': '5b204e70c8fc7211c1fb4a7d04e24fbc0aa14b34436326ea9a0b11078ac89e76', 'site/index.html': 'fa5044f4f39dac589612028055a007849d9be682445c50c9e1fdc4bae1a76d2d', 'site/remote-work/verify-online-job-offers/index.html': '17ce2aaba541d042d280cd2e4c4c33cf0b2e611cdd981a8d26d763e60da6e9d8', 'site/version.json': '15959fcbd3421646f222513c0daee70b3fe901e3c60423ec7ae5db21219c178f'}
-          if set(git('ls-files').splitlines())!=set(manifest)|{'.github/workflows/pages.yml'}: raise SystemExit('paths')
-          if any(p.is_symlink() for p in pathlib.Path('site').rglob('*')): raise SystemExit('symlink')
-          if {str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in pathlib.Path('site').rglob('*') if p.is_file()}!=manifest: raise SystemExit('files')
+          """Verify both the checked-out Pages artifact and the allowed one-step transition."""
+          from hashlib import sha256
+          from pathlib import Path
+          import json
+          import subprocess
+          import sys
+
+          approved = {"71b6be27d4508cbf6b0e2e6f4b8d0164a6fba3e3bf1cb507addf32a32173634e": "withdrawn", "a1cebd75d617f60cef03dc3ad8ace9b4de36272b11031e09085f7fa44a0f7140": "v1", "1b36771fd8dfd7b360e3db8df643f0d6e14453bab5145c49d2bc767898b85e98": "v2"}
+
+
+          def git(*args):
+              return subprocess.check_output(['git', *args], timeout=10)
+
+
+          def require(ok, reason):
+              if not ok:
+                  raise SystemExit(reason)
+
+
+          def identify(rev):
+              files = {}
+              workflow = '.github/workflows/pages.yml'
+              listing = git('ls-tree', '-r', rev).decode().splitlines()
+              require(len(listing) in (7, 8), 'incorrect inventory')
+              for line in listing:
+                  mode, key = line.split('\t')
+                  require(mode.startswith('100644 blob '), 'unexpected object mode')
+                  if key == workflow:
+                      continue
+                  require(key.startswith('site/'), 'unexpected tracked file')
+                  data = git('show', rev + ':' + key)
+                  require(len(data) <= 65536, 'oversize')
+                  files[key[5:]] = [len(data), sha256(data).hexdigest()]
+              digest = sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()
+              require(digest in approved, 'unapproved site')
+              return approved[digest], files
+
+
+          before, head = sys.argv[1:]
+          require(git('rev-list', '-1', '--parents', 'HEAD').decode().split() == [head, before], 'wrong parent')
+          previous, _ = identify('HEAD^')
+          current, manifest = identify('HEAD')
+          require((previous,current) in {('v2','withdrawn'), ('withdrawn','v1'), ('v1','v2'),
+                                        ('withdrawn','v2')}, 'unexpected operation')
+          root = Path('site')
+          require(root.is_dir() and not root.is_symlink(), 'invalid root')
+          seen = set()
+          for path in root.rglob('*'):
+              require(not path.is_symlink(), 'link')
+              if path.is_dir():
+                  continue
+              key = path.relative_to(root).as_posix()
+              require(key in manifest and path.is_file() and path.stat().st_nlink == 1, 'extra file')
+              size, checksum = manifest[key]
+              require(path.stat().st_size == size and sha256(path.read_bytes()).hexdigest() == checksum, 'wrong bytes')
+              seen.add(key)
+          require(seen == set(manifest), 'missing files')
+          print(previous, '->', current)
           PY
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
