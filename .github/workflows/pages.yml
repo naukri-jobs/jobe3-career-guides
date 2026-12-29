@@ -30,7 +30,7 @@ jobs:
           import subprocess
           import sys
 
-          approved = {"a1cebd75d617f60cef03dc3ad8ace9b4de36272b11031e09085f7fa44a0f7140": "v1", "1b36771fd8dfd7b360e3db8df643f0d6e14453bab5145c49d2bc767898b85e98": "v2", "8965a2869849411320814846061664bceedfc11faa142dee5425858d070f0c96": "pair1", "5429e2f49bf6aad061c6da78aad2964c0a5b721421d8aef6417009f3ef529e49": "pair2"}
+          approved = {"71b6be27d4508cbf6b0e2e6f4b8d0164a6fba3e3bf1cb507addf32a32173634e": "withdrawn", "a1cebd75d617f60cef03dc3ad8ace9b4de36272b11031e09085f7fa44a0f7140": "v1", "1b36771fd8dfd7b360e3db8df643f0d6e14453bab5145c49d2bc767898b85e98": "v2"}
 
 
           def git(*args):
@@ -46,7 +46,7 @@ jobs:
               files = {}
               workflow = '.github/workflows/pages.yml'
               listing = git('ls-tree', '-r', rev).decode().splitlines()
-              require(len(listing) in (8, 9), 'incorrect inventory')
+              require(len(listing) in (7, 8), 'incorrect inventory')
               for line in listing:
                   mode, key = line.split('\t')
                   require(mode.startswith('100644 blob '), 'unexpected object mode')
@@ -65,7 +65,8 @@ jobs:
           require(git('rev-list', '-1', '--parents', 'HEAD').decode().split() == [head, before], 'wrong parent')
           previous, _ = identify('HEAD^')
           current, manifest = identify('HEAD')
-          require((previous,current) in (('v2', 'pair1'), ('pair1', 'pair2'), ('pair2', 'pair1'), ('pair1', 'v1'), ('pair2', 'v1')), 'unexpected operation')
+          require((previous,current) in {('v2','withdrawn'), ('withdrawn','v1'), ('v1','v2'),
+                                        ('withdrawn','v2')}, 'unexpected operation')
           root = Path('site')
           require(root.is_dir() and not root.is_symlink(), 'invalid root')
           seen = set()
