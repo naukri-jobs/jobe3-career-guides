@@ -31,7 +31,7 @@ jobs:
           def git(*args):
               return subprocess.check_output(['git',*args],timeout=10).decode().strip()
           before,head=sys.argv[1:]
-          if before!='87a916c6e8a08544eae3422d17c0ca8d885cfd5c' or git('rev-list','-1','--parents','HEAD').split()!=[head,before]:
+          if before!='040a081a3b0d636384a929f0a2a41368a894f357' or git('rev-list','-1','--parents','HEAD').split()!=[head,before]:
               raise SystemExit('Incorrect parent')
           if git('rev-parse','HEAD:site')!='5eeecfd612608260ac41e82b2009624db997ea60':
               raise SystemExit('Incorrect rollback bridge')
@@ -40,7 +40,7 @@ jobs:
               path=k[:-10] if k.endswith('index.html') else k
               for i in range(4):
                   try:
-                      url='https://jobe3-career-guides-s02.ghjhhuui790.workers.dev/learn/'+path+'?build=9568bea30ec8'
+                      url='https://jobe3-career-guides-s02.ghjhhuui790.workers.dev/learn/'+path+'?build=717b32c797cd'
                       with urlopen(Request(url,headers={'User-Agent':'Jobe3-public-static-review'}),timeout=14) as r:
                           body=r.read(2000000)
                           if r.status!=200 or not r.url.startswith('https://jobe3-career-guides-s02.ghjhhuui790.workers.dev/learn/') or 'noindex' not in r.headers.get('X-Robots-Tag',''):
@@ -53,7 +53,7 @@ jobs:
               files=dict(pool.map(get,paths))
           files['.nojekyll']=b''
           digest=sha256(json.dumps({k:sha256(v).hexdigest() for k,v in files.items()},sort_keys=True,separators=(',',':')).encode()).hexdigest()
-          if len(files)!=521 or digest!='9568bea30ec8b6ce81531a3e2c7c4362b04db8d876fe5a0a5cbb0db022015d4c':
+          if len(files)!=521 or digest!='717b32c797cd5e831fb1198e357382580ae393afc26d800d19fce068bcc9f12f':
               raise SystemExit('Unapproved static content '+digest)
           root=Path('approved-output')
           root.mkdir()
