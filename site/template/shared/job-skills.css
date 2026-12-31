@@ -1,0 +1,132 @@
+#skills{--pine:#13564e;padding:clamp(14px,3vw,26px);border:1px solid #c9ded9;border-radius:18px;background:white;margin:24px 0;scroll-margin-top:90px}
+#skills small,#skills h2{color:var(--pine)}
+#skills h2{margin:6px 0 18px;font-size:clamp(22px,3vw,30px)}
+#skills .sk-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#skills label{display:block;font-size:15px;font-weight:600;margin:8px 0;min-width:0}
+#skills :is(input,select,textarea,button){font:inherit;font-size:16px;padding:10px;border:1px solid #a6c4bd;border-radius:8px;background:white;color:#203f39;box-sizing:border-box;max-width:100%}
+#skills :is(input,select,textarea){width:100%;display:block;margin-top:5px;min-width:0}
+#skills button{background:var(--pine);color:white;font-weight:600;cursor:pointer;margin:4px 0}
+#skills :disabled{opacity:.55;cursor:default}
+#skills .sk-result,#skills output{display:block;background:#eaf6f1;padding:14px;border-radius:12px;color:#144f47;margin:14px 0;overflow-wrap:anywhere}
+#skills .sk-result strong{display:block;font-size:28px;font-variant-numeric:tabular-nums}
+#skills #days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+#skills #days button{padding:8px 0;margin:0}
+#skills #days button[aria-pressed=true]{background:#ffe2b9;color:#7a370c}
+#skills #days button:disabled{background:#eef1ef;color:#344}
+#skills details{padding:10px 0;border-bottom:1px solid #eee}
+#skills summary{cursor:pointer;color:var(--pine)}
+#skills #paperText{height:11em;overflow:auto;line-height:1.75;border-left:4px solid var(--pine);padding:0 12px;white-space:pre-wrap}
+#skills #review{white-space:pre-line;overflow-wrap:anywhere}
+#skills #tasks input{max-width:170px;display:inline-block;margin-right:6px}
+#skills #tasks label{margin-top:18px}
+@media(max-width:480px){#skills[data-tool=attendance] .sk-row{grid-template-columns:1fr}#skills #tasks input{max-width:120px}}
+
+#skills{box-sizing:border-box;width:min(820px,calc(100% - 48px));margin:20px auto;text-align:left;color:#243c37;line-height:1.52;font-size:16px;box-shadow:0 6px 24px #54391609}
+#skills p{margin:12px 0}
+#skills :is(button,select,input){min-height:46px;touch-action:manipulation}
+#skills :focus-visible{outline:3px solid #cd7127;outline-offset:2px}
+#skills textarea{resize:vertical}
+#skills .sk-result{font-variant-numeric:tabular-nums}
+#skills #formula{font-family:monospace}
+#skills details{border:0;padding:6px 0}
+#skills #tasks>div,#skills #formula-drills>div{padding:10px 0;border-top:1px solid #dce6df}
+#skills #tasks label,#skills #formula-drills label{margin:4px 0 8px}
+#skills #tasks span,#skills #formula-drills span{display:block;font-weight:600;color:#145a50}
+#skills [aria-invalid=true]{border-color:#ae4014;background:#fff6ef}
+#skills #days{text-align:center}
+#skills #days button{min-height:44px}
+#skills #submitExam{background:#fff;color:#13564e}
+#skills #download{width:100%}
+#skills #review:not(:empty){padding:14px;background:#eef7f4;border-radius:10px;margin:12px 0}
+#skills .sk-actions{display:flex;gap:8px}
+#skills .sk-actions button{flex:1}
+#skills.is-running :is(.sk-setup,#start){display:none}
+#skills.is-running .sk-result{display:flex;align-items:center;gap:14px;margin:0 0 10px;padding:6px 10px}
+#skills.is-running #pace{font-size:13px}
+#skills.is-running #copyBox{height:84px}
+#skills.is-running #paperText{height:clamp(88px,calc(var(--sk-vh,100vh) - 275px),260px);line-height:1.55}
+@media(max-width:1000px){
+ #skills{width:auto;margin:14px 10px;padding:16px 14px}
+}
+@media(max-width:600px){
+ body:has(#skills) .jobe-intro{padding:14px 0}
+ body:has(#skills) .jobe-intro h1{font-size:clamp(23px,6vw,29px);line-height:1.2;margin:10px 0}
+ body:has(#skills) .jobe-intro .jobe-lead{font-size:15px;line-height:1.45;margin:6px 0}
+ body:has(#skills) .jobe-intro .jobe-meta{display:inline;font-size:12px;margin-right:10px}
+ #skills{padding:13px 12px 14px;margin:10px 6px;font-size:15px}
+ #skills h2{font-size:21px;line-height:1.25;margin:4px 0 12px}
+ #skills #days{gap:3px}
+ #skills #days button{font-size:15px}
+ #skills .sk-row{gap:8px}
+ #skills :is(input,select,button){padding:9px 6px}
+ #skills #days button{padding:0}
+ #skills .sk-row label{display:flex;flex-direction:column;justify-content:space-between}
+ #skills .sk-result{padding:12px;margin:10px 0}
+ #skills.is-running{scroll-margin-top:4px;padding-block:8px}
+ #skills.is-running label{margin:3px 0}
+ #skills.is-running #copyBox{height:68px}
+ #skills #formula-drills small{font-size:14px;font-weight:400}
+}
+@media(min-width:601px){#skills #tasks,#skills #formula-drills{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}}
+
+#skills .sk-actions [hidden]{display:none}
+#skills.is-running{display:flex;flex-direction:column}
+#skills.is-running .sk-actions{order:2}
+#skills.is-running>p{display:none}
+#skills:not(.is-running) #copyBox:disabled{display:none}
+#skills label:has(#copyBox:disabled){display:none}
+#skills #paperText{margin-top:10px}
+#skills #paperText:focus-visible{outline-offset:0}
+#skills.is-running #paperText{margin-top:0;flex-shrink:0}
+@media(max-width:600px){
+body:has(#skills) .jobe-breadcrumb{margin-bottom:6px}
+#skills .sk-actions button{min-height:48px}
+#skills #days button{min-height:44px}
+#skills.is-running .sk-result{line-height:1.15}
+}
+@media(min-width:1001px) and (max-width:1024px){#skills{max-width:780px}}
+@media(min-width:601px) and (max-width:760px){#skills #tasks,#skills #formula-drills{grid-template-columns:1fr}}
+@media(min-width:601px){#skills.is-running #paperText{height:210px}}
+@media(max-height:440px){#skills.is-running #paperText{height:85px}}
+@media(min-width:601px){
+ body:has(#skills) .jobe-intro{padding:24px 0 18px}
+ body:has(#skills) .jobe-intro .jobe-wrap{max-width:820px}
+ body:has(#skills) .jobe-intro h1{font-size:clamp(28px,3vw,38px);line-height:1.16;margin:12px 0}
+ body:has(#skills) .jobe-intro .jobe-lead{font-size:17px;line-height:1.55;margin:8px 0}
+ body:has(#skills) .jobe-intro .jobe-meta{display:inline;font-size:13px;margin-right:12px}
+ #skills[data-tool=exam] .sk-setup{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;align-items:end}
+ #skills .sk-setup>:is(small,h2,p){grid-column:1/-1}
+ #skills .sk-setup h2{margin-bottom:0}
+ #skills .sk-setup>label{overflow:hidden}
+ #skills.is-running .sk-setup{display:none}
+}
+@media(max-width:600px){
+ #skills[data-tool=exam]:not(.is-running) .sk-result{display:flex;align-items:center;gap:10px;font-size:13px;padding:6px 10px}
+ #skills .sk-setup p{margin:6px 0}
+ #skills .sk-setup h2{margin-bottom:6px}
+ #skills.is-running #paperText{line-height:24px;height:clamp(96px,calc(var(--sk-vh,100vh) - 258px),240px)}
+}
+.jobe-reading-grid:has(>#skills){padding-top:clamp(14px,2vw,32px);row-gap:22px}
+.jobe-reading-grid>#skills{width:100%;min-width:0;margin:0}
+.jobe-outline .skills-home{display:block;margin-top:10px;font-weight:650}
+@media(min-width:1001px){
+ body:has(#skills) .jobe-intro .jobe-wrap,.jobe-reading-grid:has(>#skills){width:min(1180px,calc(100% - 176px));max-width:none;margin-inline:auto}
+ body:has(#skills) .jobe-intro h1{max-width:40ch;text-wrap:balance}
+ body:has(#skills) .jobe-intro .jobe-lead{max-width:78ch}
+ .jobe-reading-grid:has(>#skills){grid-template-columns:minmax(0,1fr) clamp(220px,20vw,280px);column-gap:clamp(26px,3vw,48px)}
+ .jobe-reading-grid>#skills{grid-area:1/1;padding:clamp(22px,2.4vw,36px);max-width:none}
+ #skills~.jobe-text{grid-area:2/1;padding:clamp(22px,2.4vw,36px)}
+ #skills~.jobe-outline{grid-area:1/2/3/3;position:sticky;top:24px;border:1px solid var(--jobe-line);border-radius:16px;padding:20px;background:var(--jobe-panel);line-height:1.5}
+ #skills~.jobe-outline li{margin:.8em 0}
+}
+@media(max-width:1000px){
+ .jobe-reading-grid:has(>#skills){grid-template-columns:minmax(0,1fr);row-gap:14px}
+ #skills~.jobe-text,#skills~.jobe-outline{grid-area:auto;position:static}
+ .jobe-reading-grid>#skills{max-width:none}
+}
+@media(min-width:1001px) and (max-width:1120px){
+ #skills[data-tool=exam] .sk-setup{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ .jobe-reading-grid>#skills{width:calc(100% + 12px);margin-inline:-6px}
+}

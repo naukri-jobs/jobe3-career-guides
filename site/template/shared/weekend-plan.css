@@ -1,0 +1,101 @@
+#weekend-plan {
+  scroll-margin-top: 6rem;
+  margin-top: clamp(1rem, 3vw, 2rem);
+  padding: clamp(.95rem, 2.4vw, 1.9rem);
+  background: var(--jobe-panel);
+  border: 1px solid var(--jobe-line);
+  border-radius: 1rem;
+  line-height: 1.45;
+}
+#weekend-plan [hidden] {display: none}
+#weekend-plan .wk-intro, #weekend-plan .wk-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+}
+#weekend-plan .wk-intro {justify-content: space-between}
+#weekend-plan .wk-intro a {font-weight: 650;display:inline-flex;align-items:center;min-height:44px}
+#weekend-plan .wk-message button{margin-top:.85rem}
+#weekend-plan .wk-message small{display:block;margin-top:.3rem}
+@media(max-width:540px){#weekend-plan .wk-intro{display:block}#weekend-plan > p{margin-top:0}}
+#weekend-plan h2, #weekend-plan h3 {
+  line-height: 1.16;
+  letter-spacing: -.035em;
+  margin: 0;
+  font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+}
+#weekend-plan > p {margin: .55rem 0 1.35rem; color: var(--jobe-muted)}
+#weekend-plan form {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 1rem clamp(1rem, 2.5vw, 2.25rem);
+}
+#weekend-plan :is(.wk-fields, fieldset, .wk-extras) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem 1rem;
+  min-width: 0;
+}
+#weekend-plan .wk-fields fieldset {
+  padding: 0; border: none; margin: 0; column-gap: .6rem;
+  /* Native time controls need room for the clock icon and AM/PM. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(7.5rem, 45%)), 1fr));
+}
+#weekend-plan legend {
+  color: var(--jobe-accent);
+  font-size: 1.08rem;
+  font-weight: 740;
+  padding: 0 0 .7rem;
+}
+#weekend-plan .wk-row, #weekend-plan .wk-extras {grid-column: 1/-1}
+#weekend-plan label {display: flex; flex-direction: column; justify-content: end; min-width: 0; gap: .32rem; font-size: .9rem; font-weight: 600}
+#weekend-plan :is(input, select, button) {
+  min-height: 46px;
+  padding: .55rem .65rem;
+  margin: 0;
+  background: white;
+  line-height: 1.4;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--jobe-ink);
+  border: 1px solid #c8a990;
+  border-radius: .55rem;
+}
+#weekend-plan :is(input, select) {width: 100%; min-width: 0; max-width: 100%}
+#weekend-plan input[type=time] {padding-inline: .45rem; line-height: 1.3}
+#weekend-plan :is(input, select, button):focus-visible {outline: 3px solid var(--jobe-accent); outline-offset: 2px}
+#weekend-plan button {flex: 1 1 auto; color: var(--jobe-accent); font-weight: 650; cursor: pointer}
+#weekend-plan button[type=submit] {background: var(--jobe-accent); border-color: var(--jobe-accent); color: #fff}
+#weekend-plan button:hover {box-shadow: 0 2px 8px #6e30151a; border-color: var(--jobe-accent)}
+#weekend-plan .wk-result {
+  grid-area: 1 / 2 / span 2 / 3;
+  align-self: start;
+  scroll-margin: 6rem 0 1rem;
+  background: #eaf5ef;
+  color: #164f41;
+  border-radius: .9rem;
+  padding: clamp(1rem, 2.2vw, 1.5rem);
+}
+#weekend-plan .wk-result[data-state=warning] {background: #fff0db; color: #783414}
+#weekend-plan h3 {font-size: clamp(1.25rem, 2vw, 1.55rem)}
+#weekend-plan .wk-result p {margin: .8rem 0 0}
+#weekend-plan dl {display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); margin: 1rem 0; font-variant-numeric: tabular-nums; gap: .5rem}
+#weekend-plan dt {font-size: .82rem}
+#weekend-plan dd {margin: .18rem 0 0; font-size: 1.05rem; font-weight: 750}
+#weekend-plan .wk-message {border-top: 1px solid #6e504037; margin-top: 1rem; padding-top: 1rem; color: var(--jobe-ink)}
+#weekend-plan .wk-message p {margin: .35rem 0 0; user-select: all}
+@media (max-width: 980px) {
+  #weekend-plan form {grid-template-columns: minmax(0, 1fr)}
+  #weekend-plan .wk-result {grid-area: auto}
+}
+@media (max-width: 580px) {
+  #weekend-plan .wk-fields {grid-template-columns: minmax(0, 1fr); row-gap: 1rem}
+  #weekend-plan .wk-extras, #weekend-plan .wk-actions {gap: .6rem}
+  #weekend-plan .wk-result {font-size: .96rem}
+}
+@media (max-width: 420px) {
+  #weekend-plan dl {grid-template-columns: 1fr}
+  #weekend-plan dl div {display: flex; justify-content: space-between; align-items: baseline; gap: .5rem}
+  #weekend-plan dd {margin: 0; text-align: right}
+}

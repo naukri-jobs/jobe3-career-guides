@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en-IN">
+<head><meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <link rel="icon" sizes="64x64" href="/jobe3-career-guides/favicon.ico">
+    <meta charset="utf-8">
+        
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>XLOOKUP vs VLOOKUP in Excel: Try Both on the Same Table</title>
+    <meta name="description" content="Insert a column, add duplicate IDs and switch Excel versions. Compare both formulas side by side, then solve five price lookup questions with worked answers.">
+    <link rel="canonical" href="https://jobe3.com/online-jobs/xlookup-vs-vlookup/">        <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"XLOOKUP vs VLOOKUP in Excel: Try Both on the Same Table","description":"Insert a column, add duplicate IDs and switch Excel versions. Compare both formulas side by side, then solve five price lookup questions with worked answers.","inLanguage":"en-IN","url":"https://jobe3.com/online-jobs/xlookup-vs-vlookup/","mainEntityOfPage":{"@type":"WebPage","@id":"https://jobe3.com/online-jobs/xlookup-vs-vlookup/"},"datePublished":"2026-12-24T03:36:39+08:00","dateModified":"2026-12-24T03:36:39+08:00"}</script>
+        <link rel="stylesheet" href="/jobe3-career-guides/template/shared/content.css">
+                                    <script defer src="/jobe3-career-guides/local/lesson-start.js"></script><meta name="jobe3-source" content="3daa1b554dd45645f338966013d678a51aaca5fcf6af1e0b740396080b1838d4"><meta name="jobe3-static-release" content="v3"></head>
+<body id="top" class="jobe-reading">
+<a class="jobe-skip" href="#main-content">Skip to content</a>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/main-navigation.css?v=3">
+<nav class="jn" aria-label="Main navigation">
+<div class="jn-bar">
+<a href="/jobe3-career-guides/" class="jn-home" aria-label="BIG WINNER home"><img src="/jobe3-career-guides/template/india-big-winner-website/images/logo-warm.png" width="186" height="62" alt="BIG WINNER"></a>
+<button type="button" hidden aria-controls="jn-menu" aria-expanded="false" class="jn-toggle">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+<path d="M3 5h18M3 12h18M3 19h18"/><path d="M5 5l14 14M5 19L19 5"/>
+</svg><span>Menu</span>
+</button>
+<div class="jn-menu" id="jn-menu">
+<details name="jn" data-group="Jobs">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3z M8 7V4h8v3 M3 12q9 4 18 0 M12 13v3"/></svg>
+Jobs</summary>
+<div class="jn-sheet">
+<div><div class="jn-label">Browse jobs</div>
+<a href="/jobe3-career-guides/part-time-jobs/">Part-time jobs</a>
+<a href="/jobe3-career-guides/online-jobs/">Online jobs</a>
+<a href="/jobe3-career-guides/mobile-jobs/">Mobile jobs</a>
+<a href="/jobe3-career-guides/remote-work/evening-part-time-jobs-india/">Evening jobs</a>
+</div>
+<div><div class="jn-label">By situation</div>
+<a href="/jobe3-career-guides/student-jobs/">Student jobs</a>
+<a href="/jobe3-career-guides/student-jobs/online-jobs-for-12th-pass-students-india/">Jobs after 12th</a>
+<a href="/jobe3-career-guides/part-time-jobs/online-jobs-for-housewives/">Jobs for housewives</a>
+<a href="/jobe3-career-guides/student-jobs/online-internship-for-bcom-students/">BCom internships</a>
+</div>
+</div></details>
+<details name="jn" data-group="Work From Home">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7 M5 9v12h14V9 M9 21v-7h6v7"/></svg>
+Work From Home</summary>
+<div class="jn-sheet">
+<div><div class="jn-label">Remote roles</div>
+<a href="/jobe3-career-guides/remote-work/">Work from home</a>
+<a href="/jobe3-career-guides/remote-work/data-entry-typing-jobs/">Data entry &amp; typing</a>
+<a href="/jobe3-career-guides/online-jobs/excel-work-from-home-jobs/">Excel jobs</a>
+<a href="/jobe3-career-guides/online-jobs/back-office-work-from-home-jobs/">Back office jobs</a>
+</div>
+<div><div class="jn-label">Freelancing</div>
+<a href="/jobe3-career-guides/freelance-work/">Freelance work</a>
+<a href="/jobe3-career-guides/freelance-work/online-tutoring/">Online tutoring</a>
+<a href="/jobe3-career-guides/freelance-work/content-writing-jobs/">Content writing</a>
+<a href="/jobe3-career-guides/freelance-work/online-proofreading-jobs/">Proofreading jobs</a>
+</div>
+</div></details>
+<details name="jn" data-group="Accounting">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18H5z M8 7h8 M9 12h.1 M15 12h.1 M9 16h.1 M15 16h.1"/></svg>
+Accounting</summary>
+<div class="jn-sheet">
+<div><div class="jn-label">Find a role</div>
+<a href="/jobe3-career-guides/accounting-jobs/">Accounting jobs</a>
+<a href="/jobe3-career-guides/accounting-jobs/remote-bookkeeping-jobs/">Remote bookkeeping</a>
+<a href="/jobe3-career-guides/accounting-jobs/part-time-bookkeeping-jobs/">Part-time bookkeeping</a>
+<a href="/jobe3-career-guides/accounting-jobs/tally-quickbooks-work-from-home/">Tally &amp; QuickBooks</a>
+</div>
+<div><div class="jn-label">Specialisations</div>
+<a href="/jobe3-career-guides/accounting-jobs/remote-accounts-payable-jobs/">Accounts payable</a>
+<a href="/jobe3-career-guides/accounting-jobs/remote-accounts-receivable-jobs/">Accounts receivable</a>
+<a href="/jobe3-career-guides/accounting-jobs/online-jobs-for-bcom-graduates/">BCom graduate jobs</a>
+<a href="/jobe3-career-guides/student-jobs/online-finance-internship/">Finance internships</a>
+</div>
+</div></details>
+<a class="jn-videos" data-group="Video Tutorials" href="/jobe3-career-guides/watch/">
+<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></svg>
+Video Tutorials</a>
+<details name="jn" data-group="Payments">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z M3 10h18 M7 15h4"/></svg>
+Payments</summary>
+<div class="jn-sheet">
+<div><div class="jn-label">Payment apps</div>
+<a href="/jobe3-career-guides/upi/phonepe-statement-download/">PhonePe statements</a>
+<a href="/jobe3-career-guides/upi/gpay-primary-account-not-receiving-money/">Google Pay transfers</a>
+<a href="/jobe3-career-guides/upi/bharatpe-merchant-dashboard/">BharatPe dashboard</a>
+<a href="/jobe3-career-guides/brand-comparisons/">Brand comparisons</a>
+</div>
+<div><div class="jn-label">UPI help</div>
+<a href="/jobe3-career-guides/upi/">UPI guides</a>
+<a href="/jobe3-career-guides/upi/phonepe-bank-account-not-found/">PhonePe bank linking</a>
+<a href="/jobe3-career-guides/upi/phonepe-upi-lite-balance-not-showing/">UPI Lite balance</a>
+<a href="/jobe3-career-guides/upi/gpay-autopay-cancel-option-not-showing/">Google Pay AutoPay</a>
+<a href="/jobe3-career-guides/upi/gpay-utr-number-not-showing/">Find a UTR</a>
+</div>
+</div></details>
+<details name="jn" data-group="Guides">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>
+Guides</summary>
+<div class="jn-sheet jn-wide">
+<div><div class="jn-label">BIG WINNER</div>
+<a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+<a href="/jobe3-career-guides/big-winner-guides/">App &amp; account help</a>
+<a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Download Android APK</a>
+<a href="/jobe3-career-guides/big-winner-guides/apk-not-installing/">Installation help</a>
+<a href="/jobe3-career-guides/big-winner-guides/update-android-apk/">App updates</a>
+<a href="/jobe3-career-guides/big-winner-guides/telegram-support-registration/">Telegram support</a>
+</div>
+<div><div class="jn-label">Interview prep</div>
+<a href="/jobe3-career-guides/online-jobs/data-entry-operator-interview-questions/">Data entry interview</a>
+<a href="/jobe3-career-guides/online-jobs/excel-interview-questions-for-freshers/">Excel for freshers</a>
+<a href="/jobe3-career-guides/online-jobs/chat-process-interview-questions/">Chat support</a>
+</div>
+<div><div class="jn-label">Resources</div>
+<a href="https://jobe3.com/blog.html">All guides</a>
+<a href="/jobe3-career-guides/creator-guides/">Creator guides</a>
+<a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Verify a job offer</a>
+<a href="/jobe3-career-guides/big-winner-guides/upi-fraud-complaint-india/">Report UPI fraud</a>
+</div>
+</div></details>
+<details name="jn" data-group="Free Tools">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
+Free Tools</summary>
+<div class="jn-sheet jn-wide">
+<div><div class="jn-label">Practice tests</div>
+<a href="/jobe3-career-guides/online-jobs/excel-practice-online/">Excel practice online</a>
+<a href="/jobe3-career-guides/online-jobs/data-entry-excel-practice-sheet/">Data entry practice</a>
+<a href="/jobe3-career-guides/remote-work/typing-test-for-data-entry/#english-speed">Typing speed test</a>
+<a href="/jobe3-career-guides/online-jobs/excel-practical-test-online/#section-1">Excel practical test</a>
+<a href="/jobe3-career-guides/online-jobs/vlookup-practice-online/#section-1">VLOOKUP practice</a>
+<a href="/jobe3-career-guides/online-jobs/pivot-table-practice/#section-1">Pivot tables</a>
+<a href="/jobe3-career-guides/freelance-work/online-proofreading-jobs/#section-1">Proofreading test</a>
+<a href="/jobe3-career-guides/accounting-jobs/#journal-practice">Journal entries</a>
+</div>
+<div><div class="jn-label">Calculators</div>
+<a href="/jobe3-career-guides/remote-work/part-time-job-pay-india/#salary-converter">Salary converter</a>
+<a href="/jobe3-career-guides/freelance-work/excel-freelance-work/#section-1">Freelance quote</a>
+<a href="/jobe3-career-guides/student-jobs/online-doubt-solving-jobs-india/#tutor-rate">Tutoring rate</a>
+<a href="/jobe3-career-guides/remote-work/evening-part-time-jobs-india/#section-2">Compare shifts</a>
+</div>
+<div><div class="jn-label">Career tools</div>
+<a href="/jobe3-career-guides/remote-work/part-time-job-resume-india/#resume-builder">Resume builder</a>
+<a href="/jobe3-career-guides/accounting-jobs/#section-1">Accounting role finder</a>
+<a href="/jobe3-career-guides/student-jobs/online-internship-for-bcom-students/#section-4">Compare internships</a>
+<a href="/jobe3-career-guides/free-job-practice-tools/">All free tools</a>
+<a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
+</div>
+</div></details>
+</div>
+</div></nav>
+<script defer src="/jobe3-career-guides/template/shared/main-navigation.js?v=3"></script>
+<main id="main-content">
+    <article>
+        <header class="jobe-intro">
+            <div class="jobe-wrap">
+                <nav class="jobe-breadcrumb" aria-label="Breadcrumb">
+                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="https://jobe3.com/blog.html">Guides</a></li>
+                    <li><a href="/jobe3-career-guides/online-jobs/">Online Jobs Without Investment in India: Beginner Work Samples</a></li></ol>
+                </nav>
+                                                                                <h1>XLOOKUP vs VLOOKUP in Excel: Try Both on the Same Table</h1>
+                                                                <p class="jobe-lead">Insert a column, add duplicate IDs and switch Excel versions. Compare both formulas side by side, then solve five price lookup questions with worked answers.</p>
+                                                                                                                                                                    <p class="jobe-meta">Published <time datetime="2026-12-24T03:36:39+08:00">24 December 2026</time></p>
+                                                                                                        <p class="jobe-meta">Updated <time datetime="2026-12-24T03:36:39+08:00">24 December 2026</time></p>
+                                                </div>
+        </header>
+                                                                                                <div class="jobe-wrap jobe-reading-grid">
+                                        <nav class="jobe-outline" aria-label="On this page">
+                    <strong>On this page</strong>
+                                                            <ul>                        <li><a href="#section-1">Try XLOOKUP and VLOOKUP on the same data</a></li>
+                                            <li><a href="#section-2">XLOOKUP formula in Excel with an example</a></li>
+                                            <li><a href="#section-3">Why VLOOKUP returns 35 even with FALSE</a></li>
+                                            <li><a href="#section-4">When the last row is not the latest price</a></li>
+                                            <li><a href="#section-5">How to look left and distinguish zero from missing</a></li>
+                                            <li><a href="#section-6">A short answer for an Excel interview</a></li>
+                                            <li><a href="#sources">Sources and application links</a></li>
+                                            <li><a href="#related">Related guides</a></li>
+                    </ul>
+                </nav>
+                                                            <div class="jobe-text">
+                                    <p><a href="/jobe3-career-guides/embed-tools/?tool=xlookup-vs-vlookup">Embed this tool on your website →</a></p>
+                                <a href="/jobe3-career-guides/free-job-practice-tools/">&#8592; All free job practice tools</a>                                    <p><a href="/jobe3-career-guides/online-jobs/excel-practice-online/">Excel practice online &ndash; all exercises</a> &middot; <a href="/jobe3-career-guides/online-jobs/excel-practice-online/#excel-video">Watch six Excel formulas in action</a> &middot; <a href="/jobe3-career-guides/online-jobs/excel-practice-online/#excel-workbooks">Excel workbooks with answers</a></p>
+                                                                                                <section id="lookup-video" aria-labelledby="lv-title">
+<style>
+#lookup-video{container-type:inline-size;background:#fff8ef;border:1px solid #ecd0b6;padding:clamp(12px,2vw,24px);border-radius:18px;margin:18px 0;min-width:0;color:#38251e;overflow-wrap:anywhere}
+#lookup-video,#lookup-demo,#formula-studio,#lk-quiz{scroll-margin-top:105px}
+#lookup-video h2{margin:0 0 10px}
+#lookup-video iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;border-radius:12px;background:#36231c}
+#lookup-video .lv-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px}
+#lookup-video nav{max-height:365px;overflow:auto;scrollbar-width:thin}
+#lookup-video .lv-line{display:flex;gap:5px;margin-bottom:5px}
+#lookup-video .lv-line a{background:white;padding:10px 8px;border-radius:8px;font:600 14px/1.45 system-ui;display:flex;gap:8px;align-items:center;text-decoration:none;color:#873610;min-height:44px;box-sizing:border-box}
+#lookup-video .lv-line a:first-child{flex:1}
+#lookup-video .lv-line a[data-try],#lookup-video .lv-line a[data-find]{color:#105347;background:#e3f4ed;justify-content:center;min-width:46px}
+#lookup-video .lv-line a:is(:hover,[aria-current]){background:#963908;color:white}
+#lookup-video summary{padding:10px 0;font-weight:700;cursor:pointer}
+#lookup-video .lv-links{display:flex;gap:14px;flex-wrap:wrap;margin:12px 0}
+#lv-review{display:inline-block;padding:8px 0}
+@container(max-width:920px){#lookup-video .lv-grid{display:block}#lookup-video nav{max-height:243px}}
+
+#lookup-video .lv-line a[data-try]{min-width:70px}
+#lk-replay{display:inline-block;margin:8px 0}
+#lookup-video nav{scroll-padding:8px}
+</style>
+<h2 id="lv-title">XLOOKUP vs VLOOKUP · Video and practice</h2>
+<p>Why does K07 cost ₹35 in one result and ₹42 in another? Watch a chapter or use the green links to try the example. Q13 and Q14 open a separate practice sheet.</p>
+<div class="lv-grid"><div>
+<iframe loading="lazy" title="BIG WINNER — XLOOKUP vs VLOOKUP in Excel" data-lesson="https://www.youtube-nocookie.com/embed/uNyfGzSzXtU" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div class="lv-links"><a href="https://www.youtube.com/watch?v=uNyfGzSzXtU" target="_blank" rel="noopener">YouTube ↗</a> <a class="watch-link" href="/jobe3-career-guides/watch/xlookup-vs-vlookup/">Video lesson →</a><a href="#lookup-demo">Price simulator</a><a href="#lk-quiz">Take the quiz</a></div>
+</div><nav aria-label="14 video chapters and exercises">
+<div class="lv-line"><a data-start="0" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=0s"><time>00:00</time>Same code, different prices</a>
+<a data-try="last" href="#lookup-demo"  aria-label="Same code, different prices — Compare">Compare</a></div>
+<div class="lv-line"><a data-start="18" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=18s"><time>00:18</time>Read the price list</a>
+<a data-try="csv" href="#lookup-demo"  aria-label="Read the price list — CSV">CSV</a></div>
+<div class="lv-line"><a data-start="48" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=48s"><time>00:48</time>VLOOKUP with FALSE</a>
+<a data-try="first" href="#lookup-demo"  aria-label="VLOOKUP with FALSE — First">First</a></div>
+<div class="lv-line"><a data-start="97" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=97s"><time>01:37</time>Two XLOOKUP ranges</a>
+<a data-try="first" href="#lookup-demo"  aria-label="Two XLOOKUP ranges — First">First</a></div>
+<div class="lv-line"><a data-start="127" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=127s"><time>02:07</time>First vs last match</a>
+<a data-try="last" href="#lookup-demo"  aria-label="First vs last match — Last">Last</a></div>
+<div class="lv-line"><a data-start="176" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=176s"><time>02:56</time>Look left with INDEX MATCH</a>
+<a data-try="left" href="#lookup-demo"  aria-label="Look left with INDEX MATCH — Product">Product</a></div>
+<div class="lv-line"><a data-start="203" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=203s"><time>03:23</time>Zero vs missing</a>
+<a data-try="missing" href="#lookup-demo"  aria-label="Zero vs missing — Try K99">Try K99</a></div>
+<div class="lv-line"><a data-start="231" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=231s"><time>03:51</time>Insert a stock column</a>
+<a data-try="stock" href="#formula-studio"  aria-label="Insert a stock column — Insert">Insert</a></div>
+<div class="lv-line"><a data-start="262" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=262s"><time>04:22</time>Repair the column index</a>
+<a data-try="stock" href="#formula-studio"  aria-label="Repair the column index — Fix">Fix</a></div>
+<div class="lv-line"><a data-start="276" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=276s"><time>04:36</time>Excel versions</a>
+<a data-try="legacy" href="#formula-studio"  aria-label="Excel versions — 2019">2019</a></div>
+<div class="lv-line"><a data-start="294" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=294s"><time>04:54</time>Type a VLOOKUP</a>
+<a data-try="13" href="/jobe3-career-guides/online-jobs/excel-practice-online/#xl-lookup-13" target="_blank" rel="noopener" aria-label="Type a VLOOKUP — Q13">Q13</a></div>
+<div class="lv-line"><a data-start="317" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=317s"><time>05:17</time>Type an XLOOKUP</a>
+<a data-try="14" href="/jobe3-career-guides/online-jobs/excel-practice-online/#xl-lookup-14" target="_blank" rel="noopener" aria-label="Type an XLOOKUP — Q14">Q14</a></div>
+<div class="lv-line"><a data-start="337" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=337s"><time>05:37</time>Five-question test</a>
+<a data-try="quiz" href="#lk-quiz"  aria-label="Five-question test — Start">Start</a></div>
+<div class="lv-line"><a data-start="409" href="https://www.youtube.com/watch?v=uNyfGzSzXtU&amp;t=409s"><time>06:49</time>Which lookup to use?</a>
+<a data-try="last" href="#lookup-demo"  aria-label="Which lookup to use? — Compare">Compare</a></div>
+</nav></div>
+<div class="lv-links"><a href="/jobe3-career-guides/online-jobs/excel-practice-online/#excel-video">Six Excel formulas</a><a href="/jobe3-career-guides/online-jobs/excel-shortcut-keys/#shortcut-video">25 Excel shortcuts</a></div>
+<p><a href="/jobe3-career-guides/online-jobs/sumif-vs-sumifs/#sum-video">SUMIF vs SUMIFS · Watch the sales example and try six questions</a></p><script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","@id":"https://jobe3.com/watch/xlookup-vs-vlookup/#video","url":"https://jobe3.com/watch/xlookup-vs-vlookup/","name":"XLOOKUP vs VLOOKUP in Excel | Key Differences, Examples & Free Practice Test","description":"Look up K07, compare first and last matches and see how a new column affects a fixed VLOOKUP column number.","uploadDate":"2026-12-25T19:00:42Z","duration":"PT7M15S","thumbnailUrl":"https://i.ytimg.com/vi/uNyfGzSzXtU/maxresdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/uNyfGzSzXtU"}</script><script src="/jobe3-career-guides/local/exercise-04adda952c44ad17882da9a1.js"></script>
+</section>
+<p>Working with an older workbook? Try the <a href="/jobe3-career-guides/online-jobs/vlookup-practice-online/">VLOOKUP exact-match practice</a> and check what happens when an ID is missing.</p>
+                                                                                                                                                                            <p>Use XLOOKUP when you need a value to the left of your search column, the last matching row or a custom message for a missing code. Use VLOOKUP with FALSE for a straightforward exact match to the right, especially when colleagues still use Excel 2016 or 2019.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <section id="formula-studio" data-mode="lookup" aria-labelledby="fs-title">
+<style>
+#formula-studio{--green:#115845;scroll-margin-top:104px;border:1px solid #dfd4c4;background:#fffdf9;color:#32271f;padding:clamp(13px,3vw,26px);margin:20px 0;border-radius:18px;font:16px/1.55 system-ui;overflow-wrap:anywhere;min-width:0}
+#formula-studio *{box-sizing:border-box}
+#formula-studio .fs-tag{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:800}
+#formula-studio h3{margin:6px 0;font-size:clamp(21px,3vw,27px);line-height:1.22}
+#formula-studio p{font:inherit;color:inherit;margin:9px 0}
+#formula-studio :is(select,input,button,textarea){min-height:42px;font:inherit;color:inherit;border:1px solid #c6bdb1;border-radius:8px;background:white;padding:7px;max-width:100%}
+#formula-studio :is(button,select,summary,label){cursor:pointer}
+#formula-studio :focus-visible{outline:3px solid #10735a;outline-offset:2px}
+#formula-studio button{font-weight:650;padding:8px 13px;font-size:15px}
+#formula-studio button.primary{background:var(--green);border-color:var(--green);color:white}
+#formula-studio .fs-line{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:12px 0}
+#formula-studio label{display:flex;align-items:center;gap:6px;font-size:15px}
+#formula-studio input[type=checkbox]{min-height:0;width:18px;height:18px;accent-color:var(--green);flex-shrink:0}
+#formula-studio table{display:table;border-collapse:collapse;width:100%;min-width:0;margin:14px 0;table-layout:fixed;font:14px/1.35 system-ui}
+#formula-studio :is(td,th){border:1px solid #ddd7cf;text-align:center;padding:7px 3px;white-space:normal;color:inherit}
+#formula-studio th{background:#f3eee6;font-weight:650}
+#formula-studio tr>:first-child{width:28px}
+#formula-studio td :is(select,input){width:100%;padding:3px;font-size:16px}
+#formula-studio .fs-ok{background:#d8f3e8;color:#104c3e}
+#formula-studio .fs-warn{background:#ffe7c5;color:#73330b}
+#formula-studio .fs-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(225px,100%),1fr));gap:10px}
+#formula-studio .fs-box,#formula-studio details{padding:13px;border-radius:12px;border:1px solid #d7e0d8;margin:10px 0;min-width:0}
+#formula-studio .fs-box{background:#eff8f3;color:#104737}
+#formula-studio .fs-box b{display:block;font-size:21px}
+#formula-studio code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;background:#173a33;color:white;border-radius:7px;font:14px/1.65 monospace;padding:10px;margin:10px 0;user-select:all}
+#formula-studio summary{font-weight:700}
+#formula-studio textarea{width:100%;resize:vertical}
+#formula-studio nav{display:flex;gap:10px 20px;flex-wrap:wrap;border-top:1px solid #ded6cb;margin-top:18px;padding-top:12px;font-size:15px}
+#formula-studio nav a{color:var(--green);font-weight:650;text-decoration:underline}
+#formula-studio [hidden]{display:none!important}
+@media(max-width:480px){#formula-studio td select{appearance:none;text-align:center;background:#fff9ef;font-size:14px}#formula-studio td input{appearance:textfield}#formula-studio .fs-pair{gap:0}}
+</style><div class="fs-tag">Lookup stress test · one SKU</div>
+<h3 id="fs-title">Will the formula survive a new column?</h3>
+<p>Find the price of K07. Try inserting a stock column before Price. The fixed column number in VLOOKUP still points to column 2. This small table is separate from the five-row exercise below.</p>
+<div class="fs-line"><label><input type="checkbox" data-insert>Insert stock column</label><label><input type="checkbox" data-duplicate>Add a second K07</label><label>Excel version <select data-version><option>365 / 2021 or later</option><option>2016 / 2019</option></select></label></div>
+<table aria-label="SKU example"><thead></thead><tbody></tbody></table>
+<div data-results aria-live="polite"></div>
+<details><summary>Why can an exact match return the wrong value?</summary><p>FALSE makes VLOOKUP find an exact SKU. It cannot tell whether column 2 still holds the price. XLOOKUP uses a separate return range that Excel adjusts when you insert a column. Both formulas normally take the first match. Reverse search finds the last row in the current order, which may not be the newest revision.</p></details>
+<div class="fs-line"><button type="button" class="primary" data-task>Challenge · find the last price</button><button type="button" data-reset>Reset example</button></div>
+<p data-hint role="status"></p>
+<noscript>Enable JavaScript to change the example. The worked answers below remain available.</noscript>
+<nav aria-label="Continue practising">
+<a href="/jobe3-career-guides/online-jobs/sumif-vs-sumifs/#formula-studio">Compare paid totals →</a><a href="/jobe3-career-guides/online-jobs/excel-interview-questions-for-freshers/#formula-studio">Practise interview answers →</a><a href="/jobe3-career-guides/online-jobs/excel-practice-online/#excel-workbooks">Excel workbooks →</a>
+</nav></section>
+<script src="/jobe3-career-guides/local/exercise-f121b50b0dacdaf3fc3a0b51.js"></script>
+
+                                                                    <h2 id="section-1">Try XLOOKUP and VLOOKUP on the same data</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>A stationery supplier changed the price of a file from INR 35 to INR 42. Both rows carry SKU K07. The sheet is sorted by revision, oldest first. Your job is to quote the current price without deleting the earlier record. Change the controls below to see which row each formula reads.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <section id="lookup-demo" data-manual-finish aria-label="Price lookup simulator">
+<style>
+#lookup-demo{padding:clamp(12px,3vw,24px);background:#fffcf7;border:1px solid #e7cebb;border-radius:16px;margin:16px 0;scroll-margin-top:100px}
+#lookup-demo .lk-top,#lookup-demo .lk-controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+#lookup-demo .lk-controls label{flex:1 1 120px;font-size:14px;font-weight:600}
+#lookup-demo :is(select,button){background:white;border:1px solid #bca590;border-radius:8px;min-height:42px;padding:6px;color:#39261c;font-size:16px;cursor:pointer}
+#lookup-demo select{width:100%;display:block}
+#lookup-demo table{width:100%;display:table;min-width:0;font:14px/1.4 system-ui;border-collapse:collapse;margin:12px 0}
+#lookup-demo :is(td,th){padding:7px 2px;text-align:center;border:1px solid #e3d7ca;white-space:normal}
+#lookup-demo tr.match>*{background:#ddf5e9;color:#104f40;font-weight:bold}
+#lookup-demo output{display:block;background:#104f40;color:white;border-radius:12px;padding:13px;margin:14px 0;overflow-wrap:anywhere;font-size:15px}
+#lookup-demo code{display:block;white-space:pre-wrap;overflow-wrap:anywhere;background:transparent;color:#ecfff8;font-size:14px;margin:7px 0}
+#lookup-demo output b{color:white}
+#lookup-demo #lk-submit{background:#104f40;color:white;padding:9px 14px}
+#lookup-demo #lk-note{display:block;font-size:15px;margin-top:8px}
+#lookup-demo #lk-options label{display:block;padding:6px;cursor:pointer}
+#lookup-demo input{width:auto;margin-right:8px}
+</style>
+<div class="lk-top"><strong>Price revision desk</strong><a download="lookup-revisions.csv" href="data:text/csv;charset=utf-8,Product%2CSKU%2CPrice_INR%2CRevision%0D%0AFile%2CK07%2C35%2C1%0D%0APen%2CK14%2C15%2C2%0D%0APad%2CK21%2C65%2C3%0D%0AFile%2CK07%2C42%2C4%0D%0AClip%2CK09%2C0%2C5%0D%0A">Download CSV</a></div>
+<table><thead><tr><th></th><th>A<br>Product</th><th>B<br>SKU</th><th>C<br>INR</th><th>D<br>Rev.</th></tr></thead><tbody>
+<tr><th scope="row">2</th><td>File</td><td>K07</td><td>35</td><td>1</td></tr><tr><th scope="row">3</th><td>Pen</td><td>K14</td><td>15</td><td>2</td></tr><tr><th scope="row">4</th><td>Pad</td><td>K21</td><td>65</td><td>3</td></tr><tr><th scope="row">5</th><td>File</td><td>K07</td><td>42</td><td>4</td></tr><tr><th scope="row">6</th><td>Clip</td><td>K09</td><td>0</td><td>5</td></tr></tbody></table>
+<div class="lk-controls"><label>Code<select id="lk-code"><option>K07</option><option>K14</option><option>K21</option><option>K09</option><option>K99</option></select></label>
+<label>Return<select id="lk-return"><option value="C">Price</option><option value="A">Product</option><option value="D">Revision</option></select></label>
+<label>Search order<select id="lk-dir"><option value="-1">Last match</option><option value="1">First match</option></select></label></div>
+<output id="lk-result" aria-live="polite"></output>
+<fieldset id="lk-quiz" style="border:0;padding:0;margin:0;min-width:0"><legend id="lk-question"></legend><a id="lk-replay" href="#lookup-video"></a><div id="lk-options"></div><button type="button" id="lk-submit">Check answer</button><span role="status" id="lk-note"></span></fieldset><div class="wg-inline" id="lk-lesson"></div>
+<script src="/jobe3-career-guides/local/exercise-b4cee967093178158d15a058.js"></script></section>
+<style>
+.worksheet-guide{margin:20px 0;color:#39291d;min-width:0;overflow-wrap:anywhere}
+.worksheet-guide .wg-index{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0}
+.worksheet-guide .wg-index a,.worksheet-guide button.wg-copy,.wg-inline button.wg-copy,#sales-lab .wg-copy{color:#13543f;font:600 14px system-ui;background:white;border:1px solid #b0ccbe;padding:8px 12px;border-radius:9px;text-decoration:none;cursor:pointer}
+.worksheet-guide details{scroll-margin:110px;padding:11px 0;border-top:1px solid #e4d7cb}
+.worksheet-guide summary{font-weight:700;cursor:pointer;line-height:1.5}
+.wg-step{background:#f0f6f1;padding:13px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}
+.worksheet-guide .wg-step code,.wg-inline .wg-step code,#lookup-demo .wg-step code{display:block;white-space:pre-wrap;color:#114a3d;font:14px/1.65 Consolas,monospace;overflow-wrap:anywhere;margin:6px 0 10px;padding:0;background:transparent}
+.wg-step p,.worksheet-guide p{font-size:16px;line-height:1.6;margin:9px 0}
+.wg-inline[hidden]{display:none}
+@media print{.worksheet-guide details>*{display:block}.worksheet-guide .wg-copy,.worksheet-guide nav,.wg-inline{display:none}}
+</style>
+<section class="worksheet-guide" id="worked-guide" aria-label="Worked answers">
+<h3>Answers and formula walkthroughs</h3>
+<p>Open the price revision CSV with headers in A1:D1. Try each formula in an empty cell such as F2. For questions 1 to 4 keep the original row order. Work on a copy for question 5.</p>
+<nav class="wg-index" aria-label="Go to a worked answer">
+<a href="#worked-q1" title="What is the latest price for K07?">Q1</a><a href="#worked-q2" title="Which price does exact VLOOKUP return?">Q2</a><a href="#worked-q3" title="How do you return the product name?">Q3</a><a href="#worked-q4" title="Which item has a recorded zero price?">Q4</a><a href="#worked-q5" title="Which search direction works after sorting newest first?">Q5</a></nav>
+<details id="worked-q1"><summary>Q1. What is the latest price for K07?</summary>
+<div class="wg-step"><strong>Answer &middot; INR 42</strong><code>=XLOOKUP(&quot;K07&quot;,B2:B6,C2:C6,&quot;Missing&quot;,0,-1)</code><button type="button" class="wg-copy">Copy formula</button><p>Search B for the exact code and return the amount from C. Zero selects exact matching. The final -1 starts from the bottom, so row 5 wins over row 2. This works because the source is sorted oldest first.</p></div>
+<a href="#lookup-demo">Back to the exercise</a></details>
+<details id="worked-q2"><summary>Q2. Which price does exact VLOOKUP return?</summary>
+<div class="wg-step"><strong>Answer &middot; INR 35</strong><code>=VLOOKUP(&quot;K07&quot;,B2:D6,2,FALSE)</code><button type="button" class="wg-copy">Copy formula</button><p>B is the first column of the selected table. Its second column is C. FALSE requests an exact match but does not skip earlier records. The first K07 is in row 2.</p></div>
+<a href="#lookup-demo">Back to the exercise</a></details>
+<details id="worked-q3"><summary>Q3. How do you return the product name?</summary>
+<div class="wg-step"><strong>Answer &middot; A2:A6 returns File</strong><code>=XLOOKUP(&quot;K07&quot;,B2:B6,A2:A6,&quot;Missing&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Locate K07 in B2:B6, then take the name at the same position from A2:A6. The return column can sit to the left. Changing the last range to C2:C6 would give a price instead.</p></div>
+<a href="#lookup-demo">Back to the exercise</a></details>
+<details id="worked-q4"><summary>Q4. Which item has a recorded zero price?</summary>
+<div class="wg-step"><strong>Answer &middot; K09 returns 0</strong><code>=XLOOKUP(&quot;K09&quot;,B2:B6,C2:C6,&quot;Missing&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Row 6 exists and C6 is zero. Replace K09 with K99 to see Missing. The fourth argument handles an absent code without turning it into a free product.</p></div>
+<a href="#lookup-demo">Back to the exercise</a></details>
+<details id="worked-q5"><summary>Q5. Which search direction works after sorting newest first?</summary>
+<div class="wg-step"><strong>Answer &middot; First match, INR 42</strong><code>=XLOOKUP(&quot;K07&quot;,B2:B6,C2:C6,&quot;Missing&quot;,0,1)</code><button type="button" class="wg-copy">Copy formula</button><p>Sort all four columns together by revision from largest to smallest. The final 1 starts from the top. Revision 4 now appears before revision 1. Running this formula on the original order returns 35 instead.</p></div>
+<a href="#lookup-demo">Back to the exercise</a></details>
+</section>
+<script src="/jobe3-career-guides/local/exercise-5c950608fe08826f2e7e9d85.js"></script>                                                                                                                                                                                                                                                                                        <h2 id="section-2">XLOOKUP formula in Excel with an example</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Download the CSV and open it with Product in A1 and Revision in D1. Keep the five data rows in their original order. Type K07 in F2. In G2 enter the following formula.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>=XLOOKUP(F2,$B$2:$B$6,$C$2:$C$6,&quot;Missing&quot;,0,-1)</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>F2 contains the code. B2:B6 is the column to scan. C2:C6 is the matching price column. The fourth argument sets the message for an absent code. The zero requests an exact match and the final -1 starts at the bottom. Excel skips K09, finds K07 in row 5 and returns 42.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Change F2 to K14. The price should become 15. If it stays at 42, check whether you typed the literal text &quot;K07&quot; inside the formula instead of referring to F2. The simulator uses a literal code so the displayed examples also work without a separate input cell.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-3">Why VLOOKUP returns 35 even with FALSE</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Put K07 back in F2. In H2 enter the comparison formula.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>=VLOOKUP(F2,$B$2:$D$6,2,FALSE)</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Within B:D, column B counts as 1, C as 2 and D as 3. Selecting 3 returns the revision number. FALSE requires a matching code, but it does not check for a newer revision. Row 2 qualifies first, so H2 shows 35. For an order of 20 files that difference is INR 140.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Before sending the quote, enter =COUNTIF($B$2:$B$6,F2) in I2. A result of 2 tells you the code occurs twice. If the rows refer to different pack sizes, ask for the pack identifier. Searching backwards cannot decide which pack the customer wants.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-4">When the last row is not the latest price</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Make a copy of the CSV and sort all four columns together by revision, largest first. Keep the search code in F2. G2 now shows 35 and H2 shows 42. The source values have not changed. You reversed the order in which the formulas encounter them.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>For an unsorted list in Microsoft 365 or Excel 2021, first identify the highest revision for that SKU. In J2 enter =MAXIFS($D$2:$D$6,$B$2:$B$6,F2). Then use both the code and that revision in K2.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>=XLOOKUP(1,($B$2:$B$6=F2)*($D$2:$D$6=J2),$C$2:$C$6,&quot;Missing&quot;)</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>For K07 the maximum revision is 4. Only the row matching both tests contributes a 1, so the result stays 42 after sorting. If two prices share the same SKU and revision, flag the conflict for review. This method assumes higher numeric revisions supersede lower ones.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-5">How to look left and distinguish zero from missing</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>To retrieve the product name, enter =XLOOKUP(F2,$B$2:$B$6,$A$2:$A$6,&quot;Missing&quot;) in L2. A direct VLOOKUP starting in B cannot return the name from A. In Excel 2016 or 2019 use =INDEX($A$2:$A$6,MATCH(F2,$B$2:$B$6,0)) for the first matching name.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Type K09 in F2. The price cell contains a real zero. Confirm the supplier intended it before quoting. Now enter K99. XLOOKUP displays Missing and exact VLOOKUP returns #N/A. Replacing both outcomes with zero could turn an unknown price into a free item.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-6">A short answer for an Excel interview</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>I would confirm whether the product code is unique and ask which price is valid. For a revision log sorted oldest first, I would use an exact XLOOKUP from the bottom. If the sort order can change, I would match both SKU and highest revision. Before sharing the file I would check the Excel version used by the recipient.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p><a href="/jobe3-career-guides/online-jobs/vlookup-practice-online/">Practise exact VLOOKUP with duplicate product codes</a></p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p><a href="/jobe3-career-guides/online-jobs/excel-data-cleaning-practice/">Clean conflicting order lines before a lookup</a></p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p><a href="/jobe3-career-guides/online-jobs/excel-interview-questions-for-freshers/">Prepare for Excel interview questions</a></p>
+                                                                                                                                                                                                                                                                                                    <p>Practice. <a href="/jobe3-career-guides/online-jobs/index-match-formula-in-excel/">Match a product and city with INDEX MATCH</a>.</p>
+                                                                                    <section class="jobe-resource" id="sources" aria-labelledby="sources-title">
+                        <h2 id="sources-title">Sources and application links</h2>
+                        <ul class="jobe-links">                            <li><a href="https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929">Microsoft Support - XLOOKUP function <span aria-hidden="true">↗</span></a></li>
+                                                    <li><a href="https://support.microsoft.com/en-us/office/vlookup-function-0bbc8083-26fe-4963-8ab8-93a18ad188a1">Microsoft Support - VLOOKUP function <span aria-hidden="true">↗</span></a></li>
+                        </ul>
+                    </section>
+                                                    <section class="jobe-resource" id="related" aria-labelledby="related-title">
+                        <nav aria-label="Adjacent guides">                        <p><a href="/jobe3-career-guides/online-jobs/vlookup-practice-online/">Previous · VLOOKUP Practice Online | 30 Exercises with Answers &amp; Excel Files</a></p>
+                        </nav>                        <h2 id="related-title">Related guides</h2>
+                        <ul class="jobe-links">                            <li><a href="/jobe3-career-guides/online-jobs/pivot-table-practice/">Pivot Table Practice Online | Excel Exercises &amp; CSV Download <span aria-hidden="true">→</span></a>
+                            <p>Build a live pivot table from sales data, practise Sum and Count, filter paid orders and download the source sheet for three Excel exercises with answers.</p></li>
+                                                    <li><a href="/jobe3-career-guides/online-jobs/attendance-sheet-in-excel/">Monthly Attendance Sheet in Excel with Formulas | Free XLSX <span aria-hidden="true">→</span></a>
+                            <p>Edit an employee or student register online. Mark half days, choose how leave counts and download an Excel workbook with daily and monthly totals.</p></li>
+                                                    <li><a href="/jobe3-career-guides/online-jobs/back-office-interview-questions/">Back Office Interview Questions and Answers With an Excel Test <span aria-hidden="true">→</span></a>
+                            <p>Practise back office executive interview questions for freshers in India. Download an Excel test, score 15 decisions and explain your shift handover.</p></li>
+                                                    <li><a href="/jobe3-career-guides/online-jobs/back-office-work-from-home-jobs/">Back Office Work From Home Jobs in India | Fresher Excel Test <span aria-hidden="true">→</span></a>
+                            <p>Find remote back office roles in India, check voice and shift requirements, and practise an order queue with Excel formulas and a scored handover test.</p></li>
+                        </ul>
+                    </section>
+                            </div>
+        </div>
+            </article>
+</main>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/career-footer.css?v=1">
+<footer class="bw-foot">
+  <div class="bw-foot-inner">
+    <div class="bw-foot-grid">
+      <div class="bw-foot-intro">
+        <a href="/jobe3-career-guides/" class="bw-foot-name">BIG <span>WINNER</span></a>
+        <p>Explore jobs in India, practise workplace skills and prepare for interviews.</p>
+                <a class="bw-foot-video" href="https://www.youtube.com/@BigWinnerJobe3" target="_blank" rel="noopener noreferrer">
+          <svg width="19" height="14" viewBox="0 0 19 14" aria-hidden="true"><rect width="19" height="14" rx="4" fill="currentColor"/><path d="M7 3.6 13 7l-6 3.4Z" fill="#32221c"/></svg>
+          YouTube channel <span aria-hidden="true">↗</span>
+        </a>
+              </div>
+            <nav class="bw-foot-links" aria-label="Footer Job guides">
+        <h2>Job guides</h2>
+                <a href="/jobe3-career-guides/part-time-jobs/">Part-time jobs</a>
+                <a href="/jobe3-career-guides/online-jobs/">Online jobs</a>
+                <a href="/jobe3-career-guides/remote-work/">Work from home</a>
+                <a href="/jobe3-career-guides/student-jobs/">Student jobs</a>
+                <a href="/jobe3-career-guides/accounting-jobs/">Accounting jobs</a>
+              </nav>
+            <nav class="bw-foot-links" aria-label="Footer Free tools">
+        <h2>Free tools</h2>
+                <a href="/jobe3-career-guides/online-jobs/excel-practice-online/">Excel practice</a>
+                <a href="/jobe3-career-guides/remote-work/typing-test-for-data-entry/#english-speed">Typing speed test</a>
+                <a href="/jobe3-career-guides/online-jobs/data-entry-excel-practice-sheet/">Data entry practice</a>
+                <a href="/jobe3-career-guides/remote-work/part-time-job-resume-india/#resume-builder">Resume builder</a>
+                <a href="/jobe3-career-guides/free-job-practice-tools/">All practice tools</a>
+              </nav>
+            <nav class="bw-foot-links" aria-label="Footer Resources">
+        <h2>Resources</h2>
+                <a href="/jobe3-career-guides/watch/">Video tutorials</a>
+                <a href="/jobe3-career-guides/online-jobs/excel-interview-questions-for-freshers/">Excel interviews</a>
+                <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Check a job offer</a>
+                <a href="/jobe3-career-guides/upi/">UPI guides</a>
+                <a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
+                <a href="https://jobe3.com/publishers/">Publisher partnerships</a>
+                <a href="https://jobe3.com/blog.html">All guides</a>
+              </nav>
+          </div>
+    <span id="Contact_us" aria-hidden="true"></span>
+        <section class="bw-foot-app" aria-labelledby="bw-app-heading">
+      <div>
+        <h2 id="bw-app-heading">BIG WINNER Android app</h2>
+        <p>This payment app is separate from our free job guides and practice tools.</p>
+        <div class="bw-foot-help">
+          <a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+          <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Installation guide</a>
+        </div>
+      </div>
+      <div class="bw-foot-actions">
+        <a href="https://jobe3.com/big-winner-guides/android-apk-download/" data-jobe-click="apk">
+          <svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>
+          Download APK
+        </a>
+        <a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+        <a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
+    </section>
+        <div class="bw-foot-end">
+      <small>© 2026 BIG WINNER</small>
+      <nav aria-label="Site policies">
+        <a href="https://jobe3.com/privacy-policy.html">Privacy Policy</a>
+        <a href="https://jobe3.com/terms-service.html">Terms of Service</a>
+        <a href="https://jobe3.com/sitemap.xml">Sitemap</a>
+      </nav>
+      <a class="bw-foot-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+    <link rel="stylesheet" href="/jobe3-career-guides/template/shared/contact-float.css?v=visible2">
+<div class="jobe-float" role="group" aria-label="BIG WINNER app support">
+<a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M2.1 10.5 20.7 3c1.2-.46 1.8.32 1.6 1.55l-3.16 15.12c-.24 1.12-.95 1.4-1.87.78l-7.02-5.19c-.82-.57-.49-1.02-.04-1.46l7.06-6.52c.49-.47.13-.75-.41-.39l-9.35 5.9c-.56.34-1.11.4-1.88.17l-3.52-1.1c-1.18-.37-1.16-.91-.01-1.36Z"/></svg>
+<span>Telegram</span>
+</a>
+<a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 1a10.9 10.9 0 0 0-9.46 16.3L1 23l5.84-1.53A10.9 10.9 0 1 0 12 1Zm0 1.95A8.95 8.95 0 1 1 7.5 19.6l-.36-.21-3.4.9.92-3.31-.23-.38A8.95 8.95 0 0 1 12 2.95Z"/><path d="M8.12 6.8c.28-.24.56-.24.91-.24.43 0 .58.08.75.5l1.07 2.57c.11.28.06.48-.11.74l-.83 1.02c-.15.19-.16.37-.03.57a8.97 8.97 0 0 0 4.12 3.5c.27.11.44.08.61-.14l1.14-1.41c.19-.24.36-.28.67-.15l2.43 1.16c.29.14.4.27.36.59-.13 1.76-1.57 2.69-3.11 2.61-3.65-.22-9.29-5.06-9.19-8.83.02-.99.51-1.91 1.21-2.49Z"/></svg>
+<span>WhatsApp</span>
+</a>
+</div>
+<script src="/jobe3-career-guides/local/exercise-380f56a785e73dad75394f53.js"></script>
+
+<script type="application/json" id="practice-data">["\/online-jobs\/xlookup-vs-vlookup\/#lookup-demo"]</script>
+<script defer src="/jobe3-career-guides/template/shared/practice-activity.js?v=3"></script>
+</body>
+</html>

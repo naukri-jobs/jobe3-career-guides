@@ -1,0 +1,76 @@
+body:has(#widget-library) .jobe-intro .jobe-wrap,#widget-library{width:min(1230px,calc(100% - 48px));max-width:1230px}
+body:has(#widget-library) .jobe-intro .jobe-lead{line-height:1.55;margin-bottom:0;max-width:860px}
+#widget-library{margin-top:22px}
+#widget-library .wl-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+#widget-library .wl-heading h2{margin:0;font:750 clamp(20px,2vw,26px)/1.25 system-ui}
+.wl-heading a,.wl-extras a{color:var(--eb);font-size:14px;font-weight:650}
+#widget-library .wl-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#widget-library .wl-cards article{min-width:0;margin:0;padding:0;box-shadow:0 5px 16px #67351809}
+#widget-library .wl-featured article{border-color:#e9c3a6;box-shadow:0 6px 20px #6735180f}
+#widget-library .wl-shot{padding:16px 20px 0;background:linear-gradient(130deg,#faebd9,#f8dec7);overflow:hidden;aspect-ratio:2.6}
+#widget-library .wl-shot img{width:100%;max-width:none;margin:0}
+#widget-library .wl-copy{padding:18px;gap:7px}
+#widget-library .wl-copy h3{margin:0;font:700 19px/1.22 system-ui}
+#widget-library .wl-featured h3{font-size:clamp(21px,1.8vw,25px);letter-spacing:-.03em}
+#widget-library .wl-copy h3 a,#widget-library .wl-copy .wl-alt{background:none;color:inherit;font:inherit;display:inline;padding:0;border:none;box-shadow:none;text-align:left;flex:none;min-height:0}
+#widget-library .wl-copy .wl-alt{color:var(--eb);font:650 14px/1.5 system-ui;margin-top:auto;padding:4px 0}
+#widget-library .wl-copy h3 a:hover,#widget-library .wl-copy .wl-alt:hover{text-decoration:underline}
+#widget-library .wl-copy p{font:400 15px/1.5 system-ui;margin:0 0 6px}
+#widget-library .wl-copy div{padding-top:6px;flex-wrap:nowrap}
+#widget-library .wl-featured .wl-copy div{margin-top:0}
+#widget-library .wl-copy div a{display:grid;place-items:center;white-space:nowrap;background:white;color:var(--eb);border-color:#dfbfa9;font-size:14px}
+#widget-library .wl-copy div a:first-child{background:var(--eb);color:white;border-color:var(--eb);flex:1.45}
+#widget-library .wl-copy div a:hover{filter:brightness(.93)}
+#widget-library .wl-copy small{font-size:11px;letter-spacing:.055em}
+#browse{margin-top:32px;scroll-margin-top:90px}
+#widget-library .wl-filter{border-top:1px solid var(--stroke);padding-top:22px}
+#widget-library .wl-filter input{width:min(330px,100%)}
+#widget-library .wl-rest .wl-alt{display:none}
+#widget-library .wl-meta{margin:12px 0 16px}
+.wl-extras{display:grid;gap:10px;margin-top:24px}
+.wl-extras details{border:1px solid var(--stroke);border-radius:14px;padding:16px;background:#fffdfb}
+.wl-extras summary{cursor:pointer;font-weight:700}
+#skill-progress>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:10px;margin-top:14px}
+#skill-progress>div>div{padding:12px;background:#fff8f0;border-radius:10px;overflow-wrap:anywhere}
+#skill-progress a{display:block;padding:8px 0}
+@media(max-width:960px){
+#widget-library,body:has(#widget-library) .jobe-intro .jobe-wrap{width:calc(100% - 28px)}
+#widget-library .wl-cards{gap:12px}
+#widget-library .wl-copy{padding:12px}
+#widget-library .wl-copy div a{font-size:13px}
+#widget-library .wl-filter input{width:100%}
+}
+@media(max-width:810px){
+#widget-library .wl-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+#widget-library .wl-featured{grid-template-columns:1fr}
+#widget-library .wl-featured article{display:grid;grid-template-columns:minmax(0,32%) 1fr}
+#widget-library .wl-featured .wl-shot{aspect-ratio:auto;padding:10px;display:flex;align-items:center}
+#widget-library .wl-featured img{border-radius:7px}
+}
+@media(max-width:590px){
+#widget-library .wl-cards{grid-template-columns:1fr}
+#widget-library .wl-featured article{display:block;position:relative}
+#widget-library .wl-featured .wl-copy{padding:15px;gap:5px}
+#widget-library .wl-featured .wl-shot{position:absolute;right:12px;top:12px;width:70px;height:50px;border-radius:8px;padding:4px}
+#widget-library .wl-featured :is(h3,small){margin-right:72px}
+#widget-library .wl-featured h3{font-size:19px}
+#widget-library .wl-featured small{font-size:10px}
+#widget-library .wl-featured p{margin:7px 0 0;font-size:14px}
+#widget-library .wl-heading a{font-size:12px}
+#widget-library .wl-meta{font-size:12px}
+#widget-library .wl-filter div{gap:5px}
+#widget-library .wl-filter button{font-size:13px}
+body:has(#widget-library) .jobe-intro .jobe-lead{font-size:15px}
+}
+body:has(#widget-library) .jobe-breadcrumb ol{margin-bottom:6px}
+body:has(#widget-library) .jobe-intro{padding:10px 0}
+#widget-library{margin-top:14px;overflow-anchor:none}
+@media(max-width:590px){
+body:has(#widget-library) .jobe-intro h1{font-size:23px;margin:6px 0}
+body:has(#widget-library) .jobe-intro .jobe-lead{font-size:14px;line-height:1.4}
+#widget-library .wl-featured .wl-copy{padding:12px;gap:3px}
+#widget-library .wl-featured .wl-shot{height:41px;top:10px}
+#widget-library .wl-featured p{margin-top:5px;line-height:1.35}
+#widget-library .wl-featured .wl-copy div{padding-top:2px}
+#widget-library .wl-heading{margin-bottom:10px}
+}

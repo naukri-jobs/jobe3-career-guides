@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-layout="full" data-tone="rust" data-theme="light">
+<head><meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/local/embed-options.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MIS target variance</title>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-lessons.css?v=2"><meta name="jobe3-source" content="3daa1b554dd45645f338966013d678a51aaca5fcf6af1e0b740396080b1838d4"><meta name="jobe3-static-release" content="v3"></head>
+<body class="embed" data-practice="mis-variance"><main class="jobe-text">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
+<script src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
+<section id="mis-variance" class="ir" aria-label="Explain the target gap" data-manual-finish>
+  <header><span>MIS review · 6 checks</span><strong>Explain the target gap</strong></header>
+  <div class="ir-content">
+    <p>Both branches submitted final figures for the same cut-off. Calculate achievement as actual sales divided by target. For each variance use actual minus target. Enter percentages as numbers without the % sign.</p>
+    <dl>      <div><dt>A1 · Branch</dt><dd>B · Target (INR) / C · Actual (INR)</dd></div>
+          <div><dt>Row 2 · Pune</dt><dd>80,000 / 72,000</dd></div>
+          <div><dt>Row 3 · Delhi</dt><dd>20,000 / 24,000</dd></div>
+    </dl>
+    <p class="lesson-tip">Answer every question, then check your score. Review the reasoning under each answer or open the worked example below.</p>    <form autocomplete="off" hidden>
+          <div class="ir-task" data-mode="number">
+        <label for="mis-variance-0">1. Pune achievement (%)</label>
+                <input id="mis-variance-0" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="mis-variance-0-why">
+                <small id="mis-variance-0-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="number">
+        <label for="mis-variance-1">2. Delhi achievement (%)</label>
+                <input id="mis-variance-1" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="mis-variance-1-why">
+                <small id="mis-variance-1-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="number">
+        <label for="mis-variance-2">3. Overall achievement (%)</label>
+                <input id="mis-variance-2" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="mis-variance-2-why">
+                <small id="mis-variance-2-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="number">
+        <label for="mis-variance-3">4. Signed variance for both branches together (INR)</label>
+                <input id="mis-variance-3" type="text" maxlength="100" required autocapitalize="off" spellcheck="false"  aria-describedby="mis-variance-3-why">
+                <small id="mis-variance-3-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="choice">
+        <label for="mis-variance-4">5. Your lead reports 105%. Which calculation explains that result?</label>
+                <select id="mis-variance-4" required aria-describedby="mis-variance-4-why"><option value="">Choose an answer</option>
+          <option>The ratio of combined sales to target</option><option>The mean of the two percentages</option><option>A missing Delhi return</option>        </select>
+                <small id="mis-variance-4-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="choice">
+        <label for="mis-variance-5">6. A depot has zero target and positive sales. How should its own rate appear?</label>
+                <select id="mis-variance-5" required aria-describedby="mis-variance-5-why"><option value="">Choose an answer</option>
+          <option>100% because it made a sale</option><option>0% because the target is zero</option><option>N/A with the sales amount shown separately</option>        </select>
+                <small id="mis-variance-5-why" hidden></small>
+      </div>
+          <div class="ir-actions"><button type="submit">Check my answers</button><button type="reset">Start over</button></div>
+      <div class="ir-result" tabindex="-1" hidden><strong></strong><button type="button">Review first mistake</button>
+              </div>
+    </form>
+    <details><summary>Worked answers and interview response</summary>
+      <ol>        <li><b>90</b> <span>=C2/B2 gives 0.90. With percentage formatting the cell displays 90%.</span></li>
+              <li><b>120</b> <span>=C3/B3 gives 1.20. The branch exceeded its target by INR 4,000.</span></li>
+              <li><b>96</b> <span>=SUM(C2:C3)/SUM(B2:B3) divides 96,000 by 100,000. An average of the two rates would give Delhi as much weight as Pune.</span></li>
+              <li><b>-4000</b> <span>=SUM(C2:C3)-SUM(B2:B3). Pune is 8,000 short and Delhi is 4,000 ahead. The remaining gap is 4,000.</span></li>
+              <li><b>The mean of the two percentages</b> <span>(90 + 120) / 2 gives 105%. That answers a question about the average branch, while total achievement weights each branch by its target.</span></li>
+              <li><b>N/A with the sales amount shown separately</b> <span>There is no denominator for the depot rate. Show sales and flag the missing basis. Confirm the reporting policy for the group total.</span></li>
+      </ol>
+      <p>“We reached 96% of the INR 100,000 target. Pune finished INR 8,000 below plan. Delhi recovered half that gap, leaving a shortfall of INR 4,000.”</p>
+    </details>
+    <div class="ir-actions">
+      <a download="mis-variance.txt" href="data:text/plain;charset=utf-8,MIS%20executive%20interview%20questions%20on%20target%20variance%0A%0ABoth%20branches%20submitted%20final%20figures%20for%20the%20same%20cut-off.%20Calculate%20achievement%20as%20actual%20sales%20divided%20by%20target.%20For%20each%20variance%20use%20actual%20minus%20target.%20Enter%20percentages%20as%20numbers%20without%20the%20%25%20sign.%0A%0AA1%20%C2%B7%20Branch%20%20%20%20B%20%C2%B7%20Target%20%28INR%29%20%2F%20C%20%C2%B7%20Actual%20%28INR%29%0ARow%202%20%C2%B7%20Pune%20%20%20%2080%2C000%20%2F%2072%2C000%0ARow%203%20%C2%B7%20Delhi%20%20%20%2020%2C000%20%2F%2024%2C000%0A%0A1.%20Pune%20achievement%20%28%25%29%0A%0A2.%20Delhi%20achievement%20%28%25%29%0A%0A3.%20Overall%20achievement%20%28%25%29%0A%0A4.%20Signed%20variance%20for%20both%20branches%20together%20%28INR%29%0A%0A5.%20Your%20lead%20reports%20105%25.%20Which%20calculation%20explains%20that%20result%3F%0A-%20The%20ratio%20of%20combined%20sales%20to%20target%0A-%20The%20mean%20of%20the%20two%20percentages%0A-%20A%20missing%20Delhi%20return%0A%0A6.%20A%20depot%20has%20zero%20target%20and%20positive%20sales.%20How%20should%20its%20own%20rate%20appear%3F%0A-%20100%25%20because%20it%20made%20a%20sale%0A-%200%25%20because%20the%20target%20is%20zero%0A-%20N%2FA%20with%20the%20sales%20amount%20shown%20separately%0A%0AANSWER%20KEY%0A%0A1.%2090%0A%3DC2%2FB2%20gives%200.90.%20With%20percentage%20formatting%20the%20cell%20displays%2090%25.%0A%0A2.%20120%0A%3DC3%2FB3%20gives%201.20.%20The%20branch%20exceeded%20its%20target%20by%20INR%204%2C000.%0A%0A3.%2096%0A%3DSUM%28C2%3AC3%29%2FSUM%28B2%3AB3%29%20divides%2096%2C000%20by%20100%2C000.%20An%20average%20of%20the%20two%20rates%20would%20give%20Delhi%20as%20much%20weight%20as%20Pune.%0A%0A4.%20-4000%0A%3DSUM%28C2%3AC3%29-SUM%28B2%3AB3%29.%20Pune%20is%208%2C000%20short%20and%20Delhi%20is%204%2C000%20ahead.%20The%20remaining%20gap%20is%204%2C000.%0A%0A5.%20The%20mean%20of%20the%20two%20percentages%0A%2890%20%2B%20120%29%20%2F%202%20gives%20105%25.%20That%20answers%20a%20question%20about%20the%20average%20branch%2C%20while%20total%20achievement%20weights%20each%20branch%20by%20its%20target.%0A%0A6.%20N%2FA%20with%20the%20sales%20amount%20shown%20separately%0AThere%20is%20no%20denominator%20for%20the%20depot%20rate.%20Show%20sales%20and%20flag%20the%20missing%20basis.%20Confirm%20the%20reporting%20policy%20for%20the%20group%20total.%0A%0ASAMPLE%20INTERVIEW%20RESPONSE%0AWe%20reached%2096%25%20of%20the%20INR%20100%2C000%20target.%20Pune%20finished%20INR%208%2C000%20below%20plan.%20Delhi%20recovered%20half%20that%20gap%2C%20leaving%20a%20shortfall%20of%20INR%204%2C000.">Download questions &amp; key (.txt)</a>
+      <button type="button" hidden class="ir-print">Print / Save PDF</button>
+    </div>
+  </div>
+  <script src="/jobe3-career-guides/local/exercise-b878a13239c7f85ca258ec51.js"></script>
+</section>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?v=6"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
+</main>
+<footer><a target="_blank" rel="noopener noreferrer" href="/jobe3-career-guides/online-jobs/mis-excel-interview-questions/">Powered by Jobe3 ↗</a></footer>
+<script defer src="/jobe3-career-guides/template/shared/embedded.js?v=5"></script><script defer src="/jobe3-career-guides/template/shared/embed-height.js?v=3"></script></body></html>

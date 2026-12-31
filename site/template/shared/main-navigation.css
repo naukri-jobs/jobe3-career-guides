@@ -1,0 +1,119 @@
+.jn{
+  --ink:#37241c;--rust:#983b13;--line:#efdbc9;--green:#105747;
+  background:#fffcf8;color:var(--ink);border-bottom:1px solid var(--line);
+  position:relative;z-index:1020;font:600 15px/1.4 system-ui,sans-serif
+}
+.jn *{box-sizing:border-box}
+.jn .jn-bar,.jn .jn-menu{display:flex;align-items:center;gap:clamp(4px,.65vw,12px)}
+.jn .jn-bar{position:relative;width:94%;max-width:1260px;min-height:76px;margin:auto}
+.jn .jn-home{margin-right:auto;display:flex;align-items:center;min-height:44px}
+.jn .jn-home img{display:block;width:186px;height:auto}
+.jn a,.jn summary,.jn button{font:inherit;text-decoration:none;color:inherit;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+.jn details{margin:0;padding:0;border:0;position:static;background:none}
+.jn summary,.jn .jn-sources,.jn .jn-toggle{
+  display:flex;align-items:center;justify-content:center;gap:9px;list-style:none;
+  min-height:44px;padding:0 clamp(9px,.9vw,16px);border-radius:10px;margin:0
+}
+.jn summary::-webkit-details-marker{display:none}
+.jn summary svg{display:none}
+.jn summary::after{
+  content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.6px 1.6px 0;
+  transform:rotate(45deg);margin:-3px 1px 0 2px
+}
+.jn details[open] summary::after{transform:rotate(225deg);margin-top:4px}
+.jn summary:hover,.jn details[open] summary,.jn .jn-sheet a:hover,.jn .jn-sheet a[aria-current]{
+  color:var(--rust);background:#fff0df
+}
+.jn .jn-active:not([open]) summary{color:var(--rust)}
+.jn [data-group="Free Tools"] summary{color:#fff;background:var(--green);padding-inline:16px;font-weight:700}
+.jn [data-group="Free Tools"] summary svg{display:block}
+.jn details[data-group="Free Tools"]:is(:hover,[open],.jn-active) summary{background:#093f34;color:white}
+.jn .jn-sources{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+.jn .jn-toggle{
+  background:#fff5ea;border:1px solid #e9c4a8;color:var(--rust);font-weight:700;
+  min-width:102px;padding:0 13px
+}
+.jn .jn-toggle[hidden],.jn .jn-toggle[aria-expanded=false] path+path,
+.jn .jn-toggle[aria-expanded=true] path:first-child{display:none}
+.jn :focus-visible{outline:3px solid #15705a;outline-offset:2px}
+.jn .jn-menu{position:relative}
+.jn .jn-sheet{
+  position:absolute;top:calc(100% + 10px);left:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px;width:560px;max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px);
+  overflow:auto;padding:20px;background:white;border:1px solid var(--line);border-radius:16px;
+  box-shadow:0 14px 38px #502b171f
+}
+.jn details:nth-child(n+4) .jn-sheet{right:0;left:auto}
+.jn .jn-wide{width:760px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.jn .jn-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--rust);margin:6px 10px 10px}
+.jn .jn-sheet a{display:flex;align-items:center;min-height:44px;padding:9px 10px;border-radius:8px;white-space:normal}
+@media(min-width:1101px) and (max-width:1220px){
+  .jn .jn-menu{gap:4px}
+  .jn summary,.jn .jn-sources{padding-inline:8px}
+  .jn-with-sources .jn-home img{width:164px}
+}
+@media(min-width:1101px){.jn .jn-toggle{display:none}}
+@media(max-width:1100px){
+  .jn .jn-bar{flex-wrap:wrap;min-height:68px;gap:8px}
+  .jn .jn-sources{order:1;padding:0 5px}
+  .jn .jn-toggle{order:2}
+  .jn .jn-menu{
+    order:3;display:block;width:100%;padding:8px 0 12px;
+    max-height:calc(100vh - 86px);max-height:calc(100dvh - 86px - env(safe-area-inset-bottom));
+    overflow:auto;overscroll-behavior:contain
+  }
+  .jn.ready:not(.expanded) .jn-menu{display:none}
+  .jn.ready .jn-menu{
+    position:absolute;top:100%;left:0;overflow-anchor:none;
+    background:#fffcf8;border:1px solid var(--line);padding:8px;
+    border-radius:0 0 16px 16px;box-shadow:0 18px 26px #44200f1c
+  }
+  .jn .jn-sheet{width:100%;position:static;border:0;box-shadow:none;max-height:none;padding:6px 8px 12px;gap:10px;background:#fff}
+  .jn summary,.jn [data-group="Free Tools"] summary{justify-content:flex-start;padding:0 14px;min-height:50px;gap:12px;font-size:16px}
+  .jn summary svg{display:block;color:var(--rust)}
+  .jn [data-group="Free Tools"] svg{color:inherit}
+  .jn summary::after{margin-left:auto}
+  .jn details+details{border-top:1px solid #f3e6da}
+  .jn details:last-child{margin-top:5px;border:0}
+  .jn details[open] summary{position:sticky;top:0;z-index:1}
+  .jn .jn-label{margin:13px 10px 4px}
+  .jn .jn-sheet a{font-weight:550}
+  .jn .jn-sheet>div+div{border-left:1px solid var(--line);padding-left:8px}
+}
+@media(max-width:700px){
+  .jn .jn-bar{width:calc(100% - 28px);min-height:66px}
+  .jn .jn-home img{width:clamp(150px,46vw,180px)}
+  .jn .jn-sheet{grid-template-columns:1fr;gap:2px}
+  .jn .jn-sheet>div+div{border:0;border-top:1px solid var(--line);padding-left:0}
+  .jn .jn-sheet a{padding-right:52px}
+  .jn-with-sources .jn-bar{gap:4px}
+  .jn-with-sources .jn-home img{width:clamp(115px,calc(100vw - 207px),175px)}
+  .jn-with-sources .jn-sources{font-size:14px}
+  .jn-with-sources .jn-toggle{min-width:89px;padding:0 8px;gap:6px}
+}
+/* On short screens the fixed contact buttons overlap the right edge of the menu. */
+@media(max-width:1100px) and (max-height:840px){
+  .jn summary,.jn [data-group="Free Tools"] summary{padding-right:58px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .jn summary::after{transition:transform .16s ease}
+  .jn summary,.jn .jn-sheet a{transition:background-color .16s ease,color .16s ease}
+}
+
+.jn .jn-videos{display:flex;align-items:center;min-height:44px;gap:7px;border-radius:10px;padding:0 10px}
+.jn .jn-videos:hover,.jn .jn-videos.jn-active{background:#fff0df;color:var(--rust)}
+.jn .jn-videos svg{color:var(--rust)}
+@media(min-width:1311px){
+ .jn-with-sources .jn-menu{gap:4px}
+ .jn-with-sources summary,.jn-with-sources .jn-sources{padding-inline:10px}
+}
+@media(min-width:1101px) and (max-width:1310px){
+ .jn .jn-menu{gap:2px}
+ .jn summary,.jn .jn-sources,.jn .jn-videos{padding-inline:7px;gap:5px}
+ .jn [data-group="Free Tools"] summary{padding-inline:10px}
+ .jn .jn-videos svg{display:none}
+ .jn .jn-menu{font-size:14px}
+}
+@media(max-width:1100px){
+ .jn .jn-videos{min-height:50px;border-top:1px solid var(--line);border-radius:0;gap:12px;font-size:16px;padding:0 14px}
+}

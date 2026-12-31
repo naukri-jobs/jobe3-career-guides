@@ -1,0 +1,73 @@
+#lab-fields,.lab-options form,.lab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));align-items:end;gap:8px}
+#builder #lab-fields input,.lab-options input,#class-tools input{box-sizing:border-box;width:100%;min-width:0;border:1px solid #cbb8a8;border-radius:9px;padding:10px;font:16px system-ui}
+#builder #lab-fields label,.lab-options form label{min-width:0;margin:0}
+#builder #lab-advanced,#class-tools,.lab-report,.lab-options,.plus-panel{margin:12px 0;padding:14px;border:1px solid var(--line,#e8d9cb);border-radius:14px;background:var(--wash,#fff7ee);overflow-wrap:anywhere}
+.lab-options strong{display:flex;align-items:center;gap:10px}
+.lab-options img{max-width:86px;max-height:42px}
+.lab-options details,.lab-report details{margin:0;border:0;padding:4px 0}
+.lab-options summary,#builder #lab-advanced summary,#class-tools summary{cursor:pointer;font-weight:650}
+#lab-advanced p,#class-tools p{font-size:14px}
+#lab-advanced button{width:100%;margin-top:12px}
+.lab-report h3{font-size:24px;margin:4px 0;color:var(--link)}
+.lab-report .bar,.plus-panel .bar{justify-content:flex-start}
+.lab-report a,.lab-options summary{color:var(--link)}
+.lab-report .bar button,.plus-panel button{min-height:44px}
+.lab-report canvas,.lab-plot{width:100%;display:block}
+.lab-report output,.plus-panel output{display:block}
+#builder #class-tools{grid-column:1/-1}
+#class-tools li{margin:8px 0}
+#class-tools button{margin:6px 4px 0 0}
+.lab-options + h2{margin-top:8px}
+#mini-sheet .gridbox td.range{background:var(--wash);box-shadow:inset 0 0 0 2px var(--link)}
+#mini-sheet .gridbox td.range input{background:transparent}
+#mini-sheet #preview{white-space:pre-wrap}
+#mini-sheet .bar{justify-content:flex-start}
+#mini-sheet #bar{font-size:16px}
+#mini-sheet #exam-clock{font-weight:700;position:sticky;top:0;background:var(--paper);display:block;z-index:2}
+#resume-builder .cv-options{max-height:380px;overflow:auto;padding:4px}
+#resume-builder .cv-paper{max-width:110px}
+#resume-builder .cv-tile{overflow-wrap:anywhere}
+#resume-builder .cv-pages:empty{display:none}
+#resume-builder .plus-panel input[type=checkbox]{width:auto;display:inline;vertical-align:middle;margin:0 6px}
+@media(max-width:480px){.lab-options form{grid-template-columns:repeat(2,minmax(0,1fr))}.lab-options select{padding-inline:4px}.lab-report,.lab-options,.plus-panel{padding:10px}}
+.lab-options input[type=checkbox]{width:auto;min-height:0;vertical-align:middle}.lab-options select,.lab-options textarea{max-width:100%;box-sizing:border-box}.lab-options{overflow-wrap:anywhere}
+
+.lab-keys{margin:12px auto;max-width:550px}
+.lab-keys div{display:flex;justify-content:center;gap:3px;margin:3px 0}
+.lab-keys kbd{border:1px solid var(--line,#caaf92);border-radius:5px;text-align:center;line-height:2.1;flex:0 1 9%;font-size:13px}
+.lab-keys kbd:only-child{flex-basis:48%}
+.lab-keys .next{outline:2px solid var(--link,#bd5729);font-weight:bold}
+.entry-work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:14px;align-items:start}
+.entry-paper{position:sticky;top:0;z-index:2;padding:8px;background:var(--wash,#f9eee0);border-radius:10px;font-size:13px}
+.entry-paper canvas{display:block;width:100%;margin:6px auto 0;max-width:430px;border-radius:6px}
+.entry-work .current-record b{display:none}
+.entry-work .current-record{outline:2px solid var(--link,#ad552c)}
+.entry-work input{scroll-margin-top:80px}
+@media(max-width:780px){.entry-work{display:block}.entry-paper canvas{width:min(100%,320px)}.entry-work input{scroll-margin-top:240px}.entry-work .ed-card b{display:block}}
+@media(max-height:520px){.entry-paper{position:static}.entry-work .ed-card b{display:block}}
+
+.support-thread{max-height:260px;overflow:auto;display:grid;gap:8px;margin:10px 0}
+.support-thread p{max-width:88%;margin:0;padding:10px 14px;border-radius:14px;text-align:left;overflow-wrap:anywhere}
+.support-thread .customer{background:#e9eff7;color:#213c58;justify-self:start}
+.support-thread .agent{background:#166351;color:white;justify-self:end}
+.lab-options textarea{width:100%;padding:10px;font:16px system-ui}
+@media(min-width:980px){body[data-practice=resume-builder] #resume-builder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 18px;align-items:start}
+#resume-builder>*{grid-column:1}
+#resume-builder .cv-pages{grid-column:2;grid-row:1 / span 16;position:sticky;top:12px;max-height:90vh;overflow:auto}}
+
+.typing-word{background:rgba(225,148,44,.2);border-radius:3px}
+#et-source [data-type=missing]{text-decoration:underline dashed 2px}
+#et-source [data-type=extra]{color:#883686;background:#fce3ff}
+body:has(.et.busy) .lab-options{display:none}
+.et.finished .lab-keys,.et.finished .lab-keys+.bar{display:none}
+#mini-sheet #bar{font:16px ui-monospace,monospace}
+
+.entry-work .ed-card[hidden]{display:none!important}
+.entry-nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.entry-nav button{min-height:40px;font-size:14px}
+#mini-sheet .book-tab[aria-pressed=true]{background:#176352;color:#fff}
+#mini-sheet .bar{flex-wrap:wrap}
+#mini-sheet .bar button{overflow-wrap:anywhere;max-width:100%}
+.exam-summary{padding:10px;border-left:3px solid var(--link,#9f451d);font-size:14px}
+.busy .exam-summary{display:none}
+@media(max-width:540px){.entry-nav button{flex:1 1 28%;padding:6px 4px}.entry-work .entry-paper canvas{width:min(100%,260px)}}

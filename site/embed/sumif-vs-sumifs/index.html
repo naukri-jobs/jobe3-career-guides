@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-layout="full" data-tone="rust" data-theme="light">
+<head><meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/local/embed-options.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SUMIF vs SUMIFS</title>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-lessons.css?v=2"><meta name="jobe3-source" content="3daa1b554dd45645f338966013d678a51aaca5fcf6af1e0b740396080b1838d4"><meta name="jobe3-static-release" content="v3"></head>
+<body class="embed" data-practice="sumif-vs-sumifs"><main class="jobe-text">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
+<script src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
+<section id="formula-studio" data-mode="sum" aria-labelledby="fs-title">
+<div class="fs-tag">Quick experiment · editable orders</div>
+<h3 id="fs-title">Compare Pune sales with paid orders</h3>
+<p>SUMIF checks one condition. SUMIFS can check several at once. Change any cell below and compare the rows that count.</p>
+<div class="fs-line"><label>Report city <select data-city><option>Pune</option><option>Delhi</option></select></label><label>Second test <select data-status><option>Paid</option><option>Pending</option></select></label></div>
+<table aria-label="Editable sales in rupees"><thead><tr><th>1</th><th>A · City</th><th>B · Status</th><th>C · INR</th></tr></thead><tbody>
+<tr><th>2</th><td><select aria-label="A2"><option selected>Pune</option><option >Delhi</option></select></td><td><select aria-label="B2"><option selected>Paid</option><option >Pending</option></select></td><td><input type="number" min="0" max="999999" step="0.01" required aria-label="C2" value="500"></td></tr>
+<tr><th>3</th><td><select aria-label="A3"><option selected>Pune</option><option >Delhi</option></select></td><td><select aria-label="B3"><option >Paid</option><option selected>Pending</option></select></td><td><input type="number" min="0" max="999999" step="0.01" required aria-label="C3" value="300"></td></tr>
+<tr><th>4</th><td><select aria-label="A4"><option >Pune</option><option selected>Delhi</option></select></td><td><select aria-label="B4"><option selected>Paid</option><option >Pending</option></select></td><td><input type="number" min="0" max="999999" step="0.01" required aria-label="C4" value="200"></td></tr>
+</tbody></table>
+<p>Green rows count in both totals. Amber rows match the city alone.</p>
+<div data-results aria-live="polite"></div>
+<details><summary>Why does the amount range move?</summary><p>SUMIF starts with the column to test, then the condition, then the amounts. SUMIFS puts the amounts first, followed by pairs of ranges and conditions. Keep all ranges aligned from row 2 to row 4. The second test applies to the same row as the first.</p></details>
+<div class="fs-line"><button type="button" class="primary" data-task>Challenge · collect the pending ₹300</button><button type="button" data-reset>Reset example</button></div>
+<p data-hint role="status"></p>
+<noscript>Enable JavaScript to change the example. The worked answers below remain available.</noscript>
+</section>
+<script src="/jobe3-career-guides/local/exercise-f121b50b0dacdaf3fc3a0b51.js"></script>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?v=6"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
+</main>
+<footer><a target="_blank" rel="noopener noreferrer" href="/jobe3-career-guides/online-jobs/sumif-vs-sumifs/">Powered by Jobe3 ↗</a></footer>
+<script defer src="/jobe3-career-guides/template/shared/embedded.js?v=5"></script><script defer src="/jobe3-career-guides/template/shared/embed-height.js?v=3"></script></body></html>

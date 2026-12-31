@@ -1,0 +1,55 @@
+/* Typing Speed Test shares its drills with the article, but uses the host palette. */
+#tc-modes{display:grid;grid-template-columns:1fr 1fr;gap:4px;border-radius:13px;background:var(--wash);border:1px solid var(--line);padding:4px;margin-bottom:14px}
+#tc-modes button{border:0;background:transparent;color:var(--link);font-size:15px}
+#tc-modes button[aria-pressed=true]{background:var(--accent);color:#fff;box-shadow:var(--shadow)}
+#tc-modes button:disabled{opacity:.6;cursor:default}
+#et-history .metric{display:flex;flex-wrap:wrap;gap:2px 12px;margin:5px 0;color:var(--link)}
+#et-history .metric b{white-space:nowrap}
+#et-history .round-list{margin-bottom:10px}
+#et-history .round-list div{border-top:1px solid var(--line);padding-block:6px;font-variant-numeric:tabular-nums}
+#et-history .round-card details>button{margin-top:8px}
+#et-history button:disabled{opacity:.55;cursor:default}
+.tc-active :is(.lab-report,.score-target,div.lab-options>details,div.lab-options>b,div.lab-options:not(:has(strong))){display:none}
+.embed .tc{--tc-ink:var(--ink);--tc-mute:var(--muted);--tc-rust:var(--accent);--tc-line:var(--line);--tc-pine:hsl(var(--h) 45% 22%);margin:0}
+.embed .tc h2{font-size:clamp(20px,3.5vw,26px);margin:0}
+.embed .tc .tc-head{align-items:center;margin:0 0 12px;gap:3px 12px}
+.embed .tc .tc-guide{padding:4px 0;font-size:14px}
+.embed .tc :is(.tc-shell,.tc-confirm,samp),.embed #tc-source,.embed #tc-compare{background:var(--wash);border-color:var(--line)}
+.embed .tc :is(.tc-options,.tc-game,select,textarea,button:not([aria-pressed=true],.tc-primary,.tc-text)){background:var(--field);border-color:var(--line)}
+.embed .tc :is(a,a:hover,button.tc-text,button:not([aria-pressed=true],.tc-primary),summary),.embed #tc-notice:not(:empty),.embed #tc-verdict{color:var(--link)}
+.embed .tc :is(legend,label,select,textarea){color:var(--ink);margin:0}
+.embed .tc-settings legend{margin-bottom:7px}
+.embed .tc .tc-picks label{margin:0}
+.embed .tc select{margin-top:7px;font-size:16px;padding-inline:5px}
+.embed .tc button.tc-primary{border-color:var(--accent)}
+.embed .tc button.tc-primary:hover{background:var(--accent)}
+.embed .tc :is(.tc-brief,details){border-color:var(--line)}
+.embed .tc :is(.tc-brief p,details),.embed #tc-input::placeholder{color:var(--muted)}
+.embed .tc details{margin:0;padding:0}
+.embed #tc-compare,.embed .tc :is(.tc-good,summary b){color:var(--good)}
+.embed .tc .tc-error{color:var(--bad);background:var(--warning)}
+.embed .tc mark{background:var(--accent);outline-color:var(--accent)}
+.embed #tc-clock{color:#fff}
+.embed .tc :focus-visible,.embed #tc-input:focus{outline-color:var(--link)}
+.embed #tc-keyboard kbd:not(.tc-lit){background:var(--wash);color:var(--ink);border-color:var(--line);box-shadow:0 2px 0 var(--line)}
+.embed #tc-keyboard kbd.tc-lit{box-shadow:0 2px 0 var(--tc-pine)}
+.embed #tc-progress{accent-color:var(--accent)}
+.embed #tc-progress::-webkit-progress-value{background:var(--accent)}
+.embed .tc-meters{scroll-margin-top:8px}
+@media(max-width:480px){
+ .embed .tc .tc-head{display:none}
+ .embed .tc-picks{gap:6px}
+ .embed .tc select{padding-inline:3px}
+ .embed #tc-source{font-size:16px}
+ .embed #tc-source.tc-large{font-size:21px}
+ .embed .tc-brief p{line-height:1.4}
+ .embed .tc-options button{font-size:13px}
+ .embed #tc-input{min-height:70px}
+}
+@media(max-width:340px){
+ .embed .tc-meters{grid-template-columns:.9fr 1.12fr 1.2fr .78fr}
+ .embed .tc-meters span{font-size:10px}
+ .embed .tc-meters b{font-size:16px}
+ .embed .tc-bottom{font-size:12px}
+ .embed .tc-bottom button{padding-inline:6px;font-size:13px}
+}

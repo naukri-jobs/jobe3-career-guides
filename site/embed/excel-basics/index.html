@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-layout="full" data-tone="rust" data-theme="light">
+<head><meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/local/embed-options.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Excel interview for freshers</title>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-lessons.css?v=2"><meta name="jobe3-source" content="3daa1b554dd45645f338966013d678a51aaca5fcf6af1e0b740396080b1838d4"><meta name="jobe3-static-release" content="v3"></head>
+<body class="embed" data-practice="excel-basics"><main class="jobe-text">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
+<script src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
+<section id="excel-basics" class="ir" aria-label="Read a worksheet aloud" data-manual-finish>
+  <header><span>Fresher round · 7 checks</span><strong>Read a worksheet aloud</strong></header>
+  <div class="ir-content">
+    <p>Use the five cells below. B4 is stored as text, B5 is completely empty and B6 is a numeric zero. Work out each result before opening the key.</p>
+    <dl>      <div><dt>B2</dt><dd>120</dd></div>
+          <div><dt>B3</dt><dd>80</dd></div>
+          <div><dt>B4</dt><dd>50 stored as text</dd></div>
+          <div><dt>B5</dt><dd>Blank</dd></div>
+          <div><dt>B6</dt><dd>0</dd></div>
+    </dl>
+    <p class="lesson-tip">Answer every question, then check your score. Review the reasoning under each answer or open the worked example below.</p>    <form autocomplete="off" hidden>
+          <div class="ir-task" data-mode="number">
+        <label for="excel-basics-0">1. What does =COUNT(B2:B6) return?</label>
+                <input id="excel-basics-0" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="excel-basics-0-why">
+                <small id="excel-basics-0-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="number">
+        <label for="excel-basics-1">2. What does =COUNTA(B2:B6) return?</label>
+                <input id="excel-basics-1" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="excel-basics-1-why">
+                <small id="excel-basics-1-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="number">
+        <label for="excel-basics-2">3. What does =SUM(B2:B6) return?</label>
+                <input id="excel-basics-2" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="excel-basics-2-why">
+                <small id="excel-basics-2-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="number">
+        <label for="excel-basics-3">4. What does =ROUND(AVERAGE(B2:B6),2) return?</label>
+                <input id="excel-basics-3" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="excel-basics-3-why">
+                <small id="excel-basics-3-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="number">
+        <label for="excel-basics-4">5. You verify B4 is an amount and convert it to a number. What is the new average?</label>
+                <input id="excel-basics-4" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="excel-basics-4-why">
+                <small id="excel-basics-4-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="number">
+        <label for="excel-basics-5">6. After conversion, what does =MIN(B2:B6) return?</label>
+                <input id="excel-basics-5" type="text" maxlength="100" required autocapitalize="off" spellcheck="false" inputmode="decimal" aria-describedby="excel-basics-5-why">
+                <small id="excel-basics-5-why" hidden></small>
+      </div>
+          <div class="ir-task" data-mode="choice">
+        <label for="excel-basics-6">7. If B5 now contains a formula returning an empty string, which result changes?</label>
+                <select id="excel-basics-6" required aria-describedby="excel-basics-6-why"><option value="">Choose an answer</option>
+          <option>COUNT increases by one</option><option>COUNTA increases by one</option><option>SUM increases by one</option>        </select>
+                <small id="excel-basics-6-why" hidden></small>
+      </div>
+          <div class="ir-actions"><button type="submit">Check my answers</button><button type="reset">Start over</button></div>
+      <div class="ir-result" tabindex="-1" hidden><strong></strong><button type="button">Review first mistake</button>
+              </div>
+    </form>
+    <details><summary>Worked answers and interview response</summary>
+      <ol>        <li><b>3</b> <span>COUNT finds the numbers 120, 80 and 0. A real zero counts as a number.</span></li>
+              <li><b>4</b> <span>Only B5 is empty. The text in B4 counts as a populated cell.</span></li>
+              <li><b>200</b> <span>SUM ignores text in this referenced range. The numeric cells add up to 120 + 80 + 0.</span></li>
+              <li><b>66.67</b> <span>The total is 200 and there are three numeric entries including zero. Round only the final result.</span></li>
+              <li><b>62.5</b> <span>The new total is 250 and the count is four. A value below the old average lowers the average even as the total rises.</span></li>
+              <li><b>0</b> <span>The empty cell is skipped. The numeric zero remains the smallest amount.</span></li>
+              <li><b>COUNTA increases by one</b> <span>A formula returning an empty string still occupies a cell. COUNT stays at four and COUNTA rises to five.</span></li>
+      </ol>
+      <p>“Before changing B4 I checked what it represented. Converting a verified amount raised the total to 250 and lowered the average to 62.5 because the count changed too.”</p>
+    </details>
+    <div class="ir-actions">
+      <a download="excel-basics.txt" href="data:text/plain;charset=utf-8,Basic%20Excel%20interview%20questions%20for%20freshers%0A%0AUse%20the%20five%20cells%20below.%20B4%20is%20stored%20as%20text%2C%20B5%20is%20completely%20empty%20and%20B6%20is%20a%20numeric%20zero.%20Work%20out%20each%20result%20before%20opening%20the%20key.%0A%0AB2%20%20%20%20120%0AB3%20%20%20%2080%0AB4%20%20%20%2050%20stored%20as%20text%0AB5%20%20%20%20Blank%0AB6%20%20%20%200%0A%0A1.%20What%20does%20%3DCOUNT%28B2%3AB6%29%20return%3F%0A%0A2.%20What%20does%20%3DCOUNTA%28B2%3AB6%29%20return%3F%0A%0A3.%20What%20does%20%3DSUM%28B2%3AB6%29%20return%3F%0A%0A4.%20What%20does%20%3DROUND%28AVERAGE%28B2%3AB6%29%2C2%29%20return%3F%0A%0A5.%20You%20verify%20B4%20is%20an%20amount%20and%20convert%20it%20to%20a%20number.%20What%20is%20the%20new%20average%3F%0A%0A6.%20After%20conversion%2C%20what%20does%20%3DMIN%28B2%3AB6%29%20return%3F%0A%0A7.%20If%20B5%20now%20contains%20a%20formula%20returning%20an%20empty%20string%2C%20which%20result%20changes%3F%0A-%20COUNT%20increases%20by%20one%0A-%20COUNTA%20increases%20by%20one%0A-%20SUM%20increases%20by%20one%0A%0AANSWER%20KEY%0A%0A1.%203%0ACOUNT%20finds%20the%20numbers%20120%2C%2080%20and%200.%20A%20real%20zero%20counts%20as%20a%20number.%0A%0A2.%204%0AOnly%20B5%20is%20empty.%20The%20text%20in%20B4%20counts%20as%20a%20populated%20cell.%0A%0A3.%20200%0ASUM%20ignores%20text%20in%20this%20referenced%20range.%20The%20numeric%20cells%20add%20up%20to%20120%20%2B%2080%20%2B%200.%0A%0A4.%2066.67%0AThe%20total%20is%20200%20and%20there%20are%20three%20numeric%20entries%20including%20zero.%20Round%20only%20the%20final%20result.%0A%0A5.%2062.5%0AThe%20new%20total%20is%20250%20and%20the%20count%20is%20four.%20A%20value%20below%20the%20old%20average%20lowers%20the%20average%20even%20as%20the%20total%20rises.%0A%0A6.%200%0AThe%20empty%20cell%20is%20skipped.%20The%20numeric%20zero%20remains%20the%20smallest%20amount.%0A%0A7.%20COUNTA%20increases%20by%20one%0AA%20formula%20returning%20an%20empty%20string%20still%20occupies%20a%20cell.%20COUNT%20stays%20at%20four%20and%20COUNTA%20rises%20to%20five.%0A%0ASAMPLE%20INTERVIEW%20RESPONSE%0ABefore%20changing%20B4%20I%20checked%20what%20it%20represented.%20Converting%20a%20verified%20amount%20raised%20the%20total%20to%20250%20and%20lowered%20the%20average%20to%2062.5%20because%20the%20count%20changed%20too.">Download questions &amp; key (.txt)</a>
+      <button type="button" hidden class="ir-print">Print / Save PDF</button>
+    </div>
+  </div>
+  <script src="/jobe3-career-guides/local/exercise-b878a13239c7f85ca258ec51.js"></script>
+</section>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?v=6"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
+</main>
+<footer><a target="_blank" rel="noopener noreferrer" href="/jobe3-career-guides/online-jobs/excel-interview-questions-for-freshers/">Powered by Jobe3 ↗</a></footer>
+<script defer src="/jobe3-career-guides/template/shared/embedded.js?v=5"></script><script defer src="/jobe3-career-guides/template/shared/embed-height.js?v=3"></script></body></html>

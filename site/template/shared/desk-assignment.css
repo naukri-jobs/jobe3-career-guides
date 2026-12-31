@@ -1,0 +1,71 @@
+.desk-hero.jobe-intro{padding:1rem 0 1.25rem}
+.desk-hero .jobe-breadcrumb{margin:0 0 1rem}
+.desk-hero h1{font-size:clamp(2rem,4.3vw,3.55rem);max-width:32ch;margin-bottom:.75rem}
+.desk-hero .jobe-lead{max-width:62ch;line-height:1.45;margin:0 0 1.1rem}
+.desk-hero .ws-jump{margin:0 0 .8rem;display:flex;gap:.5rem}
+.desk-hero .ws-jump a{margin:0}
+.desk-hero .jobe-meta{display:inline-block;margin:0 1.2em 0 0;font-size:13px}
+.desk-projects,.desk-task,.desk-test,.desk-photo{scroll-margin-top:92px}
+.desk-projects{padding-top:1.3rem}
+.desk-route{display:flex;gap:5px 18px;flex-wrap:wrap;align-items:center}
+.desk-route a{display:inline-block;color:#155647;font-size:16px;line-height:1.4;font-weight:700;text-underline-offset:4px;padding:6px 0}
+@media(max-width:760px){.desk-route{padding-right:44px}.desk-route .desk-label{font-size:.68rem}.desk-hero .ws-jump{padding-right:52px!important}}
+.desk-projects h2{font-size:clamp(1.4rem,3vw,2rem);line-height:1.16;margin:.4rem 0}
+.desk-label,.desk-cards small{font-size:.78rem;font-weight:750;color:#964019;letter-spacing:.04em;text-transform:uppercase}
+.desk-projects p{max-width:83ch;font-size:15px;line-height:1.55;margin:8px 0 14px}
+.desk-projects .ws-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
+.desk-projects .ws-tabs button{border:1px solid #acc5ba;color:#135343;background:white;font-weight:650;font-size:14px;padding:9px 14px;border-radius:30px;cursor:pointer;min-height:42px}
+.desk-projects .ws-tabs button[aria-pressed=true]{color:white;background:#155647;border-color:#155647}
+.desk-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.desk-cards section{border:1px solid #ead0ba;background:#fffefa;border-radius:16px;padding:20px;display:flex;flex-direction:column;align-items:flex-start}
+.desk-cards section:only-child,.desk-cards:not(:has(section:not([hidden]) ~ section:not([hidden]))) section{grid-column:1/-1}
+.desk-cards h3{margin:.55rem 0;font-size:20px;line-height:1.2}
+.desk-cards strong{color:#175643;font-size:15px}
+.desk-cards div{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 16px}
+.desk-cards a,.desk-sheet a{color:#155647;text-underline-offset:3px;font-size:14px;font-weight:700}
+.desk-cards p+p{margin-top:0}
+.desk-projects [hidden]{display:none}
+.desk-files{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.desk-files a{display:block;background:#155647;padding:14px;border-radius:12px;color:white;font-weight:700;font-size:16px;text-decoration:none}
+.desk-files a+a{background:#843913}
+.desk-files a small{display:block;color:white;font-weight:400}
+.desk-steps li{margin:12px 0}
+.desk-sheet>div{display:grid;gap:8px;grid-template-columns:1fr 1fr;margin-top:12px}
+.desk-sheet img,.desk-photo img{display:block;width:100%;max-width:100%;height:auto;border:1px solid #e4d6ca;border-radius:10px}
+.desk-sheet img{max-width:465px;margin:0 auto 10px}
+.desk-sheet>a{display:block;text-align:center}
+.ws .desk-decision{margin:18px 0}
+.ws .desk-decision label{display:flex;gap:10px;padding:10px 8px;align-items:flex-start;border-radius:8px;min-height:44px;cursor:pointer;font-weight:500;line-height:1.4}
+.ws .desk-decision label:has(:checked){background:#e4f3ed}
+.ws .desk-decision input{flex:0 0 18px;min-height:18px;height:18px;width:18px;padding:0;margin:1px 0;accent-color:#155647}
+.ws [data-correct] small{padding:8px;color:#155647;font-weight:650}
+.ws [data-correct=false] small{color:#913508;background:#fff3ed}
+.ws .desk-decision summary,.ws [data-revision] summary{cursor:pointer;color:#813b17;font-size:15px;font-weight:700;padding:9px 0}
+.ws [data-revision]{padding:12px;border:1px solid #dca06e;border-radius:12px;margin:14px 0;background:#fff}
+.desk-photo{max-width:570px;margin:20px auto}
+.desk-photo figcaption{font-size:14px;line-height:1.5;margin:10px 0}
+.ws .desk-preview{margin:14px 0;padding:15px;background:white;border:1px solid var(--edge);border-radius:12px;overflow-wrap:anywhere}
+.ws .desk-preview p{white-space:pre-wrap}
+.ws .desk-preview b{color:var(--green)}
+.desk-preview h3{margin:10px 0;font-size:21px}
+.ws [data-portfolio] button{margin-right:5px}
+@media(max-width:900px){
+ .desk-cards{grid-template-columns:1fr}
+ .desk-cards section{padding:16px}
+}
+@media(max-width:760px){
+ .desk-hero .jobe-breadcrumb{font-size:13px;margin-bottom:10px;line-height:1.35}
+ .desk-hero.jobe-intro{padding:12px 0}
+ .desk-hero h1{font-size:clamp(1.65rem,7.5vw,2.15rem);letter-spacing:-.04em}
+ .desk-hero .jobe-lead{font-size:15px;line-height:1.45;margin-bottom:12px}
+ .desk-hero .ws-jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .desk-hero .ws-jump a{display:flex;align-items:center;justify-content:center;text-align:center;padding:7px;font-size:14px}
+ .desk-hero .jobe-meta{font-size:12px;margin-right:8px}
+ .desk-hero .jobe-lead,.desk-hero .ws-jump,.desk-cards section,.desk-projects>p,.desk-projects h2{padding-right:51px}
+ .desk-projects{padding-top:18px}
+ .desk-projects .ws-tabs button{font-size:13px;padding:6px 10px}
+ .desk-files,.desk-sheet>div{grid-template-columns:1fr}
+ .ws .desk-decision label{padding-right:22px}
+ .desk-projects .desk-cards p{font-size:14px}
+}
+@media print{#ws-print.desk-preview{white-space:normal;overflow-wrap:anywhere}#ws-print.desk-preview p{white-space:pre-wrap;break-inside:avoid}}

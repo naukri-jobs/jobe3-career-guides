@@ -1,0 +1,112 @@
+.sm-guide {
+  --sm-line:#e8d4c3;
+  --sm-ink:#36251e;
+  --sm-green:#11594b;
+  --sm-rust:#a34217;
+  color:var(--sm-ink);
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:1.25rem;
+  line-height:1.5;
+  margin-block:1.25rem;
+}
+.sm-guide [hidden] {display:none!important}
+.sm-guide :where(section,[id],select,.sm-result,.sm-score) {scroll-margin-top:6rem}
+.sm-guide * {box-sizing:border-box;min-width:0}
+.sm-panel {
+  border:1px solid var(--sm-line);
+  border-radius:1rem;
+  background:#fffdfa;
+  padding:clamp(.9rem,2.6vw,2rem);
+  box-shadow:0 .4rem 1.5rem #59361608
+}
+.sm-guide h2,.sm-guide h3,.sm-guide p,.sm-guide ul {margin:0}
+.sm-guide h2,.sm-guide h3 {line-height:1.2;text-wrap:balance;letter-spacing:-.022em;margin-block:.32rem .6rem}
+.sm-guide h2 {font-size:clamp(1.4rem,2.5vw,2rem)}
+.sm-guide h3 {font-size:clamp(1.2rem,2vw,1.55rem)}
+.sm-guide p,.sm-guide li {color:#5c463b;font-size:1rem;max-width:74ch}
+.sm-guide header {margin-bottom:1rem}
+.sm-guide .sm-kicker {font-size:.77rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:var(--sm-rust)}
+.sm-actions {display:flex;gap:.5rem;flex-wrap:wrap}
+.sm-guide :is(button,select,input,textarea) {
+  background:white;color:var(--sm-ink);
+  width:100%;min-height:46px;
+  padding:.62rem .7rem;
+  border:1px solid #d7beac;
+  border-radius:.6rem;
+  font:inherit;font-size:1rem;font-weight:450
+}
+.sm-guide button {
+  color:#78310f;font-weight:700;cursor:pointer;
+  width:auto;font-size:.94rem;padding:.55rem .95rem;
+}
+.sm-guide :is(select,input,textarea) {display:block;margin-top:.32rem}
+.sm-guide textarea {resize:vertical}
+.sm-guide button:is(:hover,[aria-pressed=true]) {background:#fff0df;border-color:var(--sm-rust)}
+.sm-guide button[type=submit] {color:#fff;background:var(--sm-rust);border-color:var(--sm-rust)}
+.sm-guide button[type=submit]:hover {background:#81320e}
+.sm-guide :is(a,button,input,textarea,select):focus-visible {outline:3px solid #207669;outline-offset:2px}
+.sm-guide .sm-brief {background:#fbf2e8;margin:1rem 0 1.3rem;border-left:3px solid #b14b22;padding:.75rem 1rem;max-width:none}
+.sm-columns,.sm-fields {display:grid;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.1rem,3vw,2.4rem)}
+.sm-fields {gap:.85rem}
+.sm-guide label {font-weight:700;font-size:.94rem;line-height:1.4;display:block}
+.sm-guide form,.sm-guide [data-message],.sm-guide #student-hour .sm-columns>div:first-child {display:grid;gap:1rem}
+.sm-guide .sm-hint,.sm-guide .sm-explain {font-size:.91rem}
+.sm-guide .sm-result {padding:clamp(1rem,2vw,1.6rem);border-radius:.85rem;background:#edf6ef;color:var(--sm-green);border:1px solid #ccdfd4}
+.sm-guide .sm-result[data-tone=wait] {background:#fbf3e7;border-color:#efdabc;color:#733114}
+.sm-guide .sm-result[data-tone=stop] {background:#fff1ea;border-color:#efcdb9;color:#903318}
+.sm-guide .sm-result>*+*,.sm-guide .sm-result a {margin-top:.9rem}
+.sm-guide .sm-result a {display:inline-block}
+.sm-guide ul {padding-left:1.15rem}
+.sm-guide li+li {margin-top:.4rem}
+.sm-guide [data-message] {gap:.55rem}
+.sm-guide [data-message] button {color:white;background:var(--sm-green);border-color:var(--sm-green)}
+.sm-guide [role=status] {color:var(--sm-green);font-weight:700}
+.sm-guide [role=status]:empty {display:none}
+.sm-guide .sm-bar {display:flex;overflow:hidden;height:.85rem;border-radius:1rem}
+.sm-bar i {flex:0 1 0}
+.sm-bar i:nth-child(1),.sm-key span:nth-child(1)::before {background:#cf8553}
+.sm-bar i:nth-child(2),.sm-key span:nth-child(2)::before {background:#166353}
+.sm-bar i:nth-child(3),.sm-key span:nth-child(3)::before {background:#577197}
+.sm-bar i:nth-child(4),.sm-key span:nth-child(4)::before {background:#afc3b8}
+.sm-key {display:flex;gap:.4rem 1rem;flex-wrap:wrap;font-size:.9rem;font-weight:650}
+.sm-key span::before {content:"";display:inline-block;width:.62rem;height:.62rem;margin-right:.3rem;border-radius:50%}
+.sm-guide #bookshop-review {margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid var(--sm-line)}
+.sm-guide #bookshop-review .sm-columns {margin-top:1rem}
+.sm-guide table {border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums}
+.sm-guide caption {color:var(--sm-green);font-size:.92rem;font-weight:700;text-align:left;padding-bottom:.5rem}
+.sm-guide th,.sm-guide td {padding:.65rem .5rem;border-bottom:1px solid var(--sm-line)}
+.sm-guide th {background:#fbf2e8}
+.sm-guide :is(td,th):last-child {text-align:right}
+.sm-guide a {color:var(--sm-rust);font-weight:700;text-underline-offset:.18em}
+.sm-guide .sm-explain {margin-top:-.6rem;color:var(--sm-green)}
+.sm-guide .sm-explain[data-tone=stop] {color:#993714}
+.sm-guide select[aria-invalid=true] {border-color:#993714;background:#fff6ee}
+@media(min-width:641px) and (max-width:900px){
+  .pt-page .jobe-comparison-table table {min-width:0}
+  .pt-page .jobe-comparison-table :is(th,td) {padding:.65rem .5rem;overflow-wrap:anywhere}
+}
+@media(max-width:900px){
+  .sm-columns {grid-template-columns:minmax(0,1fr)}
+  #student-job-check [role=group] {display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .pt-page .pt-jump {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  .pt-page .pt-jump a {justify-content:center;border:1px solid #debda3;border-radius:.65rem;font-size:.95rem;text-decoration:none}
+  .pt-page .pt-jump a:not(:first-child) {background:#fffbf6}
+  .pt-page .pt-jump a:nth-child(even) {justify-content:flex-start;padding-inline-start:clamp(.4rem,3vw,1rem)}
+  .pt-page .pt-jump a:first-child {padding:.5rem;border-color:#115e50}
+  .sm-guide .sm-actions button {flex:1 auto;padding:.55rem .4rem;font-size:.91rem;line-height:1.25}
+  #student-job-check [role=group] {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sm-guide .sm-fields {gap:.75rem .5rem}
+  .sm-guide :is(th,td) {font-size:.87rem;padding:.6rem .2rem}
+  .sm-guide #student-job-check .sm-fields label:has(select) {grid-column:1/-1;display:grid;grid-template-columns:34% 1fr;align-items:center;gap:.4rem}
+  .sm-guide label {font-size:.87rem}
+  .sm-guide select {padding-inline:.32rem;margin-top:.14rem}
+  .sm-guide .sm-brief {padding:.65rem .7rem}
+}
+@media(max-width:379px){
+  .sm-guide #student-job-check .sm-fields label:has(select) {display:block}
+  .sm-guide #student-job-check .sm-fields label:has(input) {grid-column:1/-1}
+  .sm-guide :is(th,td) {font-size:.8rem;padding-inline:.08rem}
+}

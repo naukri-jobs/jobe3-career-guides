@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-layout="full" data-tone="rust" data-theme="light">
+<head><meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/local/embed-options.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Excel attendance sheet</title>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><meta name="jobe3-source" content="3daa1b554dd45645f338966013d678a51aaca5fcf6af1e0b740396080b1838d4"><meta name="jobe3-static-release" content="v3"></head>
+<body class="embed" data-practice="attendance-sheet"><main class="jobe-text">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
+<script src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
+
+<section id="skills" data-tool="attendance">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/register.css?v=8">
+<script defer src="/jobe3-career-guides/template/shared/skills-zip.min.js"></script>
+<script defer src="/jobe3-career-guides/template/shared/practice-book.js?v=2"></script>
+<script defer src="/jobe3-career-guides/template/shared/register.js?v=10"></script>
+<div class="ar-top"><div><small>ATTENDANCE &nbsp; / &nbsp; EXCEL</small><h2>Attendance planner</h2></div><div class="ar-tabs" role="group" aria-label="Workbook mode"><button id="example" aria-pressed="true">Try example</button><button id="custom" aria-pressed="false">My register</button></div></div>
+<div class="ar-setup">
+<label>Template<select id="kind"><option value="employee">Employee · month</option><option value="student">Student · month</option><option value="daily">Daily roll call</option></select></label>
+<label><span id="dateLabel">Month</span><input type="month" id="month" min="1900-01" max="9999-12"><input type="date" id="singleDay" min="1900-01-01" max="9999-12-31" hidden></label>
+<label id="schedule">Working week<select id="week"><option value="5">Mon – Fri</option><option value="6">Mon – Sat</option><option value="7">Every day</option></select></label>
+</div>
+<div id="customFields" hidden><label>Roster · one unique name or ID per line<textarea id="names" rows="3" placeholder="01 Asha&#10;02 Ravi&#10;03 Noor" maxlength="8100"></textarea></label>
+<div class="ar-row"><small>Up to 100 people. Marks follow the exact name. Changes stay in this tab.</small><button id="applyRoster">Apply list</button></div></div>
+<p id="rosterMsg" role="status"></p>
+<div id="ar-body">
+<div id="ar-cards"></div>
+<div class="ar-row ar-toolbar"><strong id="ar-title"></strong><div id="ar-pager"><button id="prevDays" aria-label="Previous dates">‹</button><span id="range" aria-live="polite"></span><button id="nextDays" aria-label="Next dates">›</button></div></div>
+<div class="ar-scroll" tabindex="0" role="region" aria-label="Edit daily attendance"><table id="ar-sheet" aria-label="Daily marks"></table></div>
+<small id="ar-legend"></small><small id="ar-tip">Choose a status in each cell. Tap a date heading to close or reopen it.</small>
+<details id="calendarEdit">
+ <summary>Indian holidays &amp; working days</summary>
+ <div class="ar-india">
+  <label for="ar-region">Holiday calendar</label>
+  <select id="ar-region">
+   <option value="national">India · 3 national holidays</option>
+   <option value="delhi">Delhi · central govt offices</option>
+  </select>
+  <small id="ar-scope"></small>
+  <div id="ar-dates"></div>
+  <div class="ar-row"><button type="button" id="ar-add">Apply selected dates</button>
+  <a id="ar-reference" target="_blank" rel="noopener noreferrer">Official list ↗</a></div>
+  <small role="status" id="ar-notice"></small>
+  <button type="button" id="ar-preview" hidden>Preview Delhi holidays · March 2027</button>
+ </div>
+ <strong>Adjust individual days</strong>
+ <div id="days"></div><div class="ar-row"><small>Closed dates keep their marks in this tab but are excluded from export. Undo restores the previous change.</small><button id="resetDays">Reset holidays</button></div>
+</details>
+<div class="ar-row ar-bulk"><button id="fill">Fill all blanks with P</button><button id="undo" disabled>Undo</button><button id="restore">Reset example</button></div>
+<p id="ar-status" role="status"></p>
+<fieldset class="ar-rules"><legend>How should leave affect attendance?</legend><div><label><input type="radio" name="leaveRule" value="count" checked>Count leave</label><label><input type="radio" name="leaveRule" value="exclude">Exclude leave</label></div></fieldset>
+<div class="ar-math"><div class="ar-row"><strong id="ar-person"></strong><strong id="ar-rate"></strong></div><div class="ar-bar"><i></i></div><span id="ar-explain"></span></div>
+<details id="ar-fx" style="scroll-margin-top:7rem"><summary>See the Excel formulas</summary><p id="ar-fields"></p><code id="ar-formula"></code><p id="ar-pay"></p></details>
+<div class="ar-exports" id="ar-downloads" tabindex="-1" style="scroll-margin-top:7rem"><button id="download">Download Excel</button><button id="ar-print">Print / PDF</button></div>
+<small id="ar-help"></small>
+</div><p id="msg" role="status"></p><noscript>Enable JavaScript to edit and export the register.</noscript>
+<div id="ar-printout"></div>
+
+</section><link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?v=6"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
+</main>
+<footer><a target="_blank" rel="noopener noreferrer" href="/jobe3-career-guides/online-jobs/attendance-sheet-in-excel/">Powered by Jobe3 ↗</a></footer>
+<script defer src="/jobe3-career-guides/template/shared/embedded.js?v=5"></script><script defer src="/jobe3-career-guides/template/shared/embed-height.js?v=3"></script></body></html>

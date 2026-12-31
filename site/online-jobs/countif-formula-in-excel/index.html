@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en-IN">
+<head><meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <link rel="icon" sizes="64x64" href="/jobe3-career-guides/favicon.ico">
+    <meta charset="utf-8">
+        
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>COUNTIF Formula in Excel with Examples | 10 Practice Questions</title>
+    <meta name="description" content="Practise COUNTIF and COUNTIFS with a 12-row attendance log. Count text, blanks, dates and duplicates, check 10 worked solutions and download the Excel file.">
+    <link rel="canonical" href="https://jobe3.com/online-jobs/countif-formula-in-excel/">        <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"COUNTIF Formula in Excel with Examples | 10 Practice Questions","description":"Practise COUNTIF and COUNTIFS with a 12-row attendance log. Count text, blanks, dates and duplicates, check 10 worked solutions and download the Excel file.","inLanguage":"en-IN","url":"https://jobe3.com/online-jobs/countif-formula-in-excel/","mainEntityOfPage":{"@type":"WebPage","@id":"https://jobe3.com/online-jobs/countif-formula-in-excel/"},"datePublished":"2026-12-24T04:09:52+08:00","dateModified":"2026-12-24T04:09:52+08:00"}</script>
+        <link rel="stylesheet" href="/jobe3-career-guides/template/shared/content.css">
+                                    <meta name="jobe3-source" content="3daa1b554dd45645f338966013d678a51aaca5fcf6af1e0b740396080b1838d4"><meta name="jobe3-static-release" content="v3"></head>
+<body id="top" class="jobe-reading">
+<a class="jobe-skip" href="#main-content">Skip to content</a>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/main-navigation.css?v=3">
+<nav class="jn" aria-label="Main navigation">
+<div class="jn-bar">
+<a href="/jobe3-career-guides/" class="jn-home" aria-label="BIG WINNER home"><img src="/jobe3-career-guides/template/india-big-winner-website/images/logo-warm.png" width="186" height="62" alt="BIG WINNER"></a>
+<button type="button" hidden aria-controls="jn-menu" aria-expanded="false" class="jn-toggle">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+<path d="M3 5h18M3 12h18M3 19h18"/><path d="M5 5l14 14M5 19L19 5"/>
+</svg><span>Menu</span>
+</button>
+<div class="jn-menu" id="jn-menu">
+<details name="jn" data-group="Jobs">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18v13H3z M8 7V4h8v3 M3 12q9 4 18 0 M12 13v3"/></svg>
+Jobs</summary>
+<div class="jn-sheet">
+<div><div class="jn-label">Browse jobs</div>
+<a href="/jobe3-career-guides/part-time-jobs/">Part-time jobs</a>
+<a href="/jobe3-career-guides/online-jobs/">Online jobs</a>
+<a href="/jobe3-career-guides/mobile-jobs/">Mobile jobs</a>
+<a href="/jobe3-career-guides/remote-work/evening-part-time-jobs-india/">Evening jobs</a>
+</div>
+<div><div class="jn-label">By situation</div>
+<a href="/jobe3-career-guides/student-jobs/">Student jobs</a>
+<a href="/jobe3-career-guides/student-jobs/online-jobs-for-12th-pass-students-india/">Jobs after 12th</a>
+<a href="/jobe3-career-guides/part-time-jobs/online-jobs-for-housewives/">Jobs for housewives</a>
+<a href="/jobe3-career-guides/student-jobs/online-internship-for-bcom-students/">BCom internships</a>
+</div>
+</div></details>
+<details name="jn" data-group="Work From Home">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7 M5 9v12h14V9 M9 21v-7h6v7"/></svg>
+Work From Home</summary>
+<div class="jn-sheet">
+<div><div class="jn-label">Remote roles</div>
+<a href="/jobe3-career-guides/remote-work/">Work from home</a>
+<a href="/jobe3-career-guides/remote-work/data-entry-typing-jobs/">Data entry &amp; typing</a>
+<a href="/jobe3-career-guides/online-jobs/excel-work-from-home-jobs/">Excel jobs</a>
+<a href="/jobe3-career-guides/online-jobs/back-office-work-from-home-jobs/">Back office jobs</a>
+</div>
+<div><div class="jn-label">Freelancing</div>
+<a href="/jobe3-career-guides/freelance-work/">Freelance work</a>
+<a href="/jobe3-career-guides/freelance-work/online-tutoring/">Online tutoring</a>
+<a href="/jobe3-career-guides/freelance-work/content-writing-jobs/">Content writing</a>
+<a href="/jobe3-career-guides/freelance-work/online-proofreading-jobs/">Proofreading jobs</a>
+</div>
+</div></details>
+<details name="jn" data-group="Accounting">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18H5z M8 7h8 M9 12h.1 M15 12h.1 M9 16h.1 M15 16h.1"/></svg>
+Accounting</summary>
+<div class="jn-sheet">
+<div><div class="jn-label">Find a role</div>
+<a href="/jobe3-career-guides/accounting-jobs/">Accounting jobs</a>
+<a href="/jobe3-career-guides/accounting-jobs/remote-bookkeeping-jobs/">Remote bookkeeping</a>
+<a href="/jobe3-career-guides/accounting-jobs/part-time-bookkeeping-jobs/">Part-time bookkeeping</a>
+<a href="/jobe3-career-guides/accounting-jobs/tally-quickbooks-work-from-home/">Tally &amp; QuickBooks</a>
+</div>
+<div><div class="jn-label">Specialisations</div>
+<a href="/jobe3-career-guides/accounting-jobs/remote-accounts-payable-jobs/">Accounts payable</a>
+<a href="/jobe3-career-guides/accounting-jobs/remote-accounts-receivable-jobs/">Accounts receivable</a>
+<a href="/jobe3-career-guides/accounting-jobs/online-jobs-for-bcom-graduates/">BCom graduate jobs</a>
+<a href="/jobe3-career-guides/student-jobs/online-finance-internship/">Finance internships</a>
+</div>
+</div></details>
+<a class="jn-videos" data-group="Video Tutorials" href="/jobe3-career-guides/watch/">
+<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m10 9 5 3-5 3Z" fill="currentColor"/></svg>
+Video Tutorials</a>
+<details name="jn" data-group="Payments">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z M3 10h18 M7 15h4"/></svg>
+Payments</summary>
+<div class="jn-sheet">
+<div><div class="jn-label">Payment apps</div>
+<a href="/jobe3-career-guides/upi/phonepe-statement-download/">PhonePe statements</a>
+<a href="/jobe3-career-guides/upi/gpay-primary-account-not-receiving-money/">Google Pay transfers</a>
+<a href="/jobe3-career-guides/upi/bharatpe-merchant-dashboard/">BharatPe dashboard</a>
+<a href="/jobe3-career-guides/brand-comparisons/">Brand comparisons</a>
+</div>
+<div><div class="jn-label">UPI help</div>
+<a href="/jobe3-career-guides/upi/">UPI guides</a>
+<a href="/jobe3-career-guides/upi/phonepe-bank-account-not-found/">PhonePe bank linking</a>
+<a href="/jobe3-career-guides/upi/phonepe-upi-lite-balance-not-showing/">UPI Lite balance</a>
+<a href="/jobe3-career-guides/upi/gpay-autopay-cancel-option-not-showing/">Google Pay AutoPay</a>
+<a href="/jobe3-career-guides/upi/gpay-utr-number-not-showing/">Find a UTR</a>
+</div>
+</div></details>
+<details name="jn" data-group="Guides">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>
+Guides</summary>
+<div class="jn-sheet jn-wide">
+<div><div class="jn-label">BIG WINNER</div>
+<a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+<a href="/jobe3-career-guides/big-winner-guides/">App &amp; account help</a>
+<a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Download Android APK</a>
+<a href="/jobe3-career-guides/big-winner-guides/apk-not-installing/">Installation help</a>
+<a href="/jobe3-career-guides/big-winner-guides/update-android-apk/">App updates</a>
+<a href="/jobe3-career-guides/big-winner-guides/telegram-support-registration/">Telegram support</a>
+</div>
+<div><div class="jn-label">Interview prep</div>
+<a href="/jobe3-career-guides/online-jobs/data-entry-operator-interview-questions/">Data entry interview</a>
+<a href="/jobe3-career-guides/online-jobs/excel-interview-questions-for-freshers/">Excel for freshers</a>
+<a href="/jobe3-career-guides/online-jobs/chat-process-interview-questions/">Chat support</a>
+</div>
+<div><div class="jn-label">Resources</div>
+<a href="https://jobe3.com/blog.html">All guides</a>
+<a href="/jobe3-career-guides/creator-guides/">Creator guides</a>
+<a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Verify a job offer</a>
+<a href="/jobe3-career-guides/big-winner-guides/upi-fraud-complaint-india/">Report UPI fraud</a>
+</div>
+</div></details>
+<details name="jn" data-group="Free Tools">
+<summary>
+<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
+Free Tools</summary>
+<div class="jn-sheet jn-wide">
+<div><div class="jn-label">Practice tests</div>
+<a href="/jobe3-career-guides/online-jobs/excel-practice-online/">Excel practice online</a>
+<a href="/jobe3-career-guides/online-jobs/data-entry-excel-practice-sheet/">Data entry practice</a>
+<a href="/jobe3-career-guides/remote-work/typing-test-for-data-entry/#english-speed">Typing speed test</a>
+<a href="/jobe3-career-guides/online-jobs/excel-practical-test-online/#section-1">Excel practical test</a>
+<a href="/jobe3-career-guides/online-jobs/vlookup-practice-online/#section-1">VLOOKUP practice</a>
+<a href="/jobe3-career-guides/online-jobs/pivot-table-practice/#section-1">Pivot tables</a>
+<a href="/jobe3-career-guides/freelance-work/online-proofreading-jobs/#section-1">Proofreading test</a>
+<a href="/jobe3-career-guides/accounting-jobs/#journal-practice">Journal entries</a>
+</div>
+<div><div class="jn-label">Calculators</div>
+<a href="/jobe3-career-guides/remote-work/part-time-job-pay-india/#salary-converter">Salary converter</a>
+<a href="/jobe3-career-guides/freelance-work/excel-freelance-work/#section-1">Freelance quote</a>
+<a href="/jobe3-career-guides/student-jobs/online-doubt-solving-jobs-india/#tutor-rate">Tutoring rate</a>
+<a href="/jobe3-career-guides/remote-work/evening-part-time-jobs-india/#section-2">Compare shifts</a>
+</div>
+<div><div class="jn-label">Career tools</div>
+<a href="/jobe3-career-guides/remote-work/part-time-job-resume-india/#resume-builder">Resume builder</a>
+<a href="/jobe3-career-guides/accounting-jobs/#section-1">Accounting role finder</a>
+<a href="/jobe3-career-guides/student-jobs/online-internship-for-bcom-students/#section-4">Compare internships</a>
+<a href="/jobe3-career-guides/free-job-practice-tools/">All free tools</a>
+<a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
+</div>
+</div></details>
+</div>
+</div></nav>
+<script defer src="/jobe3-career-guides/template/shared/main-navigation.js?v=3"></script>
+<main id="main-content">
+    <article>
+        <header class="jobe-intro">
+            <div class="jobe-wrap">
+                <nav class="jobe-breadcrumb" aria-label="Breadcrumb">
+                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="https://jobe3.com/blog.html">Guides</a></li>
+                    <li><a href="/jobe3-career-guides/online-jobs/">Online Jobs Without Investment in India: Beginner Work Samples</a></li></ol>
+                </nav>
+                                                                                <h1>COUNTIF Formula in Excel with Examples | 10 Practice Questions</h1>
+                                                                <p class="jobe-lead">Practise COUNTIF and COUNTIFS with a 12-row attendance log. Count text, blanks, dates and duplicates, check 10 worked solutions and download the Excel file.</p>
+                                                                                                                                                                    <p class="jobe-meta">Published <time datetime="2026-12-24T04:09:52+08:00">24 December 2026</time></p>
+                                                                                                        <p class="jobe-meta">Updated <time datetime="2026-12-24T04:09:52+08:00">24 December 2026</time></p>
+                                                </div>
+        </header>
+                                                                                                <div class="jobe-wrap jobe-reading-grid">
+                                        <nav class="jobe-outline" aria-label="On this page">
+                    <strong>On this page</strong>
+                                                            <ul>                        <li><a href="#section-1">Try the COUNTIF attendance worksheet</a></li>
+                                            <li><a href="#section-2">How to write a COUNTIF formula in Excel</a></li>
+                                            <li><a href="#section-3">Exact text, wildcards and blank cells</a></li>
+                                            <li><a href="#section-4">COUNTIF vs COUNTIFS for multiple criteria</a></li>
+                                            <li><a href="#section-5">Count entries between two dates, including the last evening</a></li>
+                                            <li><a href="#section-6">Check a duplicate before correcting attendance</a></li>
+                                            <li><a href="#section-7">Where to practise next</a></li>
+                                            <li><a href="#sources">Sources and application links</a></li>
+                                            <li><a href="#related">Related guides</a></li>
+                    </ul>
+                </nav>
+                                                            <div class="jobe-text">
+                                <a href="/jobe3-career-guides/free-job-practice-tools/">&#8592; All free job practice tools</a>                                    <p><a href="/jobe3-career-guides/online-jobs/excel-practice-online/">Excel practice online &ndash; all exercises</a> &middot; <a href="/jobe3-career-guides/online-jobs/excel-practice-online/#excel-video">Watch six Excel formulas in action</a> &middot; <a href="/jobe3-career-guides/online-jobs/excel-practice-online/#excel-workbooks">Excel workbooks with answers</a></p>
+                                                                                <p>Try a monthly report. <a href="/jobe3-career-guides/online-jobs/attendance-sheet-in-excel/">Build an Excel attendance sheet</a>, then <a href="/jobe3-career-guides/online-jobs/percentage-formula-in-excel/">check the attendance percentage</a> using the marked days.</p>
+                                                                                                                                                                                            <p>To count attendance records marked Present, enter =COUNTIF(Log!D2:D13,&quot;Present&quot;) in a blank cell on the Practice sheet. Excel checks the twelve status cells on Log and returns 6. That is six entries across several days. Only three employees made those entries.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>This distinction matters in a hiring test. If a manager asks how many people attended, first establish the dates, whether late arrivals qualify and whether they want distinct staff or shifts. The same sheet can support several correct answers to different questions.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-1">Try the COUNTIF attendance worksheet</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Change the status from Present to Starts with L. Look at the extra entry for Leave. Then select Pune and Late to see why the supervisor questions the total. In the downloadable workbook, enter your formulas in Practice C5 to C14 using the data on Log. Keep the original row order for all ten questions.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <section id="count-lab" aria-label="COUNTIF attendance practice" data-manual-finish>
+<style>
+#count-lab{margin:20px 0;padding:clamp(10px,2.3vw,24px);background:#fffbf5;border:1px solid #edceaf;border-radius:16px;color:#37271d;scroll-margin-top:108px;line-height:1.5}
+#count-lab .ct-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+#count-lab :is(select,input,button){font:inherit;box-sizing:border-box;min-width:0;max-width:100%;border:1px solid #ad8469;border-radius:9px;background:white;color:#37271d;padding:8px;min-height:42px}
+#count-lab button{cursor:pointer;background:#105546;color:white;border-color:#105546;font-weight:600;padding:9px 14px}
+#count-lab label{font-size:14px;font-weight:bold;flex:1 1 125px}
+#count-lab select{display:block;width:100%}
+#count-lab table{width:100%;border-collapse:collapse;min-width:0;display:table;background:white;font-size:clamp(12px,1.7vw,15px);margin:12px 0}
+#count-lab :is(th,td){padding:6px 2px;border-bottom:1px solid #ebded1;text-align:center;white-space:normal;background:transparent}
+#count-lab .ct-match>*{background:#def3e7;color:#104f40;font-weight:700}
+#count-lab .ct-match th:before{content:'\2713 '}
+#count-lab .ct-panel{background:#104f40;padding:14px;border-radius:12px;color:white}
+#count-lab .ct-panel code{display:block;color:white;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Consolas,monospace;background:transparent;padding:8px 0}
+#count-lab .ct-panel button{background:#f1fff6;color:#114a3d;font-size:14px}
+#count-lab #ct-a{width:106px}
+#count-lab #ct-q{display:block;margin:10px 0;font-size:17px}
+#count-lab #ct-note{display:block;margin:8px 0;font-weight:bold}
+#count-lab .ct-note{font-size:14px;margin:10px 0}
+#count-lab #ct-quiz{border-top:1px solid #dec2a7;margin-top:16px;padding-top:12px;scroll-margin-top:115px}
+</style>
+<div class="ct-bar"><strong>Attendance log &middot; 12 entries</strong><a download="COUNTIF-Attendance.xlsx" href="data:application/vnd.openxmlformats-officedocument.spreadsheetml.sheet;base64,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">Download Excel practice file</a></div>
+<div id="ct-controls" hidden>
+<div class="ct-bar">
+<label>Desk<select id="ct-city"><option value="">All desks</option><option>Pune</option><option>Delhi</option></select></label>
+<label>Status<select id="ct-status"><option value="">All statuses</option><option>Present</option><option>Late</option><option>Leave</option><option value="L*">Starts with L</option><option value="blank">Blank</option><option value="filled">Filled in</option></select></label>
+<label>Date range<select id="ct-date"><option value="">All dates</option><option value="1">1 April</option><option value="2">2 April</option><option value="3">1 and 2 April</option></select></label>
+</div>
+<div class="ct-panel"><strong id="ct-total" aria-live="polite"></strong><code id="ct-fx"></code><button class="wg-copy" type="button">Copy formula</button></div>
+<div class="ct-note">Ticks show matching rows. Each record counts once, including repeated entries. Times are in IST, 2026.</div>
+</div>
+<table aria-label="Log worksheet, March to April 2026"><thead><tr><th>#</th><th>A<br>Time</th><th>B<br>ID</th><th>C<br>Desk</th><th>D<br>Status</th></tr></thead><tbody>
+<tr><th scope="row">2</th><td>31 Mar 22:00</td><td>E04</td><td>Delhi</td><td>Present</td></tr>
+<tr><th scope="row">3</th><td>1 Apr 08:55</td><td>E01</td><td>Pune</td><td>Present</td></tr>
+<tr><th scope="row">4</th><td>1 Apr 09:13</td><td>E02</td><td>Pune</td><td>Late</td></tr>
+<tr><th scope="row">5</th><td>1 Apr 09:13</td><td>E02</td><td>Pune</td><td>Late</td></tr>
+<tr><th scope="row">6</th><td>1 Apr 10:00</td><td>E03</td><td>Delhi</td><td>Leave</td></tr>
+<tr><th scope="row">7</th><td>1 Apr 22:00</td><td>E04</td><td>Delhi</td><td>Present</td></tr>
+<tr><th scope="row">8</th><td>2 Apr 08:57</td><td>E01</td><td>Pune</td><td>Present</td></tr>
+<tr><th scope="row">9</th><td>2 Apr 09:10</td><td>E02</td><td>Pune</td><td>Late</td></tr>
+<tr><th scope="row">10</th><td>2 Apr 09:11</td><td>E03</td><td>Delhi</td><td>Late</td></tr>
+<tr><th scope="row">11</th><td>2 Apr 22:00</td><td>E04</td><td>Delhi</td><td>&mdash;</td></tr>
+<tr><th scope="row">12</th><td>3 Apr 00:00</td><td>E05</td><td>Delhi</td><td>Present</td></tr>
+<tr><th scope="row">13</th><td>3 Apr 08:58</td><td>E01</td><td>Pune</td><td>Present</td></tr>
+</tbody></table>
+<div class="ct-note">The dash in D11 represents an empty cell. The times in this training log are shift timestamps, including scheduled leave.</div>
+<form id="ct-quiz" hidden>
+<div class="ct-bar"><strong>Test yourself</strong><a href="#worked-guide">All worked answers</a></div>
+<div class="ct-note">Questions use the full log, regardless of the filters above. Enter a count here or try the formula in Excel.</div>
+<label id="ct-q" for="ct-a"></label>
+<div class="ct-bar"><input id="ct-a" type="number" inputmode="numeric" required min="0" step="1" placeholder="Count"><button type="submit" id="ct-next">Check answer</button><a id="ct-jump" href="#worked-q1">See method</a></div>
+<output id="ct-note" aria-live="polite"></output><div class="wg-inline" id="ct-explain"></div>
+</form>
+</section>
+<style>
+.worksheet-guide{margin:20px 0;color:#39291d;min-width:0;overflow-wrap:anywhere}
+.worksheet-guide .wg-index{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0}
+.worksheet-guide .wg-index a,.worksheet-guide button.wg-copy,.wg-inline button.wg-copy,#sales-lab .wg-copy{color:#13543f;font:600 14px system-ui;background:white;border:1px solid #b0ccbe;padding:8px 12px;border-radius:9px;text-decoration:none;cursor:pointer}
+.worksheet-guide details{scroll-margin:110px;padding:11px 0;border-top:1px solid #e4d7cb}
+.worksheet-guide summary{font-weight:700;cursor:pointer;line-height:1.5}
+.wg-step{background:#f0f6f1;padding:13px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}
+.worksheet-guide .wg-step code,.wg-inline .wg-step code,#lookup-demo .wg-step code{display:block;white-space:pre-wrap;color:#114a3d;font:14px/1.65 Consolas,monospace;overflow-wrap:anywhere;margin:6px 0 10px;padding:0;background:transparent}
+.wg-step p,.worksheet-guide p{font-size:16px;line-height:1.6;margin:9px 0}
+.wg-inline[hidden]{display:none}
+@media print{.worksheet-guide details>*{display:block}.worksheet-guide .wg-copy,.worksheet-guide nav,.wg-inline{display:none}}
+</style>
+<section class="worksheet-guide" id="worked-guide" aria-label="Worked answers">
+<h3>Answers and formula walkthroughs</h3>
+<p>Use the original Log sheet for all ten tasks. The cell labels refer to the Practice sheet. Open any question to copy the formula or check the matching row numbers.</p>
+<nav class="wg-index" aria-label="Go to a worked answer">
+<a href="#worked-q1" title="How many rows say Present?">Q1</a><a href="#worked-q2" title="How often does employee E02 appear?">Q2</a><a href="#worked-q3" title="How many statuses start with L?">Q3</a><a href="#worked-q4" title="How many rows still need a status?">Q4</a><a href="#worked-q5" title="How many statuses have been filled in?">Q5</a><a href="#worked-q6" title="How many Pune records are marked Late?">Q6</a><a href="#worked-q7" title="How many rows fall on 1 or 2 April 2026, including night shifts?">Q7</a><a href="#worked-q8" title="How many records show either Present or Late?">Q8</a><a href="#worked-q9" title="How many log entries share the employee and time in row 4?">Q9</a><a href="#worked-q10" title="After confirming row 5 repeats row 4, how many Pune shifts were late?">Q10</a></nav>
+<details id="worked-q1"><summary>Q1. How many rows say Present?</summary>
+<div class="wg-step"><strong>Answer &middot; 6</strong><code>=COUNTIF(Log!D2:D13,&quot;Present&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C5. Log rows 2, 3, 7, 8, 12, 13. D2:D13 holds the status text. Quotation marks make Present a literal condition. E01 appears on three dates, so those three records count separately.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q2"><summary>Q2. How often does employee E02 appear?</summary>
+<div class="wg-step"><strong>Answer &middot; 3</strong><code>=COUNTIF(Log!B2:B13,&quot;E02&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C6. Log rows 4, 5, 9. Change the range to the ID column. E02 has three records but only two shift dates. Rows 4 and 5 even have the same timestamp.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q3"><summary>Q3. How many statuses start with L?</summary>
+<div class="wg-step"><strong>Answer &middot; 5</strong><code>=COUNTIF(Log!D2:D13,&quot;L*&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C7. Log rows 4, 5, 6, 9, 10. The asterisk matches any following characters. Leave begins with L too. Replace L* with Late to narrow the five matches to four.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q4"><summary>Q4. How many rows still need a status?</summary>
+<div class="wg-step"><strong>Answer &middot; 1</strong><code>=COUNTIF(Log!D2:D13,&quot;&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C8. Log row 11. The two quotes specify an empty value. E04 has an entry on 2 April at 22:00, but D11 is empty. A missing status needs review before anyone marks an absence.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q5"><summary>Q5. How many statuses have been filled in?</summary>
+<div class="wg-step"><strong>Answer &middot; 11</strong><code>=COUNTIF(Log!D2:D13,&quot;&lt;&gt;&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C9. Log rows 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13. The operator &lt;&gt; means not equal. With nothing after it, this tests for a non-empty cell. Eleven filled cells plus the one gap from Q4 account for all twelve rows.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q6"><summary>Q6. How many Pune records are marked Late?</summary>
+<div class="wg-step"><strong>Answer &middot; 3</strong><code>=COUNTIFS(Log!C2:C13,&quot;Pune&quot;,Log!D2:D13,&quot;Late&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C10. Log rows 4, 5, 9. Pair each range with its test. A record must pass both. Row 10 is late but belongs to Delhi. Both copies of the Pune entry still pass.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q7"><summary>Q7. How many rows fall on 1 or 2 April 2026, including night shifts?</summary>
+<div class="wg-step"><strong>Answer &middot; 9</strong><code>=COUNTIFS(Log!A2:A13,&quot;&gt;=&quot;&amp;DATE(2026,4,1),Log!A2:A13,&quot;&lt;&quot;&amp;DATE(2026,4,3))</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C11. Log rows 3, 4, 5, 6, 7, 8, 9, 10, 11. Join the operators to real dates with &amp;. Start at midnight on 1 April and stop just before 3 April. Row 11 is inside even though its status is missing. Row 12 is exactly at the upper limit.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q8"><summary>Q8. How many records show either Present or Late?</summary>
+<div class="wg-step"><strong>Answer &middot; 10</strong><code>=COUNTIF(Log!D2:D13,&quot;Present&quot;)+COUNTIF(Log!D2:D13,&quot;Late&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C12. Log rows 2, 3, 4, 5, 7, 8, 9, 10, 12, 13. Each cell has one status. Add six Present records to four Late records. Putting both tests on the same status cell inside COUNTIFS would require it to hold both values at once.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q9"><summary>Q9. How many log entries share the employee and time in row 4?</summary>
+<div class="wg-step"><strong>Answer &middot; 2</strong><code>=COUNTIFS(Log!B2:B13,Log!B4,Log!A2:A13,Log!A4)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C13. Log rows 4, 5. The two criteria refer to cells, so leave out quotation marks. Count both occurrences including the original. Two hits mean one extra copy to investigate.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+<details id="worked-q10"><summary>Q10. After confirming row 5 repeats row 4, how many Pune shifts were late?</summary>
+<div class="wg-step"><strong>Answer &middot; 2</strong><code>=COUNTIFS(Log!C2:C13,&quot;Pune&quot;,Log!D2:D13,&quot;Late&quot;)-COUNTIFS(Log!C5,&quot;Pune&quot;,Log!D5,&quot;Late&quot;)</code><button type="button" class="wg-copy">Copy formula</button><p>Practice C14. Log rows 4, 9. Start with three Pune late entries. The second COUNTIFS tests just the confirmed extra row. It subtracts one here. Keep row 9 because the same employee arrived late on a different date. This adjustment is specific to this log.</p></div>
+<a href="#count-lab">Back to the exercise</a></details>
+</section>
+<script src="/jobe3-career-guides/local/exercise-5c950608fe08826f2e7e9d85.js"></script><script src="/jobe3-career-guides/local/exercise-d469faa178fd9e84c539039c.js"></script>
+                                                                                                                                                                                                                                                                    <h2 id="section-2">How to write a COUNTIF formula in Excel</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>The syntax is =COUNTIF(range,criteria). Choose the cells that contain the thing you want to test. In this log, B holds employee IDs, C holds desks and D holds statuses. The row numbers stay the same when you change the question.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>To check an employee, type E02 into an unused cell such as Practice!F2. In G2 on the same sheet enter =COUNTIF(Log!B2:B13,F2). You should get 3. Change F2 to E04 and the count becomes 2. Quoting &quot;F2&quot; would search for the two characters F and 2.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>To prepare a summary, put Present, Late and Leave in F4, F5 and F6. Enter =COUNTIF(Log!$D$2:$D$13,F4) in G4 and fill down to G6. The dollar signs hold the twelve source cells in place. F4 changes to F5 and F6 as you copy. The counts are 6, 4 and 1. Together they cover eleven records. The missing twelfth status is the reason to check blanks before sending the report.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-3">Exact text, wildcards and blank cells</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>COUNTIF ignores differences in letter case. A search for &quot;late&quot; finds Late. Extra spaces can still spoil an exact match. If a cell looks right but fails the test, use =LEN(Log!D4) on a known entry. Late has four characters. A result of five is a reason to inspect the source.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>An asterisk stands for a sequence of characters. &quot;L*&quot; means starts with L. &quot;*ate*&quot; means contains ate anywhere. A question mark stands for one character, so &quot;E0?&quot; covers every ID in this small log. To find an actual question mark in a note, escape it with a tilde and use &quot;*~?*&quot;.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>A blank, a space and a dash can look alike in an export. In this workbook D11 is truly empty. Enter a space there temporarily and repeat Q4. The blank count falls from one to zero even though the cell still looks empty. Clear the cell afterwards. A formula returning empty text can also look blank. Use ISBLANK to check whether a cell is genuinely empty.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-4">COUNTIF vs COUNTIFS for multiple criteria</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Use COUNTIF when one condition decides whether a row qualifies. Use COUNTIFS when several checks must pass together. Write a range and its condition as a pair, then add the next pair. Keep every range the same size and start them on the same row.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Pune and Late refer to different columns. Neither total on its own answers the question. The intersection contains rows 4, 5 and 9. Adding the number of Pune entries to the number of late entries would count several records twice.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>For Present or Late, adding two COUNTIF results works because the status values cannot overlap in a single cell. The same shortcut fails with &quot;L*&quot; or &quot;Late&quot;. Every Late entry already matches L*, so adding the two would count each of those entries twice.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-5">Count entries between two dates, including the last evening</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Excel stores the time as part of a date value. A limit of 2 April at midnight excludes the rest of that day. This matters here because four records arrive after midnight on 2 April.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>To reuse the report, enter =DATE(2026,4,1) in Practice!F9 and =DATE(2026,4,2) in F10. Put =COUNTIFS(Log!A2:A13,&quot;&gt;=&quot;&amp;F9,Log!A2:A13,&quot;&lt;&quot;&amp;(F10+1)) in G9. The upper boundary is the start of the next day. The answer is 9. Set F10 to 1 April and the count drops to 5.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>If the answer is unexpectedly zero after importing another file, test a timestamp with =ISNUMBER(Log!A3). A real Excel date and time gives TRUE. Changing the display format alone will not turn imported text into a date.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-6">Check a duplicate before correcting attendance</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>Rows 4 and 5 have the same ID, timestamp, desk and status. Row 9 has the same ID but belongs to the following day. Deleting duplicates based on employee ID alone would remove a legitimate second shift.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>For a longer file, enter =COUNTIFS($B$2:B2,B2,$A$2:A2,A2) in Log!F2 and fill through F13. The first reference in each range stays fixed while the end expands. The first occurrence of an employee and time returns 1. The next occurrence returns 2. Review the original record before removing anything.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            <p>For Q10, the supervisor confirms that row 5 is an import repeat. A concise handover would read &quot;Pune recorded two late shifts, both for E02, on 1 and 2 April. I excluded one confirmed duplicate. Delhi still has one unmarked shift for E04.&quot; That last sentence keeps a missing status separate from a confirmed absence.</p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-7">Where to practise next</h2>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p><a href="/jobe3-career-guides/online-jobs/excel-data-cleaning-practice/">Clean inconsistent IDs and review duplicate rows</a></p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p><a href="/jobe3-career-guides/online-jobs/sumif-vs-sumifs/">Use SUMIF and SUMIFS when the report asks for amounts</a></p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p><a href="/jobe3-career-guides/online-jobs/pivot-table-practice/">Group records by city with a PivotTable</a></p>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    <p><a href="/jobe3-career-guides/online-jobs/excel-practice-online/">Try the timed Excel practice test</a></p>
+                                                                                                                                                                                                                                                                                                    <p>Use your totals. <a href="/jobe3-career-guides/online-jobs/attendance-sheet-in-excel/#skills">Build a monthly employee or student register</a>.</p>
+                                    <p>Practice. <a href="/jobe3-career-guides/online-jobs/data-validation-in-excel/">Prevent duplicate order IDs with a validation formula</a>.</p>
+                                    <p>Practice. <a href="/jobe3-career-guides/online-jobs/index-match-formula-in-excel/">Check for conflicting prices before a lookup</a>.</p>
+                                    <p>Practice. <a href="/jobe3-career-guides/online-jobs/if-formula-in-excel-with-multiple-conditions/">Turn status checks into IF decisions</a>.</p>
+                                                                                    <section class="jobe-resource" id="sources" aria-labelledby="sources-title">
+                        <h2 id="sources-title">Sources and application links</h2>
+                        <ul class="jobe-links">                            <li><a href="https://support.microsoft.com/en-us/excel/get-started/use-the-countif-function-in-microsoft-excel">Microsoft Support - COUNTIF in Excel <span aria-hidden="true">↗</span></a></li>
+                                                    <li><a href="https://support.microsoft.com/en-us/excel/functions/countifs-function">Microsoft Support - COUNTIFS function <span aria-hidden="true">↗</span></a></li>
+                        </ul>
+                    </section>
+                                                    <section class="jobe-resource" id="related" aria-labelledby="related-title">
+                        <nav aria-label="Adjacent guides">                        <p><a href="/jobe3-career-guides/online-jobs/conditional-formatting-in-excel/">Previous · Conditional Formatting in Excel | 12 Exercises &amp; Practice File</a></p>
+                                                <p><a href="/jobe3-career-guides/online-jobs/cpct-english-typing-test/">Next · CPCT English Typing Test Online – Free 15-Minute Mock</a></p>
+                        </nav>                        <h2 id="related-title">Related guides</h2>
+                        <ul class="jobe-links">                            <li><a href="/jobe3-career-guides/online-jobs/excel-interview-questions-for-data-analyst/">Excel Interview Questions for Data Analysts With a Practice Test <span aria-hidden="true">→</span></a>
+                            <p>Solve 14 Excel tasks on orders and refunds, check each formula and practise six data analyst interview answers. Download the free Excel workbook with solutions.</p></li>
+                                                    <li><a href="/jobe3-career-guides/online-jobs/percentage-formula-in-excel/">Percentage Formula in Excel | Calculator &amp; Practice with Answers <span aria-hidden="true">→</span></a>
+                            <p>Calculate marks, discounts, percentage change and original prices. Edit two cells, see the Excel formula and solve six worked examples.</p></li>
+                                                    <li><a href="/jobe3-career-guides/online-jobs/back-office-interview-questions/">Back Office Interview Questions and Answers With an Excel Test <span aria-hidden="true">→</span></a>
+                            <p>Practise back office executive interview questions for freshers in India. Download an Excel test, score 15 decisions and explain your shift handover.</p></li>
+                                                    <li><a href="/jobe3-career-guides/online-jobs/data-entry-excel-practice-sheet/">Data Entry Excel Practice Sheet with Answers &amp; Work Sample <span aria-hidden="true">→</span></a>
+                            <p>Download six free Excel data entry practice sheets with answers and 20 PDF invoices. Check 310 records in small batches and save a work sample for your portfolio.</p></li>
+                        </ul>
+                    </section>
+                            </div>
+        </div>
+            </article>
+</main>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/career-footer.css?v=1">
+<footer class="bw-foot">
+  <div class="bw-foot-inner">
+    <div class="bw-foot-grid">
+      <div class="bw-foot-intro">
+        <a href="/jobe3-career-guides/" class="bw-foot-name">BIG <span>WINNER</span></a>
+        <p>Explore jobs in India, practise workplace skills and prepare for interviews.</p>
+                <a class="bw-foot-video" href="https://www.youtube.com/@BigWinnerJobe3" target="_blank" rel="noopener noreferrer">
+          <svg width="19" height="14" viewBox="0 0 19 14" aria-hidden="true"><rect width="19" height="14" rx="4" fill="currentColor"/><path d="M7 3.6 13 7l-6 3.4Z" fill="#32221c"/></svg>
+          YouTube channel <span aria-hidden="true">↗</span>
+        </a>
+              </div>
+            <nav class="bw-foot-links" aria-label="Footer Job guides">
+        <h2>Job guides</h2>
+                <a href="/jobe3-career-guides/part-time-jobs/">Part-time jobs</a>
+                <a href="/jobe3-career-guides/online-jobs/">Online jobs</a>
+                <a href="/jobe3-career-guides/remote-work/">Work from home</a>
+                <a href="/jobe3-career-guides/student-jobs/">Student jobs</a>
+                <a href="/jobe3-career-guides/accounting-jobs/">Accounting jobs</a>
+              </nav>
+            <nav class="bw-foot-links" aria-label="Footer Free tools">
+        <h2>Free tools</h2>
+                <a href="/jobe3-career-guides/online-jobs/excel-practice-online/">Excel practice</a>
+                <a href="/jobe3-career-guides/remote-work/typing-test-for-data-entry/#english-speed">Typing speed test</a>
+                <a href="/jobe3-career-guides/online-jobs/data-entry-excel-practice-sheet/">Data entry practice</a>
+                <a href="/jobe3-career-guides/remote-work/part-time-job-resume-india/#resume-builder">Resume builder</a>
+                <a href="/jobe3-career-guides/free-job-practice-tools/">All practice tools</a>
+              </nav>
+            <nav class="bw-foot-links" aria-label="Footer Resources">
+        <h2>Resources</h2>
+                <a href="/jobe3-career-guides/watch/">Video tutorials</a>
+                <a href="/jobe3-career-guides/online-jobs/excel-interview-questions-for-freshers/">Excel interviews</a>
+                <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Check a job offer</a>
+                <a href="/jobe3-career-guides/upi/">UPI guides</a>
+                <a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
+                <a href="https://jobe3.com/publishers/">Publisher partnerships</a>
+                <a href="https://jobe3.com/blog.html">All guides</a>
+              </nav>
+          </div>
+    <span id="Contact_us" aria-hidden="true"></span>
+        <section class="bw-foot-app" aria-labelledby="bw-app-heading">
+      <div>
+        <h2 id="bw-app-heading">BIG WINNER Android app</h2>
+        <p>This payment app is separate from our free job guides and practice tools.</p>
+        <div class="bw-foot-help">
+          <a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+          <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Installation guide</a>
+        </div>
+      </div>
+      <div class="bw-foot-actions">
+        <a href="https://jobe3.com/big-winner-guides/android-apk-download/" data-jobe-click="apk">
+          <svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>
+          Download APK
+        </a>
+        <a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+        <a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
+    </section>
+        <div class="bw-foot-end">
+      <small>© 2026 BIG WINNER</small>
+      <nav aria-label="Site policies">
+        <a href="https://jobe3.com/privacy-policy.html">Privacy Policy</a>
+        <a href="https://jobe3.com/terms-service.html">Terms of Service</a>
+        <a href="https://jobe3.com/sitemap.xml">Sitemap</a>
+      </nav>
+      <a class="bw-foot-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+    <link rel="stylesheet" href="/jobe3-career-guides/template/shared/contact-float.css?v=visible2">
+<div class="jobe-float" role="group" aria-label="BIG WINNER app support">
+<a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M2.1 10.5 20.7 3c1.2-.46 1.8.32 1.6 1.55l-3.16 15.12c-.24 1.12-.95 1.4-1.87.78l-7.02-5.19c-.82-.57-.49-1.02-.04-1.46l7.06-6.52c.49-.47.13-.75-.41-.39l-9.35 5.9c-.56.34-1.11.4-1.88.17l-3.52-1.1c-1.18-.37-1.16-.91-.01-1.36Z"/></svg>
+<span>Telegram</span>
+</a>
+<a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 1a10.9 10.9 0 0 0-9.46 16.3L1 23l5.84-1.53A10.9 10.9 0 1 0 12 1Zm0 1.95A8.95 8.95 0 1 1 7.5 19.6l-.36-.21-3.4.9.92-3.31-.23-.38A8.95 8.95 0 0 1 12 2.95Z"/><path d="M8.12 6.8c.28-.24.56-.24.91-.24.43 0 .58.08.75.5l1.07 2.57c.11.28.06.48-.11.74l-.83 1.02c-.15.19-.16.37-.03.57a8.97 8.97 0 0 0 4.12 3.5c.27.11.44.08.61-.14l1.14-1.41c.19-.24.36-.28.67-.15l2.43 1.16c.29.14.4.27.36.59-.13 1.76-1.57 2.69-3.11 2.61-3.65-.22-9.29-5.06-9.19-8.83.02-.99.51-1.91 1.21-2.49Z"/></svg>
+<span>WhatsApp</span>
+</a>
+</div>
+<script src="/jobe3-career-guides/local/exercise-380f56a785e73dad75394f53.js"></script>
+
+<script type="application/json" id="practice-data">["\/online-jobs\/countif-formula-in-excel\/#count-lab"]</script>
+<script defer src="/jobe3-career-guides/template/shared/practice-activity.js?v=3"></script>
+</body>
+</html>

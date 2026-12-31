@@ -1,0 +1,46 @@
+.jobe-float {
+  position:fixed; z-index:2147483647; top:var(--contact-center,50%); transform:translateY(-50%);
+  right:calc(18px + env(safe-area-inset-right));
+  display:grid; gap:18px; pointer-events:none;
+}
+.jobe-float a[data-jobe-click] {
+  position:relative; pointer-events:auto;
+  display:grid; place-items:center; width:64px; height:64px; box-sizing:border-box;
+  border-radius:50%; border:3px solid white; box-shadow:0 4px 14px #162c3833;
+  color:white; text-decoration:none; touch-action:manipulation;
+}
+.jobe-float a[data-jobe-click="support"] {--halo:22,143,205;background:#168fcd}
+.jobe-float a[data-jobe-click="whatsapp"] {--halo:18,175,89;--offset:.55s;background:#12af59}
+.jobe-float a svg {width:62%;height:62%;pointer-events:none}
+.jobe-float a span {position:absolute;bottom:-8px;background:#143b38;color:white;border-radius:14px;padding:1px 6px;font:bold 11px/17px Arial,sans-serif;white-space:nowrap}
+.jobe-float a:focus-visible {outline:3px solid #162c38;outline-offset:4px}
+.jobe-float a:hover {filter:brightness(.9)}
+@media(max-width:1450px),(max-height:520px) {
+  .jobe-float {right:calc(12px + env(safe-area-inset-right));gap:16px}
+  .jobe-float a[data-jobe-click] {width:48px;height:48px;border-width:2px}
+  .jobe-float a span {font-size:10px;padding:0 4px}
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  .jobe-float a[data-jobe-click]::after {
+    content:""; position:absolute; inset:-2px; border-radius:50%;
+    pointer-events:none; opacity:0; border:2px solid rgba(var(--halo),.6);
+    animation:jobe-halo 5s ease-out calc(1s + var(--offset,0s)) infinite;
+  }
+  .jobe-float a svg {
+    animation:jobe-nudge 5s ease-in-out calc(1s + var(--offset,0s)) infinite;
+  }
+  .jobe-float:is(:hover,:focus-within,:active) a[data-jobe-click]::after,
+  .jobe-float:is(:hover,:focus-within,:active) a svg {animation:none}
+  @keyframes jobe-nudge {
+    0%,16%,100% {transform:none}
+    5% {transform:translateY(-3px) scale(1.1)}
+    9% {transform:translateY(1px) scale(.98)}
+    12% {transform:translateY(-1px) scale(1.03)}
+  }
+  @keyframes jobe-halo {
+    0% {opacity:0;transform:scale(.98)}
+    4% {opacity:.85}
+    20%,100% {opacity:0;transform:scale(1.32)}
+  }
+}

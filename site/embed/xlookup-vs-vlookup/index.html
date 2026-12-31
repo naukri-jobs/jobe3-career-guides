@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-layout="full" data-tone="rust" data-theme="light">
+<head><meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/local/embed-options.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>XLOOKUP vs VLOOKUP</title>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-lessons.css?v=2"><meta name="jobe3-source" content="3daa1b554dd45645f338966013d678a51aaca5fcf6af1e0b740396080b1838d4"><meta name="jobe3-static-release" content="v3"></head>
+<body class="embed" data-practice="xlookup-vs-vlookup"><main class="jobe-text">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
+<script src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
+<section id="formula-studio" data-mode="lookup" aria-labelledby="fs-title">
+<div class="fs-tag">Lookup stress test · one SKU</div>
+<h3 id="fs-title">Will the formula survive a new column?</h3>
+<p>Find the price of K07. Try inserting a stock column before Price. The fixed column number in VLOOKUP still points to column 2.</p>
+<div class="fs-line"><label><input type="checkbox" data-insert>Insert stock column</label><label><input type="checkbox" data-duplicate>Add a second K07</label><label>Excel version <select data-version><option>365 / 2021 or later</option><option>2016 / 2019</option></select></label></div>
+<table aria-label="SKU example"><thead></thead><tbody></tbody></table>
+<div data-results aria-live="polite"></div>
+<details><summary>Why can an exact match return the wrong value?</summary><p>FALSE makes VLOOKUP find an exact SKU. It cannot tell whether column 2 still holds the price. XLOOKUP uses a separate return range that Excel adjusts when you insert a column. Both formulas normally take the first match. Reverse search finds the last row in the current order, which may not be the newest revision.</p></details>
+<div class="fs-line"><button type="button" class="primary" data-task>Challenge · find the last price</button><button type="button" data-reset>Reset example</button></div>
+<p data-hint role="status"></p>
+<noscript>Enable JavaScript to change the example. The worked answers below remain available.</noscript>
+</section>
+<script src="/jobe3-career-guides/local/exercise-f121b50b0dacdaf3fc3a0b51.js"></script>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?v=6"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
+</main>
+<footer><a target="_blank" rel="noopener noreferrer" href="/jobe3-career-guides/online-jobs/xlookup-vs-vlookup/">Powered by Jobe3 ↗</a></footer>
+<script defer src="/jobe3-career-guides/template/shared/embedded.js?v=5"></script><script defer src="/jobe3-career-guides/template/shared/embed-height.js?v=3"></script></body></html>

@@ -1,0 +1,28 @@
+#widget-library .demo-button{width:100%;background:#fff1e4;color:#903810;border-color:#e9c5ad;margin-top:auto}
+#widget-library .demo-button:after{content:' +'}
+#widget-library .demo-button[aria-expanded=true]:after{content:' −'}
+#widget-library .wl-copy .demo-button~.wl-alt{margin:0}
+#widget-library .micro{padding:12px;background:#fff8ef;border:1px solid #e1c9b8;border-radius:12px;min-width:0}
+#widget-library .micro :is(input,textarea){display:block;width:100%;min-width:0;font:16px system-ui;padding:10px;border:1px solid #c9ae99;border-radius:8px;background:white;color:#392c26}
+#widget-library .micro label{display:block;margin:8px 0;font-size:14px}
+#widget-library .micro output{display:block;color:#75401b;line-height:1.45}
+#widget-library .micro [aria-invalid=true]{border:2px solid #be3124}
+#widget-library .micro .cells b{flex:1;text-align:center;background:#e1f2ec;color:#184f40;padding:5px}
+#widget-library .micro .bill{color:#165546;font:600 16px/1.5 monospace}
+#widget-library .micro .demo-actions button{flex:1}
+#widget-library .micro .demo-actions button:first-child:not(:only-child){background:#963b15;color:white}
+#widget-library .wl-rest .demo-button,#widget-library .wl-rest .micro{display:none}
+.score-target,.lab-report .public-score{background:var(--wash,#fff1dd);border:1px solid var(--line,#edd2bf);border-radius:12px;padding:12px!important;overflow-wrap:anywhere}
+.public-score select,.public-score button{min-height:44px}
+.result-page{margin:0;padding:clamp(12px,4vw,54px);background:#fff6eb;color:#38271f;font:16px/1.55 system-ui;text-align:center}
+.result-page main{max-width:570px;margin:auto;background:white;border:1px solid #efd5bd;border-radius:24px;box-shadow:0 14px 40px #85401212;padding:clamp(16px,4vw,42px);overflow-wrap:anywhere}
+.result-page small{font-weight:750;letter-spacing:.12em;color:#974321}
+.result-page h1{font-size:clamp(22px,4vw,32px);margin:12px 0}
+.result-page strong{font-size:clamp(55px,12vw,90px);line-height:1.1;color:#a34318}
+.result-page p{color:#6a5950;font-size:15px}
+.result-page a,.result-page button{color:#963b15;font:650 15px system-ui;cursor:pointer}
+.result-page #challenge,.result-page button,.result-page .share-row a{background:#fff6eb;border:1px solid #e8cdb6;padding:13px 16px;text-decoration:none;border-radius:10px}
+.result-page #challenge{display:block;background:#a34318;color:white}
+.result-page .share-row{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.result-page #qr svg{width:160px;height:auto;max-width:100%}
+.result-page #revoke{margin-bottom:12px}

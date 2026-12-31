@@ -1,0 +1,26 @@
+.jobe-text .practice-panel,.jobe-text .payment-shortcuts{border:1px solid var(--jobe-line);border-radius:14px;padding:clamp(14px,3vw,24px);background:var(--jobe-bg);margin:1.4rem 0}
+.practice-panel[hidden]{display:none!important}
+.practice-panel .practice-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px;margin:14px 0}
+.practice-panel label{display:flex;flex-direction:column;justify-content:space-between;font-size:15px;font-weight:600}
+.practice-panel input,.practice-panel button{font:inherit;color:inherit;background:#fff;border:1px solid #97664b;border-radius:8px;padding:9px 12px;min-height:44px}
+.practice-panel input{width:100%;margin-top:6px;font-size:16px}
+.practice-panel input:user-invalid{border:2px solid #a32113}
+.practice-panel button{cursor:pointer;margin:4px 8px 4px 0}
+.practice-panel button[data-check]{background:var(--jobe-accent);color:white}
+.practice-panel output:not(:empty){display:block;margin-top:14px;font-weight:600;color:var(--jobe-accent)}
+.payment-shortcuts a{padding:10px 0;display:block;line-height:1.5}
+.payment-shortcuts a+a{border-top:1px solid var(--jobe-line)}
+
+.jobe-outline #guide-section-list[hidden],.jobe-outline .guide-toggle[hidden],.jobe-outline .practice-jump[hidden]{display:none}
+.jobe-outline .practice-jump,.guide-toggle,.payment-shortcuts summary{font:inherit;font-weight:650;color:var(--jobe-accent);cursor:pointer;padding:10px 0}
+.jobe-outline .practice-jump{display:block;text-decoration:underline;text-underline-offset:3px}
+.guide-toggle{border:0;background:transparent;text-align:left;width:100%}
+.guide-toggle::after{content:'+';float:right}
+.guide-toggle[aria-expanded=true]::after{content:'-' }
+.jobe-text details.payment-shortcuts{padding:0 16px}
+.payment-shortcuts[open] summary{border-bottom:1px solid var(--jobe-line)}
+.practice-panel [data-difference]:not(:empty){border-top:1px solid var(--jobe-line);margin-top:12px;padding-top:12px}
+.practice-panel button[data-save]{background:var(--jobe-accent);color:white}
+.practice-panel button:disabled{opacity:.6;cursor:default}
+#account-practice{scroll-margin-top:24px}
+@media(max-width:700px){.jobe-outline #guide-section-list{grid-template-columns:1fr}.jobe-outline #guide-section-list a{display:block;padding:6px 0}.practice-panel button{width:100%}}

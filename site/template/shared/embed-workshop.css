@@ -1,0 +1,49 @@
+.xltrain .controls,.key-two,.skillkit .line{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.xltrain .controls label,.skillkit .line label{margin:4px 0}
+.xltrain .controls select{padding:8px}
+.key-flex,.mc-top,.mc-count,.mc-score,.mc-actions,.cv-pick-info,.cv-dialog-head,.mail-coach nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:12px 0}
+.key-two a,.key-pair,.mc-incoming,.mc-result,.mc-tip,.mc-answer,.skillkit .draft,#key-prompt,#key-state{padding:12px;border-radius:10px;background:var(--wash);margin:8px 0}
+.key-two a{text-align:center;font-weight:650}
+.key-two small,#key-lab th small,#key-explain strong,.mc-top strong{display:block}
+.key-scroll{overflow:auto}
+#key-lab table{width:100%;border-collapse:collapse;text-align:center;background:var(--field);font-size:14px}
+#key-lab :is(th,td){padding:6px;border:1px solid var(--line);white-space:nowrap}
+#key-lab th[style*="background"],#key-lab th[style*="background"] small{color:#30241d}
+#key-lab .selected{background:#ffe0ac;color:#432712}
+#key-lab .result{background:#c1ecdb;color:#173a30}
+#key-lab .yes,.mc-ok b{color:var(--good);border-color:currentColor;opacity:1}
+#key-lab .no,.mc-risk,.mc-alert{color:var(--bad);border-color:currentColor;opacity:1}
+#key-lab .no{text-decoration:line-through}
+.key-pair{display:grid;grid-template-columns:2fr 3fr;gap:8px}
+kbd,.key-answer,#key-prompt{font-weight:650}
+#key-lab a,.mail-coach a,.mc-progress,.cv-info{color:var(--link)}
+#key-next,.mail-coach [aria-pressed=true],.mc-primary,#resume-builder .cv-save{background:var(--accent);color:white;border-color:transparent}
+.mail-coach nav button{flex:1 1 100px}
+.mc-brief ul,.mc-result ul{padding-left:18px}
+.mc-answer,.skillkit .draft{white-space:pre-wrap}
+.mc-result ul{list-style:none;padding:0}
+.mc-result li{display:flex;gap:10px;margin:10px 0}
+.mc-result li b{flex:none}
+.mc-count,.mc-foot{font-size:13px;color:var(--muted)}
+.mc-bottom,.mc-foot{margin-top:16px}
+.mc-score b{font-size:24px}
+#resume-builder .cv-choice{margin:0;padding:0;border:0;min-width:0}
+.cv-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.cv-option{position:relative;cursor:pointer}
+.cv-option input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.cv-tile{display:block;padding:6px 3px;font-size:13px;text-align:center;border:2px solid var(--line);border-radius:10px}
+.cv-paper{display:block;margin:0 auto 6px;max-width:160px;aspect-ratio:595/842;background:var(--wash)}
+.cv-option input:checked+.cv-tile{border-color:var(--link);color:var(--link);background:var(--wash)}
+.cv-option input:focus-visible+.cv-tile{outline:2px solid var(--link);outline-offset:2px}
+#resume-builder canvas{display:block;width:100%;height:auto;margin:auto;max-width:640px}
+.cv-pages:not(:empty){display:grid;gap:12px;background:var(--wash);padding:8px;border-radius:12px}
+#resume-builder dialog{width:min(96%,700px);max-height:90vh;padding:8px}
+.cv-dialog-head{position:sticky;top:0;background:var(--field);margin:0;padding:4px}
+#resume-builder>button{margin:8px 4px 0 0}
+@media(max-width:510px){
+.skillkit .line{grid-template-columns:1fr}
+#resume-builder>button{width:100%}
+#key-lab :is(th,td){padding:4px;font-size:13px}
+.key-two a{padding:8px;font-size:14px}
+.mc-actions button{flex:auto}
+}

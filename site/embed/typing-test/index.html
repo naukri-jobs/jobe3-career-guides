@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en" data-layout="full" data-tone="rust" data-theme="light">
+<head><meta name="robots" content="noindex,follow"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/local/embed-options.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Typing speed test</title>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><meta name="jobe3-source" content="3daa1b554dd45645f338966013d678a51aaca5fcf6af1e0b740396080b1838d4"><meta name="jobe3-static-release" content="v3"></head>
+<body class="embed" data-practice="typing-test"><main class="jobe-text">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
+<script src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
+<div id="tc-modes" role="group" aria-label="Typing mode" hidden>
+  <button type="button" id="tc-practice" aria-controls="five-minute" aria-pressed="true">Practice</button>
+  <button type="button" id="tc-challenge" aria-controls="typing-challenge" aria-pressed="false">Challenge</button>
+</div>
+<section class="et" id="five-minute" data-seconds="300" data-mode="timed" aria-label="English typing workspace">
+ <div class="et-head"><strong>5-minute test</strong>
+ <span id="et-switch" hidden></span></div>
+ <noscript>Enable JavaScript to score your typing. You can also <a href="/jobe3-career-guides/template/shared/job-lab/English-Typing-Paragraphs.pdf">open the printable paragraphs</a>.</noscript>
+   <div class="et-choose" >
+   <label>Start with<select id="et-level">
+    <option>Beginner</option><option>Workplace</option><option>Advanced</option>   </select></label>
+   <label>First passage<select id="et-select"></select></label>
+ </div>
+  <p>Choose a speed goal. At 35 WPM you need 875 characters in five minutes, including spaces. Aim for 95% accuracy as a practice target. This is not an official exam score.</p> <div class="et-target"><label for="et-goal">Target WPM</label><select id="et-goal"><option>30</option><option>35</option><option>40</option><option>45</option><option>50</option></select><span id="et-budget"></span></div>
+ <div class="et-stats">
+   <div><span id="et-time-label">Time left</span><b id="et-clock">05:00</b></div>
+   <div>Gross WPM<b id="et-speed">–</b></div>
+   <div>Accuracy<b id="et-accuracy">–</b></div>
+   <div>Errors<b id="et-errors">0</b></div>
+ </div>
+ <progress id="et-progress" value="0" max="100" aria-label="Round progress"></progress>
+ <div class="et-meta"><span id="et-focus"></span><button type="button" id="et-font" aria-pressed="false">Larger text</button></div>
+ <div id="et-source" tabindex="0" role="region" aria-label="Text to copy">Asha opened the reading room before the first bus arrived. She put a clean sheet of paper on the front desk and wrote the date at the top. A boy came in with a book about the moon. He had finished it on the way to school. Asha helped him find another book by the same writer and showed him where to leave his bag.</div>
+ <label for="et-input" id="et-tip">Type to start. The timer keeps running if you switch tabs.</label>
+ <textarea id="et-input" rows="2" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-describedby="et-notice" placeholder="Start typing here…"></textarea>
+ <div class="et-count" id="et-count"></div>
+ <div class="et-controls">
+   <button type="button" id="et-finish" disabled>End early</button>
+   <button type="button" id="et-reset">Restart</button>
+   <button type="button" id="et-next">Next passage &rarr;</button>
+ </div>
+ <div id="et-notice" role="status"></div>
+ <div id="et-out" hidden tabindex="-1">
+   <strong id="et-verdict"></strong>
+   <div id="et-details"></div>
+   <div id="et-analysis"></div>
+   <div class="et-actions">
+     <button type="button" id="et-card" hidden>Save scorecard (PNG)</button>
+     <span id="et-longer" hidden></span>
+   </div>
+   <div id="et-review"></div>
+   <button type="button" id="et-retry" hidden>Practise missed sentences</button>
+ </div>
+ <div id="et-history"></div>
+ <span id="et-ten-link" hidden></span> <div class="et-note">Full attempts are compared with the same starting passage and mode in this browser. Your typed text stays out of the saved scores.</div>
+</section>
+<script type="application/json" id="et-stories">[{"name":"The library card","text":"Meera opened the library at nine and found a small red card under the door. Someone had written a book title on one side and a question on the other. Could the library stay open after school on Fridays? She placed a jar beside the desk and asked visitors to drop in their answers. By noon, the jar was full. Two parents offered to take turns at the counter. A teacher promised to bring a reading lamp. The following Friday, Meera put a new sign in the window and waited for the first reader. The first visitor was the writer."},{"name":"A seat by the window","text":"Every morning Ravi saved the window seat for his little sister. She liked to count the green doors along the bus route. One Monday the driver took a different road because a tree had fallen across the bridge. There were no green doors on this street. Instead, there was a row of little shops with bright yellow signs. His sister counted seven before the bus reached their school. On the way home, Ravi showed her how to draw both routes on the back of an old paper bag. His sister added seven yellow signs and a bus with red wheels."},{"name":"The last mango","text":"Our neighbour gave us a basket of ripe mangoes from her garden. We ate some for breakfast and cut the rest into small pieces for a cold drink. One mango was still green. My brother put it near the kitchen window and drew a picture of it every day. On Thursday a small yellow patch appeared near the top. By Sunday the whole fruit had changed colour. We took the drawings next door and shared the last mango with the woman who had grown it. She pinned the drawings above her kitchen table and invited us back for another basket."},{"name":"A quiet repair","text":"A wooden chair in the corner of the classroom made a loud sound each time anyone sat down. The children called it the singing chair. One afternoon the school carpenter came in with a bag of tools. He turned the chair over and showed the class a loose piece of wood. A little glue and a firm clamp held it in place overnight. The next morning everyone wanted to sit on the quiet chair. The teacher smiled and wrote a list of names on the board. By lunchtime every child had taken a turn and the chair was still quiet."},{"name":"The blue notebook","text":"When I started my first job, I carried a blue notebook in my pocket. On the first page I wrote the names of the people at my table. On the next page I drew a map of the office. I used the remaining pages to write down questions that came up during the day. Each evening I looked for answers before going home. After a month a new colleague joined our team. She asked where to find the meeting room. I handed her my notebook. She found the room easily and later added the location of the new printer herself."},{"name":"A garden on the roof","text":"The roof above our flat used to hold only empty boxes and an old bicycle. Last summer we cleared a space near the wall and filled six pots with soil. We planted mint in two pots and beans in the others. The wind kept blowing the young plants over until we made a screen from an old cotton sheet. Soon the beans climbed above the screen. Our first harvest was just enough for one small bowl of soup. We served it with fresh bread. The family downstairs liked it so much that they offered us two more pots for winter."},{"name":"A missing parcel","text":"At the end of her shift, Nisha counted eleven parcels on the shelf. The delivery list showed twelve. She checked the labels twice before calling the driver. He remembered leaving a long narrow box beside the desk because it would not fit on the shelf. Nisha found it behind a rolled poster. She marked the parcel as received and added a note about its location. Before leaving, she made a separate space for large boxes and told the evening team about the change. When the next long box arrived, the new shelf had a clear label and plenty of room."},{"name":"The morning market","text":"Before sunrise a fruit seller spread a clean cloth over his table. He placed the heaviest melons at the back and arranged the smaller fruit in front. His daughter wrote the prices on small cards. By midday the wind had mixed up two cards and a customer asked why the oranges cost so much. The girl checked the price list and moved the cards back. That evening she attached each card to a wooden clip so it would stay with the right basket. The next morning a strong breeze arrived but every price remained exactly where she had placed it."},{"name":"An extra cup","text":"A new tea stall opened beside the bus stop in June. The owner kept an extra cup on a shelf for anyone who forgot to bring one. Soon people began leaving their own spare cups there. A student brought a green mug with a broken handle. A driver added a steel tumbler from his bag. When the shelf became too small, the owner asked a friend to build a larger one. Today there is a whole row of cups above the kettle. The green mug now holds a few clean spoons and the steel tumbler is still in daily use."},{"name":"The lost key","text":"During a walk around the lake, Arun noticed a silver key on the path. He took it to the small office near the gate. The guard asked him to mark the spot on a map. An hour later a runner arrived looking for a key with a tiny boat drawn on it. The guard turned the key over and saw the boat. The runner thanked him and asked for a piece of string. She tied the key firmly to her water bottle. The following morning she returned with a small picture of the boat and gave it to the guard."},{"name":"A revised timetable","text":"Please note that the Pune training session will begin at 9:30 am on 14 July. The original invitation listed Room 12, but the group will now meet in Room 18. Bring your registration email and a pen. If you need a printed workbook, reply by Friday with your full name. A volunteer will meet visitors at the main gate. The morning session covers basic formulas, while the afternoon session gives each participant time to complete a short exercise and compare answers with a partner. At the end, you can take your workbook home and repeat the exercises without a timer."},{"name":"A helpful reply","text":"Dear Asha, thank you for reporting the missing page in your course file. I opened the copy sent on Monday and confirmed that the final exercise was missing. The corrected workbook is attached to this message. Please save it under a new name so that your earlier answers remain available. You can find the extra exercise after the sales table on the last sheet. If the attachment does not open, let me know which device you use and what message appears on the screen. I can send a plain text version of the exercise if that would be more convenient."},{"name":"The stock count","text":"At 4:15 pm, the stock team in Jaipur recorded 48 blue folders and 36 white folders. The register showed 50 blue folders. Instead of changing the total immediately, the clerk checked the issue slips from that morning. Two folders had gone to the training room at 11:20 am. The request was signed, but nobody had entered it in the register. The clerk added the missing entry, checked the closing balance and left a copy of the slip with the shift supervisor. He then wrote the updated total on the daily sheet and asked a second clerk to confirm the count."},{"name":"A change of address","text":"Order BK-204 was ready for dispatch when the customer asked to change the delivery address. The label showed Flat 16, Lake Road, but the new address was Flat 61, Park Lane. Both buildings had the same name. The agent read the details back to the customer and asked the packing team to discard the old label. Before sealing the box, a second colleague compared the printed address with the updated order. The parcel left the warehouse on the evening van to Kochi. The tracking email contained the new address and a reminder to check the package carefully before accepting delivery."},{"name":"A delayed train","text":"The station clock showed 6:45 when the announcement began. Train 402 would leave from Platform 3, twenty minutes later than planned. A group of students gathered near the information desk to check their connection. Their teacher wrote the new arrival time on a ticket envelope and called the bus driver waiting at the next station. He agreed to meet them outside Gate 2. With the arrangements settled, the students returned to their seats and opened the breakfast boxes they had packed at home. Their teacher kept the envelope handy in case the driver needed another update before the train arrived."},{"name":"The duplicate row","text":"On Tuesday, Dev reviewed a spreadsheet containing 125 workshop bookings. Two rows showed the same name and city. He nearly removed the second row, then noticed that the booking numbers were different. One person had booked a morning class and the other an evening class. Dev checked both forms and kept both records. He added a note above the table explaining which column identified each booking. The next time he looked for duplicate entries, he compared the booking numbers before reviewing the names. That simple check saved two valid bookings and made the final attendance list much easier to prepare."},{"name":"A shorter queue","text":"Between 10:00 and 11:00 on Monday, the service desk received 32 requests. Nearly half were questions about the same form. The team placed a completed example beside the blank copies and marked the three fields that visitors often missed. On Tuesday, only six people asked for help with those fields. The supervisor wanted to know whether the change would last, so she asked the team to repeat the count at the same time each morning for the rest of the week. She planned to compare the number of questions with the total number of visitors before sharing the final results."},{"name":"An invoice correction","text":"Invoice IN-308 listed 12 notebooks at Rs 45 each and a delivery fee of Rs 30. The total on the invoice was Rs 570. The buyer had received only 10 notebooks, so the supplier checked the packing slip. Two items were still waiting for dispatch. The buyer chose to cancel those items. The supplier issued a revised invoice for Rs 480 and sent a copy to the accounts desk. The original invoice stayed on file with a note explaining why the amount had changed. Both documents carried the order reference so the reviewer could trace the correction without searching elsewhere."},{"name":"A room for interviews","text":"The first candidate was due at 10:15 am, and the interview panel needed fifteen minutes to prepare. At 9:50, the coordinator tested the camera and noticed a bright reflection in the window. She moved the laptop to the other end of the table, closed the curtain and called a colleague for a sound check. The picture was clear, but the microphone picked up voices from the corridor. A small sign on the door reminded staff that an interview was taking place inside. The panel joined the call on time and the candidate could hear every question clearly throughout the interview."},{"name":"The evening handover","text":"At 7:00 pm, the support team had three open cases. Case A17 needed a replacement cable, case A18 was waiting for a delivery receipt, and case A19 required a call after 8:30. Farah entered the next action beside each case number. She also noted that the customer in case A19 preferred a call in English. Before signing out, she asked the evening agent to read back the callback time. The agent spotted an error in the calendar and corrected it immediately. The new reminder appeared beside the case number, and the customer received the promised call at the correct time."}]</script>
+<script type="application/json" id="et-passages">[{"id":"P01","level":"Beginner","name":"First day at the library","focus":"Capital letters","text":"Asha opened the reading room before the first bus arrived. She put a clean sheet of paper on the front desk and wrote the date at the top. A boy came in with a book about the moon. He had finished it on the way to school. Asha helped him find another book by the same writer and showed him where to leave his bag."},{"id":"P02","level":"Beginner","name":"A note for the next shift","focus":"Short sentences","text":"Please leave the small blue box on the desk near the door. It holds the keys for the store room and the spare pens for the front desk. Ravi will come in early to set out the chairs. If the room is still locked when he arrives, ask him to wait in the hall. I will bring the new list of names after lunch."},{"id":"P03","level":"Beginner","name":"The missing lunch bag","focus":"Similar words","text":"A green lunch bag was left on the last seat of the bus. The driver gave it to the guard at the main gate. A girl came back for it as the bell rang. She told the guard about the red cloth inside and the small spoon in the side pocket. He handed her the bag and she ran across the yard to join her friends."},{"id":"P04","level":"Beginner","name":"The first parcel","focus":"Spaces and full stops","text":"The first parcel of the day was a gift for an old friend. I chose a box with enough room for a book and a cup. I wrapped the cup in paper and placed it beside the book. Then I wrote the address on a white card. At the post office the clerk asked me to add my name on the back of the box."},{"id":"P05","level":"Beginner","name":"Tea after the rain","focus":"Common word pairs","text":"Rain fell just as we reached the tea shop. We stood under the roof and watched a paper boat float down the road. The man at the counter gave us a dry cloth for the bench. We sat there until the sky was clear again. On our way home we saw the boat resting in a small pool beside the footpath."},{"id":"P06","level":"Beginner","name":"A quiet desk","focus":"Repeated letters","text":"Meera moved the little table away from the window so she could see the screen clearly. She pulled up a chair and checked the spelling of each name on the list. Two people had the same first name and different last names. She read both lines again before she sent the list to her teacher. The room was quiet enough to hear the clock above the door."},{"id":"P07","level":"Workplace","name":"A change of address","focus":"Names and commas","text":"Dear Nisha, thank you for sending the new address for your parcel. The warehouse team has printed a label for the Pune office, but the courier has yet to collect the box. I have asked the team to replace the label before collection. Could you confirm whether the reception desk is open on Saturday? If the office is closed, we can arrange delivery for Monday morning."},{"id":"P08","level":"Workplace","name":"The late train","focus":"Times and questions","text":"The train from Jaipur is running late this morning. Can we move the interview from 10 am to noon? I have already spoken to the other candidates, and both can stay until lunch. Please check whether the meeting room is free. If it is booked, we can use the desk near the training hall. I will send a revised invitation as soon as you confirm the venue."},{"id":"P09","level":"Workplace","name":"Checking the stock sheet","focus":"Quantities and context","text":"Yesterday the shop received 48 notebooks, 12 folders and 6 cartons of pencils. The delivery note listed each carton as a single item. Our stock sheet records pencils by the dozen, so I left that line open for review. Before you enter a quantity, count the packets in one carton and check the number of pencils in each packet. Please keep the original delivery note with the stock sheet."},{"id":"P10","level":"Workplace","name":"The duplicate booking","focus":"Dates and initials","text":"Two guests called the Kochi office to book a room for Friday, 14 June. The first caller gave the name R. Thomas and the second used the name Reena Thomas. Both asked for a desk near the window. I left both requests on the list and asked the front desk to check the booking references. A similar name alone is a poor reason to cancel a reservation."},{"id":"P11","level":"Workplace","name":"A reply to a customer","focus":"Apostrophes","text":"Hello Arjun, I understand why you were worried when the tracking page stopped updating. Your parcel reached the local depot last night. The driver has it now, and the next scan should appear after delivery. If you still have the old tracking link, please keep it until the parcel arrives. I'll check the driver's update this evening and write back if there's a change."},{"id":"P12","level":"Workplace","name":"A better meeting note","focus":"Lists and deadlines","text":"At the end of the call, Leela read out the three tasks that still needed an owner. Imran agreed to check the attendance list by Tuesday. Tara offered to collect the printed forms from the branch office. I took responsibility for the room booking and the reminder email. Before leaving, we agreed to put the due date beside each name so the next shift could see what was pending."},{"id":"P13","level":"Advanced","name":"Two invoices, one payment","focus":"Amounts and IDs","text":"On 08 July, the accounts team received INR 4,850.00 against invoices IN-204 and IN-240. The first invoice showed INR 2,500.00 and the second showed INR 2,350.00. Both amounts matched the payment note. Before I closed the file, I checked the final two digits of each reference against the scan. A single transposed digit could have placed the payment against a different customer."},{"id":"P14","level":"Advanced","name":"The dispatch cut-off","focus":"Clock times and hyphens","text":"At 09:45, the Delhi desk had 36 open orders. By 11:15, the team had packed 28 and placed 3 on hold. The other 5 were waiting for address checks. The pick-up van was due at 12:30. I marked the packed cartons with the route code DL-07, then sent the driver a list of 28 order numbers. The next report should show the collection time beside each scanned parcel."},{"id":"P15","level":"Advanced","name":"A corrected product listing","focus":"Decimals and units","text":"Please update item KT-305 in the kitchen catalogue. The carton contains 4 jars, each with a capacity of 0.75 L. The old description gave the total capacity as 0.75 L, which confused several buyers. Set the pack size to 4 x 0.75 L and retain the listed price of INR 1,249.50. After saving the changes, open the mobile preview and check that the full unit label remains visible."},{"id":"P16","level":"Advanced","name":"A service ticket","focus":"Quotes and punctuation","text":"Ticket CS-1842 arrived at 08:10 with the subject \"Cannot open my receipt\". I checked the attachment and found a file named order_1842.pdf. It opened on my laptop, but the customer was using a phone. I asked, \"Can you see the download icon beside the file name?\" The customer tried again, saved the receipt and confirmed that the second copy opened correctly. I recorded the steps before closing the ticket."},{"id":"P17","level":"Advanced","name":"Attendance report","focus":"Percentages and brackets","text":"The morning batch had 40 registered trainees. Of these, 34 attended the full session (85%), 4 left early (10%) and 2 were absent (5%). The hall register showed 38 signatures. That figure included everyone who arrived, even those who left before the final exercise. I kept the signed register and the completion list in separate folders so the trainer could explain the difference during the Friday review."},{"id":"P18","level":"Advanced","name":"A revised delivery slot","focus":"Mixed punctuation","text":"Please check booking BLR-620 before calling the customer. The first message offered a delivery slot of 2:00 pm to 4:00 pm on 16 August. The revised message offered 4:30 pm to 6:00 pm on the same date. The customer replied, \"The later slot works for me.\" I kept the original request in the notes, updated the active slot and asked the dispatch team to confirm the change by 1:15 pm."}]</script>
+<script src="/jobe3-career-guides/template/shared/typing-score.js?v=7"></script>
+<script src="/jobe3-career-guides/template/shared/typing-results.js?v=4"></script>
+<script src="/jobe3-career-guides/template/shared/typing-core.js?v=1"></script>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/typing-social.css?v=1">
+<script defer src="/jobe3-career-guides/template/shared/qrcode.js"></script>
+<script defer src="/jobe3-career-guides/template/shared/typing-poster.js?v=1"></script>
+<script defer src="/jobe3-career-guides/template/shared/typing-social.js?v=2"></script>
+<script src="/jobe3-career-guides/template/shared/english-practice.js?v=12"></script>
+
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?v=6"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/typing-challenge.css?v=2">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/typing-embed.css?v=2">
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/typing-video-race.css?v=2">
+<section class="tc" id="typing-challenge" aria-labelledby="tc-title" data-manual-finish hidden>
+    <div class="tc-head">
+    <h2 id="tc-title">Typing challenge</h2>
+    <a href="/jobe3-career-guides/remote-work/typing-test-for-data-entry/#typing-video" class="tc-guide" target="_blank" rel="noopener noreferrer">1-minute video lesson ↗</a>
+  </div>
+    <div id="tc-race-nav" class="tr-nav" role="group" aria-label="Challenge options" hidden>
+    <button type="button" id="tc-solo" aria-pressed="true">Solo</button>
+    <button type="button" id="tc-video" aria-pressed="false"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16"><path fill="currentColor" d="M3 1l12 7-12 7z"/></svg>Video PK</button>
+    <button type="button" id="tc-daily" aria-pressed="false">Daily · 15s</button>
+    <button type="button" id="tc-ranks" aria-expanded="false" aria-controls="tc-board">Weekly top 10</button>
+  </div>
+  <div id="tc-match" class="tr-message" hidden>
+    <div><strong id="tc-rival"></strong><div id="tc-match-info"></div></div>
+    <button type="button" id="tc-accept" hidden>Start challenge</button>
+  </div>
+  <div id="tc-board" class="tr-board" hidden>
+    <div class="tr-top"><h3 id="tc-board-title">Weekly top 10</h3><button type="button" id="tc-close-board">Close</button></div>
+    <p id="tc-board-info" role="status"></p>
+    <ol id="tc-places"></ol>
+    <button type="button" id="tc-leave" hidden>Remove my entry</button>
+    <small>One best score per browser ID. Minimum 95% accuracy. Faster scores rank higher, then accuracy. These are practice results, not verified exam scores.</small>
+  </div>
+  <div class="tc-shell">
+    <div class="tc-settings">
+      <fieldset><legend>Choose a drill</legend>
+        <div class="tc-options" id="tc-drills">
+          <button type="button" data-drill="speed" aria-pressed="true"><span aria-hidden="true">Aa</span>Speed</button>
+          <button type="button" data-drill="words" aria-pressed="false"><span aria-hidden="true">⌫</span>Fix a typo</button>
+          <button type="button" data-drill="codes" aria-pressed="false"><span aria-hidden="true">123</span>Codes</button>
+        </div>
+      </fieldset>
+      <div class="tc-picks">
+        <fieldset><legend>Time</legend><div class="tc-options">
+                    <button type="button" data-seconds="15" aria-pressed="true">15s</button>
+                    <button type="button" data-seconds="30" aria-pressed="false">30s</button>
+                    <button type="button" data-seconds="60" aria-pressed="false">60s</button>
+                  </div></fieldset>
+        <label>Target WPM<select id="tc-goal" aria-label="Target words per minute">
+                    <option value="30">30 WPM</option>
+                    <option value="35">35 WPM</option>
+                    <option value="40" selected>40 WPM</option>
+                    <option value="45">45 WPM</option>
+                    <option value="50">50 WPM</option>
+                    <option value="60">60 WPM</option>
+                  </select></label>
+      </div>
+      <div class="tc-brief">
+        <strong id="tc-task">Beat 40 WPM</strong>
+        <p id="tc-hint">Copy the sentence, including the capital A and full stop. Keep typing until time runs out.</p>
+        <a id="tc-short" href="https://www.youtube.com/shorts/68Nk_i80vm8" target="_blank" rel="noopener noreferrer">Watch the Short ↗</a>
+      </div>
+    </div>
+    <div class="tc-game">
+      <div id="tc-chase" hidden>
+        <div class="tv-race-line">
+          <strong id="tc-gap">61 characters to win</strong>
+          <span>48 WPM <span aria-hidden="true">·</span> 15s</span>
+        </div>
+        <small id="tc-rule">60 ties the video. Win with 61+ characters and at least 95% accuracy. The thin line shows the video pace.</small>
+        <div class="tv-track" aria-hidden="true"><i id="tc-pace"></i><i id="tc-distance"></i></div>
+      </div>
+      <div class="tc-meters" id="tc-meters">
+        <div><span>Time left</span><b id="tc-clock" role="timer">0:15</b></div>
+        <div><span>Gross WPM</span><b id="tc-wpm">–</b></div>
+        <div><span>Accuracy</span><b id="tc-accuracy">–</b></div>
+        <div><span>Errors</span><b id="tc-errors">0</b></div>
+      </div>
+      <progress id="tc-progress" max="15" value="0" aria-label="Time used"></progress>
+      <div id="tc-run">
+        <div class="tc-bar"><label for="tc-input">Copy this text</label>
+          <button type="button" class="tc-text" id="tc-size" aria-pressed="false">Larger text</button>
+        </div>
+        <div id="tc-source" role="region" aria-label="Text to type" tabindex="0"></div>
+        <textarea id="tc-input" rows="2" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" aria-describedby="tc-count tc-hint tc-notice" placeholder="Type here to start the timer…" maxlength="1800"></textarea>
+        <div class="tc-bar tc-bottom">
+          <span id="tc-count">0 / 50 characters</span>
+          <button type="button" id="tc-space" hidden aria-label="Type one space">Space</button>
+          <button type="button" id="tc-reset" disabled>Restart</button>
+        </div>
+        <div class="tc-confirm" id="tc-confirm" hidden>
+          <span>Discard this round? The timer is still running.</span>
+          <button type="button" id="tc-back">Keep typing</button>
+          <button type="button" id="tc-discard">Discard</button>
+        </div>
+        <div id="tc-keyboard" aria-hidden="true"></div>
+      </div>
+      <div id="tc-result" tabindex="-1" hidden>
+        <h3 id="tc-verdict"></h3>
+        <div id="tc-duel" class="tr-duel" hidden></div>
+        <div id="tc-rewards" hidden></div>
+        <p id="tc-stats"></p>
+        <p id="tc-compare"></p>
+        <p id="tc-nudge"></p>
+        <div class="tc-buttons">
+          <button type="button" class="tc-primary" id="tc-again">Try again</button>
+          <button type="button" id="tc-next">Try 30 seconds</button>
+        </div>
+        <div id="tc-rank-action" class="tr-rank" hidden>
+          <button type="button" id="tc-join">Join weekly top 10</button>
+          <small id="tc-rank-note" role="status"></small>
+        </div>
+        <details id="tc-mistakes"><summary>Review errors</summary><ol></ol></details>
+      </div>
+      <div id="tc-notice" role="status"></div>
+    </div>
+    <div id="tc-share-row" hidden>
+      <h3>Share your score</h3>
+      <div class="tr-invite">
+        <button type="button" id="tc-wa-invite" hidden>WhatsApp invite</button>
+        <button type="button" id="tc-invite" class="tc-primary">Challenge friends</button>
+        <p id="tc-invite-note" role="status"></p>
+        <button type="button" id="tc-revoke" hidden>Disable invite</button>
+        <button type="button" id="tc-no-invite" hidden>Share without an invite</button>
+      </div>
+      <div id="tc-share-tools"></div>
+      <button type="button" id="tc-json">Class result (JSON)</button>    </div>
+    <div class="tc-review">
+      <div class="tv-brief" id="tc-video-brief" hidden>
+        <div class="tv-keys" aria-hidden="true"><i>Space</i><i>S</i></div>
+        <h3>The two-key finish</h3>
+        <p>In the Short, a space and a capital S took the lead. Keep typing past the full stop.</p>
+        <dl><div><dt>Tie the video</dt><dd>60 characters</dd></div>
+          <div><dt>Beat it</dt><dd>61 or more</dd></div>
+          <div><dt>Accuracy</dt><dd>95% or higher</dd></div></dl>
+        <button type="button" class="tc-primary" id="tc-ready">Start typing</button>
+        <small>The clock starts on your first character.</small>
+      </div>
+      <details id="tc-history"><summary>Personal best <b id="tc-best">—</b></summary>
+        <p id="tc-history-info"></p><ol></ol>
+        <button type="button" id="tc-clear">Clear these scores</button>
+        <div id="tc-clear-check" class="tc-confirm" hidden>
+          <span>Clear the saved scores for this drill and time?</span>
+          <button type="button" id="tc-keep">Keep scores</button>
+          <button type="button" id="tc-delete">Clear scores</button>
+        </div>
+      </details>
+      <details><summary>How scoring works</summary>
+        <p>Five characters count as a word, including spaces and punctuation. At 40 WPM, aim for 50 characters in 15 seconds. Gross WPM counts everything left in the box. Accuracy measures how closely it matches the source.</p>
+        <p>Use Backspace to fix mistakes. Only errors left at the end count. To clear a challenge, reach your speed target with at least 95% accuracy. In Video PK, 60 characters in 15 seconds ties the video. Type at least 61 at 95% accuracy or higher to win. The thin line shows the video’s average pace, not a live opponent.</p>
+        <p>Switching tabs won’t pause the timer. Your personal history stays in this browser. We use an anonymous browser ID, timing and score totals to run challenges. We don’t send the text you type. For up to 90 days, we count visits, rounds and sharing by entry point using a pseudonymous browser ID. A friend’s activity can be attributed to the same entry point. We don’t collect your contacts.</p>
+        <p>For a speed level, finish at 95% accuracy or higher. Beginner starts below 20 WPM. Earn Bronze at 20, Silver at 30, Gold at 40, Diamond at 50, Speed Master at 70 and Typing Legend at 90 WPM.</p>
+        <p>Choose Challenge friends after a round to include your score in the link and QR code for seven days. Use Manage invites on this browser to disable a link. Without an invite, the link opens the exercise alone.</p>
+        <p>In a duel, reach 95% accuracy, then beat your friend’s speed. Accuracy breaks a speed tie. Joining a leaderboard is optional. Remove your entry from the board on the same browser.</p>
+        <p>Weekly scores reset on Monday in India. The daily sprint gets its own board and a different passage at midnight. Each board keeps your best eligible score. Type at least five characters yourself and finish the timer.</p>
+      </details>
+    </div>
+  </div>
+  </section>
+<script defer src="/jobe3-career-guides/template/shared/typing-race.js?v=5"></script>
+<script defer src="/jobe3-career-guides/template/shared/typing-challenge.js?v=6"></script>
+</main>
+<footer><a target="_blank" rel="noopener noreferrer" href="/jobe3-career-guides/online-jobs/5-minute-typing-test/">Powered by Jobe3 ↗</a></footer>
+<script defer src="/jobe3-career-guides/template/shared/embedded.js?v=5"></script><script defer src="/jobe3-career-guides/template/shared/embed-height.js?v=3"></script></body></html>

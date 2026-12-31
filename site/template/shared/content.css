@@ -1,0 +1,465 @@
+:root{--jobe-ink:#36251e;--jobe-accent:#a34217;--jobe-muted:#6e5040;--jobe-bg:#fff8ef;--jobe-line:#efd7c1;--jobe-panel:#fffdf9}
+.jobe-reading{margin:0;color:var(--jobe-ink);background:var(--jobe-bg);font:16px/1.65 Inter,"Segoe UI",system-ui,sans-serif;overflow-wrap:anywhere}
+.jobe-reading *,.jobe-editorial *,.jobe-hub *{box-sizing:border-box}
+.jobe-reading a,.jobe-editorial a,.jobe-hub a{color:var(--jobe-accent);text-underline-offset:.18em}
+.jobe-reading a:focus-visible,.jobe-editorial a:focus-visible,.jobe-hub a:focus-visible{outline:3px solid #bd612a;outline-offset:4px}
+.jobe-wrap{width:min(100% - 2.75rem,72rem);margin-inline:auto}
+.jobe-skip{position:absolute;top:0;left:1rem;transform:translateY(-150%);padding:.5rem 1rem;background:white;z-index:1}
+.jobe-skip:focus{transform:none}
+.jobe-top,.jobe-page-footer{background:var(--jobe-panel);border-bottom:1px solid var(--jobe-line)}
+.jobe-top-inner,.jobe-page-footer .jobe-wrap{display:flex;justify-content:space-between;align-items:center;min-height:4rem;gap:1rem}
+.jobe-brand{font-size:1.4rem;font-weight:800;letter-spacing:-.045em;text-decoration:none}
+.jobe-intro{background:linear-gradient(145deg,#fff8f0,#ffead6);border-bottom:1px solid var(--jobe-line);padding:1.35rem 0 clamp(2.3rem,6vw,4.7rem)}
+.jobe-breadcrumb ol{display:flex;align-items:center;list-style:none;flex-wrap:wrap;gap:.3rem .75rem;margin:0 0 1.8rem;padding:0;font-size:.875rem}
+.jobe-breadcrumb li+li::before{content:"/";margin-right:.75rem;color:var(--jobe-muted)}
+.jobe-intro h1,.jobe-hub h1{font-size:clamp(2.1rem,5vw,4.3rem);line-height:1.04;letter-spacing:-.055em;max-width:22ch;margin:0 0 1.25rem;color:var(--jobe-ink)}
+.jobe-lead{max-width:66ch;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--jobe-muted);margin:0}
+.jobe-draft{display:inline-block;margin:0 0 1rem;padding:.25rem .65rem;background:#ffe8bc;color:#6b420f;border-radius:.25rem}
+.jobe-reading-grid{display:grid;grid-template-columns:minmax(0,46rem) minmax(0,16rem);gap:clamp(1.6rem,5vw,5rem);align-items:start;padding-block:clamp(1.6rem,4vw,3.25rem)}
+.jobe-text{grid-column:1;grid-row:1;min-width:0;background:var(--jobe-panel);padding:clamp(1.15rem,3.5vw,2.6rem);border:1px solid var(--jobe-line);border-radius:1rem;font-size:clamp(1rem,1.7vw,1.1rem)}
+.jobe-text p{margin:0 0 1.1em}.jobe-text p:last-child{margin-bottom:0}
+.jobe-text h2{font-size:clamp(1.25rem,2.3vw,1.75rem);line-height:1.23;letter-spacing:-.025em;margin:1.6em 0 .65em}
+.jobe-text [id]{scroll-margin-top:1.25rem}
+.jobe-outline{grid-column:2;grid-row:1;position:sticky;top:1.3rem;padding-left:1.1rem;border-left:2px solid var(--jobe-line);font-size:.875rem}
+.jobe-outline ul{list-style:none;margin:.65rem 0 0;padding:0}.jobe-outline li{margin:.45rem 0}
+.jobe-outline a{text-decoration:none}.jobe-outline a:hover{text-decoration:underline}
+.jobe-resource{margin-top:1.75rem;padding:1.1rem;border:1px solid var(--jobe-line);border-radius:.8rem;background:#fff4e7}
+.jobe-resource h2{margin:0 0 .7rem}.jobe-meta{font-size:.88rem;color:var(--jobe-muted)}
+.jobe-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:.55rem;background:#36251e;margin:.85rem 0}
+.jobe-links{list-style:none;margin:0;padding:0}.jobe-links li+li{border-top:1px solid var(--jobe-line);margin-top:.6rem;padding-top:.6rem}.jobe-links p{font-size:.94rem;color:var(--jobe-muted)}
+.jobe-page-footer{border-top:1px solid var(--jobe-line);border-bottom:0}
+.jobe-hub{background:linear-gradient(145deg,#fff8f0,#ffead6);border-bottom:1px solid var(--jobe-line);padding:clamp(1.7rem,5vw,3.5rem) 0}.jobe-hub h1{margin-bottom:.7rem}
+.jobe-editorial .jobe-card{padding:clamp(1rem,2.5vw,1.55rem);background:var(--jobe-panel);border:1px solid var(--jobe-line);border-radius:.95rem;height:100%;box-shadow:0 .35rem 1.05rem #81431412}
+.jobe-card h2,.jobe-card h3,.jobe-card h4{color:var(--jobe-ink);line-height:1.23;margin:0 0 .65rem;letter-spacing:-.02em}
+.jobe-card p{color:var(--jobe-muted);margin:0}.jobe-card-title{font-size:1.18rem;font-weight:700}.jobe-editorial a{font-weight:650}
+.jobe-editorial-group{margin-bottom:1.1rem;overflow-wrap:anywhere}
+.jobe-editorial-group>.jobe-card{height:auto}
+.jobe-editorial-group ul{padding:0;margin:1rem 0 0;list-style:none}.jobe-editorial-group li{border-top:1px solid var(--jobe-line);padding:.9rem 0 0;margin:.9rem 0 0}
+.jobe-legacy .hero-section{background:#ffead6;padding:clamp(1.4rem,5vw,3.5rem) 0}
+.jobe-legacy .hero-section h1{font-size:clamp(2rem,5vw,3.8rem);line-height:1.1;letter-spacing:-.045em}
+.jobe-legacy .content-section p{line-height:1.8}
+@media(max-width:760px){.jobe-wrap{width:calc(100% - 1.6rem)}.jobe-reading-grid{grid-template-columns:minmax(0,1fr);gap:1rem}.jobe-outline,.jobe-text{position:static;grid-column:auto;grid-row:auto}.jobe-outline{background:var(--jobe-panel);border:1px solid var(--jobe-line);border-radius:.7rem;padding:.85rem 1rem}.jobe-outline ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.2rem .6rem}.jobe-intro h1{max-width:none}.jobe-text{border-radius:.7rem}}
+
+/* Public template surfaces shared by the workspace, guides and policy pages. */
+.jobe-site{color:var(--jobe-ink);background:var(--jobe-bg)}
+.jobe-site .navbar,.jobe-site #Contact_us{background:var(--jobe-panel)!important;border-color:var(--jobe-line)!important}
+.jobe-site .navbar{box-shadow:0 .15rem .5rem #81431410}
+.jobe-site .navbar .nav-link,.jobe-site #Contact_us a{color:var(--jobe-ink)}
+.jobe-site .navbar .nav-link:hover,.jobe-site #Contact_us a:hover{color:var(--jobe-accent)}
+.jobe-site .framer-svaei.framer-160jjqf{background:#733615;color:white}
+.jobe-site .framer-1j3j3xo-container svg{color:#ffcf9e}
+.jobe-site .jobe-connect{background:linear-gradient(145deg,#fffaf2,#ffe9d4);border-bottom:1px solid var(--jobe-line)}
+.jobe-site .jobe-connect .lead{color:var(--jobe-muted);text-align:center}
+.jobe-site .anyone_tips_h5{color:var(--jobe-accent)}
+.jobe-site .btn-primary,.jobe-site .join_now_btn>a{background:#a74216;border-color:#a74216;color:#fff}
+.jobe-site .btn-primary:hover,.jobe-site .btn-primary:active,.jobe-site .join_now_btn>a:hover,.jobe-site .join_now_btn>a:active{background:#79300e;border-color:#79300e;color:#fff}
+.jobe-site .join_now_btn>a{box-shadow:inset 0 -3px #79300e,0 .65rem 1.25rem #9c461a36}
+.jobe-site .btn-outline-primary{color:var(--jobe-accent);border-color:#b96639}
+.jobe-site .btn-outline-primary:hover,.jobe-site .btn-outline-primary:active{background:#a74216;border-color:#a74216;color:#fff}
+.jobe-site a:focus-visible,.jobe-site button:focus-visible{outline:3px solid #aa4c1d;outline-offset:3px}
+.jobe-site .dark-section{background:linear-gradient(150deg,#fff4e5,#ffe8d4);color:var(--jobe-ink)}
+.jobe-site .feature-card{background:#fff9f3;border:1px solid var(--jobe-line);box-shadow:0 .3rem .95rem #8143140c}
+.jobe-site .feature-card svg [fill="#ffffff"]{fill:#a74216}
+.jobe-site .code-block,.jobe-site .card,.jobe-site .white_bg,.jobe-site .list-group-item{background:var(--jobe-panel);border-color:var(--jobe-line)}
+.jobe-site .read-more,.jobe-site .recent-posts .list-group-item a,.jobe-site .footer a,.jobe-site .related-posts a{color:var(--jobe-accent)}
+.jobe-site .post-meta,.jobe-site .footer p{color:var(--jobe-muted)}
+.jobe-site .post-content,.jobe-site .black_color{color:var(--jobe-ink)}
+.jobe-site .bg-light:not(.navbar){background:var(--jobe-panel)!important}
+.jobe-site .app-previews-heading h2,.jobe-site .app-preview-card h3{color:var(--jobe-ink)}
+.jobe-site .app-previews-heading p,.jobe-site .app-preview-card p{color:var(--jobe-muted)}
+.jobe-site .app-preview-card{background:var(--jobe-panel);border-color:var(--jobe-line);box-shadow:0 .3rem 1.05rem #81431414}
+.jobe-site .app-preview-card a:focus-visible{outline-color:var(--jobe-accent)}
+
+/* Shared component finish for the warm workspace palette. */
+:root{
+  --jobe-radius:1rem;
+  --jobe-radius-sm:.65rem;
+  --jobe-border:1px solid var(--jobe-line);
+  --jobe-shadow:0 .4rem 1.25rem #81431412;
+  --jobe-soft:#fff3e6;
+  --jobe-orange-action:linear-gradient(180deg,#ac491c,#8a3410);
+}
+.jobe-site .navbar .nav-link{border-radius:var(--jobe-radius-sm);font-weight:600}
+.jobe-site .navbar .nav-link:hover,.jobe-site .navbar .nav-link:focus-visible{background:#fff0e1}
+.jobe-site .navbar-toggler{border-color:var(--jobe-line);background:#fff5e9}
+.jobe-site .framer-svaei.framer-160jjqf{background:#7d3b20}
+.jobe-site .jobe-connect{padding-block:clamp(2.7rem,6vw,5rem)!important}
+.jobe-site .page_title_h1{margin:1rem 0 1.15rem;letter-spacing:-.045em;line-height:1.1}
+.jobe-site .jobe-connect .lead{max-width:60ch;margin-inline:auto}
+.jobe-site .btn-primary,.jobe-site .join_now_btn>a,.jobe-site .bw-consult a{
+  background:var(--jobe-orange-action);border-color:#9e4018;border-radius:var(--jobe-radius-sm);
+  box-shadow:0 .24rem .55rem #74371622;color:#fff;font-weight:650;
+}
+.jobe-site .btn-primary:hover,.jobe-site .join_now_btn>a:hover,.jobe-site .bw-consult a:hover{background:#79300e}
+.jobe-site .btn-outline-primary{border-radius:var(--jobe-radius-sm)}
+.jobe-site .jobe-connect .join_now_btn{gap:.7rem;margin-top:1rem;flex-wrap:wrap}
+.jobe-site .dark-section{background:#fff0e1;border-block:var(--jobe-border)}
+.jobe-site .feature-card,.jobe-site .app-preview-card,.jobe-site .bw-advantage-grid article,
+.jobe-site .bw-introduction,.jobe-site .bw-partners,.jobe-site .bw-consult,.jobe-editorial .jobe-card,
+.jobe-guides .card,.jobe-guides .recent-posts,.jobe-legacy .related-posts,.jobe-text,.jobe-resource{
+  border:var(--jobe-border);border-radius:var(--jobe-radius);box-shadow:var(--jobe-shadow);
+}
+.jobe-site .feature-card,.jobe-site .bw-advantage-grid article{background:var(--jobe-panel)}
+.jobe-site .app-preview-card img{border-bottom:var(--jobe-border)}
+.jobe-site .bw-facts,.jobe-site .bw-partners li{border-radius:var(--jobe-radius-sm)}
+.jobe-site .bw-overview{--bw-line:var(--jobe-line);--bw-ink:var(--jobe-ink);--bw-muted:var(--jobe-muted);--bw-accent:var(--jobe-accent)}
+.jobe-site #Contact_us{border-top:var(--jobe-border);background:var(--jobe-soft)!important}
+.jobe-site .footer_title{font-size:1.05rem;font-weight:750}
+.jobe-guides .card{overflow:hidden}
+.jobe-guides .recent-posts,.jobe-legacy .related-posts{padding:1.15rem;background:var(--jobe-panel)}
+.jobe-guides .list-group-item:not(:last-child){border-bottom:var(--jobe-border)}
+.jobe-guides .post-title,.jobe-guides .view_desc{color:var(--jobe-ink);font-weight:750}
+.jobe-guides .view_desc:hover,.jobe-guides .read-more:hover{color:var(--jobe-accent)}
+.jobe-guides .post-content{color:var(--jobe-muted);line-height:1.65}
+.jobe-guides img.moble_style_images{max-width:100%}
+.jobe-legacy .hero-section{background:linear-gradient(145deg,#fff8f0,#ffead6);color:var(--jobe-ink);border-bottom:var(--jobe-border)}
+.jobe-legacy .content-section h2,.jobe-legacy .content-section h3{font-weight:750;letter-spacing:-.02em}
+.jobe-legacy .content-section img,.jobe-legacy .hero-section img{border-radius:var(--jobe-radius)}
+.jobe-resource{background:var(--jobe-soft);box-shadow:none}
+@media(max-width:620px){.jobe-site .page_title_h1{font-size:clamp(1.9rem,8vw,2.7rem)}.jobe-site .join_now_btn>a{max-width:100%;padding-inline:1.1rem}}
+
+.jobe-site #Overview .publicity_title_text{color:#3b2216;-webkit-text-fill-color:#3b2216}
+
+/* Public navigation and support footer. */
+.jobe-site #Contact_us.jobe-footer{background:linear-gradient(155deg,#fff8ef,#ffefdf)!important;border-top:1px solid #eacbb0;margin-top:clamp(1.5rem,4vw,3rem)}
+.jobe-footer{color:var(--jobe-ink)}
+.jobe-footer-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr) minmax(0,1fr);gap:clamp(1.6rem,4vw,4rem);padding-block:clamp(2rem,4.8vw,3.8rem)}
+.jobe-footer-grid h2{font-size:1rem;font-weight:750;letter-spacing:-.012em;margin:0 0 .75rem}
+.jobe-footer p{font-size:.9rem;color:var(--jobe-muted);line-height:1.65;margin:0}
+.jobe-footer-brand>a{display:inline-block;margin:0 0 .8rem}
+.jobe-footer-brand p{max-width:36ch}
+.jobe-footer-links,.jobe-footer-support{list-style:none;padding:0;margin:0}
+.jobe-footer-links li+li{margin-top:.45rem}
+.jobe-footer a,.jobe-page-footer a{font-size:.89rem;text-underline-offset:.2em;text-decoration:none}
+.jobe-footer a:hover,.jobe-page-footer a:hover{text-decoration:underline}
+.jobe-footer-support{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+.jobe-footer-support a{display:inline-flex;align-items:center;gap:.45rem;background:#fffaf2;border:var(--jobe-border);border-radius:.55rem;padding:.38rem .6rem;font-weight:650}
+.jobe-footer-bottom{border-top:var(--jobe-border);padding-block:.95rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem 1.25rem;flex-wrap:wrap}
+.jobe-footer-bottom .jobe-footer-links{display:flex;align-items:center;gap:.6rem 1.15rem;flex-wrap:wrap}
+.jobe-footer-bottom .jobe-footer-links li+li{margin:0}
+.jobe-page-footer .jobe-wrap{padding-block:.9rem;flex-wrap:wrap}
+.jobe-page-footer .jobe-brand{font-size:1.25rem}
+.jobe-page-footer nav{display:flex;gap:.65rem 1.15rem;flex-wrap:wrap}
+@media(max-width:800px){.jobe-footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.jobe-footer-brand{grid-column:1/-1}}
+@media(max-width:430px){.jobe-footer-grid{grid-template-columns:1fr;gap:1.35rem}.jobe-footer-brand{grid-column:auto}}
+
+/* Prominent Android download action, visible outside the mobile menu. */
+.jobe-apk-button,.jobe-reading .jobe-apk-button,.jobe-site .join_now_btn .jobe-apk-button{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  border:1px solid #bb632d;border-radius:.68rem;padding:.55rem .85rem;
+  background:linear-gradient(180deg,#ffd1a7,#f7a66b);color:#46220e;
+  font-size:.875rem;font-weight:800;text-decoration:none;line-height:1.25;
+  white-space:nowrap;box-shadow:0 2px 0 #b65a26,0 .25rem .7rem #98440c24;
+}
+.jobe-apk-button:hover,.jobe-site .join_now_btn .jobe-apk-button:hover{color:#3b1b0c;background:#ffd9b9;text-decoration:none}
+.jobe-apk-button:focus-visible{outline:3px solid #743716;outline-offset:3px}
+.jobe-site .jobe-footer .jobe-apk-button{margin-top:.9rem;color:#46220e;font-weight:800}
+.jobe-top-actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;justify-content:flex-end}
+@media(min-width:992px){.jobe-apk-nav{order:3;margin-inline-start:.85rem}}
+@media(max-width:500px){
+  .jobe-apk-nav{font-size:.79rem;padding:.48rem .54rem}
+  .jobe-site .navbar .navbar-brand{margin-right:.3rem}
+  .jobe-site .navbar .logo_img{width:clamp(130px,38vw,168px);height:38px}
+  .jobe-site .navbar-toggler{padding:.24rem .46rem}
+}
+@media(max-width:359px){.jobe-apk-nav span{display:none}.jobe-top-actions{gap:.45rem}.jobe-top-actions>a:not(.jobe-apk-button){font-size:.82rem}}
+
+/* Actions in the same row share the same footprint. */
+:root{
+  --jobe-nav-action-width:8.5rem;
+  --jobe-nav-action-height:2.5rem;
+  --jobe-hero-action-width:13rem;
+  --jobe-hero-action-height:3.125rem;
+}
+.jobe-site .navbar .jobe-apk-nav,.jobe-site .navbar .join_now_a_box{
+  display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;
+  width:var(--jobe-nav-action-width);height:var(--jobe-nav-action-height);
+  min-width:0;padding:.35rem .55rem;line-height:1.25;font-size:.86rem;border-radius:.68rem;
+}
+.jobe-site .navbar .navbar-toggler{height:var(--jobe-nav-action-height)}
+.jobe-site .jobe-connect .join_now_btn>a{
+  box-sizing:border-box;justify-content:center;
+  width:min(var(--jobe-hero-action-width),100%);height:var(--jobe-hero-action-height);
+  min-width:0;padding:.55rem .75rem;line-height:1.25;font-size:.95rem;border-radius:.68rem;
+}
+.jobe-reading .jobe-top-actions>a{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:7.5rem;height:2.4rem;padding:.35rem .45rem;
+  font-size:.83rem;line-height:1.25;border-radius:.68rem;font-weight:750;white-space:nowrap;
+}
+.jobe-reading .jobe-top-actions>a:not(.jobe-apk-button){
+  color:var(--jobe-accent);background:var(--jobe-panel);border:var(--jobe-border);text-decoration:none;
+}
+.jobe-reading .jobe-top-actions>a:not(.jobe-apk-button):hover{background:var(--jobe-soft)}
+@media(max-width:500px){
+  .jobe-site .navbar{--jobe-nav-action-width:7rem}
+  .jobe-site .navbar .jobe-apk-nav,.jobe-site .navbar .join_now_a_box{font-size:.78rem}
+}
+@media(max-width:359px){
+  .jobe-reading .jobe-top-actions>a{width:6.65rem;font-size:.78rem}
+}
+
+/* Phone layouts, touch targets and landscape reflow. */
+.jobe-site,.jobe-reading{
+  padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+.jobe-site .framer-iIaST .framer-19rtd0j-container{height:auto;min-height:39px}
+.jobe-site .framer-svaei.framer-160jjqf{min-height:39px;padding:.3rem .65rem}
+.jobe-site .framer-svaei .framer-148w8hi{max-width:calc(100% - 2rem);white-space:normal;text-align:center;overflow-wrap:anywhere}
+.jobe-site #Overview>.container>.row{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-inline:0;
+}
+.jobe-site #Overview .limited_uni_height{width:auto;margin:0;padding:0;min-width:0}
+.jobe-site #Overview .feature-card{height:100%;overflow-wrap:anywhere}
+.jobe-site .app-preview-card img{max-width:100%;object-fit:contain}
+.jobe-policy .Privacy_Policy_box{background:var(--jobe-soft);border-bottom:var(--jobe-border)}
+.jobe-policy .Privacy_Policy_text{font-size:clamp(1.7rem,5vw,3rem)!important;line-height:1.16;color:var(--jobe-ink);padding:clamp(1.35rem,5vw,3.25rem) 1rem}
+.jobe-policy .framer-mRoyO{max-width:100%;overflow-wrap:anywhere}
+.jobe-policy .framer-1c7m0dj,.jobe-policy .framer-wg37uw{padding-inline:clamp(.9rem,4vw,2.5rem)}
+.jobe-text{overflow-wrap:anywhere}
+@media(max-width:991px){
+  .jobe-site .navbar{--jobe-nav-action-height:2.75rem}
+  .jobe-site .navbar .navbar-toggler{min-width:2.75rem}
+  .jobe-site .navbar-collapse .nav-link{min-height:2.75rem;display:flex;align-items:center}
+  .jobe-site .navbar-collapse .navbar-nav{padding-block:.55rem}
+  .jobe-site #Overview>.container>.row{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:640px) and (max-width:991px){
+  .jobe-site .app-previews-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:639px){
+  .jobe-site .app-previews-list{grid-template-columns:minmax(0,1fr)}
+  .jobe-site .bw-advantage-grid article,.jobe-site .bw-partners li{min-width:0}
+  .jobe-site .navbar .jobe-apk-nav,.jobe-site .navbar .join_now_a_box{min-height:2.75rem}
+  .jobe-reading .jobe-top-actions>a{height:2.75rem}
+  .jobe-footer-support a,.jobe-footer-bottom a,.jobe-page-footer nav a{
+    min-height:2.75rem;display:inline-flex;align-items:center;
+  }
+}
+@media(max-width:359px){.jobe-site #Overview>.container>.row{grid-template-columns:minmax(0,1fr)}}
+@media(orientation:landscape) and (max-height:500px) and (max-width:991px){
+  .jobe-site .jobe-connect{padding-block:1.65rem!important}
+  .jobe-site .page_title_h1{font-size:clamp(1.85rem,5vw,2.65rem)}
+  .jobe-reading .jobe-outline{position:static}
+}
+
+/* Keep the hero actions balanced, including on portrait phones. */
+.jobe-site .jobe-connect .join_now_btn{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;
+  grid-auto-rows:1fr;gap:.7rem;width:min(100%,27rem);margin:1.15rem auto 0;
+}
+.jobe-site .jobe-connect .join_now_btn>a{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:100%;max-width:none;height:auto;min-height:3.125rem;min-width:0;
+  padding:.55rem .65rem;text-align:center;white-space:normal;overflow-wrap:normal;
+}
+.jobe-site .jobe-connect .jobe-android-help{
+  width:min(100%,27rem);margin:0 auto;text-align:center;font-size:.95rem;
+}
+.jobe-site .jobe-android-help a{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  min-height:44px;max-width:100%;padding:.35rem .7rem;color:var(--jobe-accent);
+  font-weight:650;line-height:1.35;text-decoration:underline;text-underline-offset:.2em;
+}
+.jobe-site .jobe-android-help a:hover,.jobe-site .jobe-android-help a:focus-visible{color:var(--jobe-ink)}
+.jobe-site .jobe-android-help a span{flex-shrink:0}
+.jobe-site .jobe-connect .join_now_btn:has([data-jobe-click="whatsapp"])>.jobe-apk-button{grid-column:1/-1}
+@media(min-width:768px){
+  .jobe-site .jobe-connect .join_now_btn:has([data-jobe-click="whatsapp"]){grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,42rem)}
+  .jobe-site .jobe-connect .join_now_btn:has([data-jobe-click="whatsapp"])>.jobe-apk-button{grid-column:auto}
+}
+.jobe-site .jobe-connect .join_now_btn>a[data-jobe-click="whatsapp"]{
+  background:linear-gradient(#098453,#066743);border-color:#066743;color:#fff;
+  box-shadow:0 .3rem .65rem #065e392b;
+}
+.jobe-site .jobe-connect .join_now_btn>a[data-jobe-click="whatsapp"]:is(:hover,:focus-visible,:active){
+  background:#055b3b;border-color:#044e33;
+}
+.jobe-site .jobe-connect .join_now_btn>a svg{width:1.2rem;height:1.2rem;flex-shrink:0}
+.jobe-site .jobe-connect .join_now_btn>a>div{min-width:0}
+@media(max-width:991px){
+  .jobe-site .navbar .navbar-toggler{flex-shrink:0}
+}
+@media(max-width:430px){
+  .jobe-site .jobe-connect .join_now_btn{gap:.55rem}
+  .jobe-site .jobe-connect .join_now_btn>a{font-size:.86rem;padding-inline:.42rem}
+}
+@media(max-width:350px){
+  .jobe-site .jobe-connect .join_now_btn{grid-template-columns:minmax(0,1fr);width:min(100%,16rem)}
+}
+
+
+.jobe-guide-layout{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:clamp(1rem,4vw,2rem);align-items:start}
+.jobe-guide-sidebar{position:sticky;top:1rem;background:var(--jobe-panel);border:1px solid var(--jobe-line);border-radius:.95rem;padding:1rem}
+.jobe-guide-sidebar h2,.jobe-guide-results>h2{font-size:1.25rem}
+.jobe-guide-sidebar ul{list-style:none;margin:0;padding:0;max-height:calc(100vh - 8rem);overflow:auto}
+.jobe-guide-sidebar a,.jobe-guide-pagination a{display:block;padding:.65rem .75rem;color:var(--jobe-accent);border-radius:.5rem;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.jobe-guide-sidebar a[aria-current],.jobe-guide-sidebar a:hover,.jobe-guide-pagination a:hover{background:#ffead6}
+.jobe-guide-pagination{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;justify-content:center;margin-top:1.5rem}
+.jobe-guide-pagination a{background:var(--jobe-panel);border:1px solid var(--jobe-line)}
+@media(max-width:767px){
+  .jobe-guide-layout{grid-template-columns:minmax(0,1fr)}
+  .jobe-guide-sidebar{position:static}
+  .jobe-guide-sidebar ul{max-height:10rem}
+  .jobe-guide-sidebar a{min-height:44px}
+}
+
+.jobe-screens figure { margin: 1rem 0 1.35rem; }
+.jobe-screens figure:last-child { margin-bottom: 0; }
+.jobe-screens figure a { display: block; }
+.jobe-screens img { display: block; width: 100%; height: auto; border: 1px solid var(--jobe-line); border-radius: .55rem; }
+.jobe-screens figcaption { margin-top: .45rem; font-size: .92rem; color: var(--jobe-muted); }
+
+.jobe-image-preview {
+    box-sizing: border-box;
+    width: min(96vw, 80rem);
+    max-width: none;
+    max-height: 94dvh;
+    padding: .7rem;
+    overflow: auto;
+    border: var(--jobe-border);
+    border-radius: .8rem;
+    background: var(--jobe-panel);
+    color: var(--jobe-ink);
+}
+.jobe-image-preview::backdrop { background: rgb(22 15 11 / 78%); }
+.jobe-image-preview-toolbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .75rem;
+    padding-bottom: .6rem;
+    background: var(--jobe-panel);
+}
+.jobe-image-preview-toolbar button {
+    min-width: 4.5rem;
+    min-height: 44px;
+    padding: .35rem .7rem;
+    border: var(--jobe-border);
+    border-radius: .55rem;
+    background: var(--jobe-soft);
+    color: var(--jobe-ink);
+    font: inherit;
+    cursor: pointer;
+}
+.jobe-image-preview img {
+    display: block;
+    width: 100%;
+    max-height: calc(94dvh - 5rem);
+    object-fit: contain;
+}
+
+.jobe-comparison-table{overflow-x:auto;margin:0 0 1.5rem;border:1px solid var(--jobe-line);border-radius:.75rem}
+.jobe-comparison-table table{width:100%;min-width:32rem;border-collapse:collapse;font-size:.94rem;line-height:1.48}
+.jobe-comparison-table th,.jobe-comparison-table td{padding:.8rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--jobe-line)}
+.jobe-comparison-table thead th{background:var(--jobe-bg,#f7f3ee)}
+.jobe-comparison-table tbody th{width:24%}
+.jobe-comparison-table tr:last-child>*{border-bottom:0}
+
+.jobe-site .bw-home-guides {
+    margin-block: clamp(2rem, 5vw, 4rem);
+}
+.jobe-site .bw-home-guides h2 {
+    margin: 0 0 1rem;
+    color: var(--jobe-ink);
+    font-size: clamp(1.35rem, 3vw, 1.75rem);
+}
+.jobe-site .bw-home-guide-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .85rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.jobe-site .bw-home-guide-list a {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: .75rem;
+    height: 100%;
+    padding: 1rem;
+    border: 1px solid var(--jobe-line);
+    border-radius: .9rem;
+    background: var(--jobe-panel);
+    color: var(--jobe-ink);
+    text-decoration: none;
+}
+.jobe-site .bw-home-guide-list a:hover,
+.jobe-site .bw-home-guide-list a:focus-visible {
+    border-color: var(--jobe-accent);
+}
+.jobe-site .bw-home-guide-list a:focus-visible {
+    outline: 2px solid var(--jobe-accent);
+    outline-offset: 2px;
+}
+.jobe-site .bw-home-guide-detail {
+    display: block;
+    margin-top: .3rem;
+    color: var(--jobe-muted);
+    font-size: .9rem;
+    line-height: 1.45;
+}
+.jobe-site .bw-home-guide-list a > [aria-hidden] {
+    flex: none;
+    color: var(--jobe-accent);
+}
+@media (max-width: 767px) {
+    .jobe-site .bw-home-guide-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.jobe-site .guide-updates time {
+    display: block;
+    margin-bottom: .35rem;
+    color: var(--jobe-muted);
+    font-size: .875rem;
+    font-variant-numeric: tabular-nums;
+}
+.jobe-site .guide-updates strong {
+    display: block;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+.jobe-site .guide-updates .updates-all {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    min-height: 44px;
+    margin: .65rem auto 0;
+    color: var(--jobe-accent);
+    font-weight: 600;
+    text-underline-offset: .2em;
+}
+
+.apk-facts{padding:clamp(1rem,3vw,1.5rem);margin-bottom:1.6rem;border:1px solid var(--jobe-line);border-radius:.9rem;background:linear-gradient(130deg,#fff8ef,#ffefde)}
+.apk-facts h2{margin:0 0 .9rem}
+.apk-facts dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.85rem 1rem;margin:0 0 1rem}
+.apk-facts dl div{border-top:1px solid var(--jobe-line);padding-top:.65rem}
+.apk-facts dt,.apk-facts p{color:var(--jobe-muted);font-size:.9rem}
+.apk-facts dd{font-weight:650;margin:.12rem 0 0;font-size:1rem}
+
+@media(max-width:640px){
+ .remote-guide .jobe-comparison-table table{display:block;min-width:0}
+ .remote-guide .jobe-comparison-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .remote-guide .jobe-comparison-table :is(tbody,tr,tbody th,td){display:block;width:100%}
+ .remote-guide .jobe-comparison-table tbody th{background:var(--jobe-bg);color:var(--jobe-accent)}
+ .remote-guide .jobe-comparison-table td{padding:.55rem .8rem}
+ .remote-guide .jobe-comparison-table td::before{content:attr(data-label);display:block;font-size:.84rem;font-weight:650;color:var(--jobe-muted)}
+}
+
+.jobe-site .bw-home-guide-list.career-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.career-menu{position:relative;color:#803916;font:600 15px/1.4 system-ui,sans-serif}
+.career-menu summary{cursor:pointer;padding:11px 10px;list-style:none;white-space:nowrap}
+.career-menu summary::after{content:' +'}
+.career-menu[open] summary::after{content:' -'}
+.career-menu>div{position:absolute;right:0;top:100%;z-index:1050;min-width:215px;padding:6px;background:white;border:1px solid #efd3bb;border-radius:14px;box-shadow:0 12px 32px #51250020}
+.career-menu>div>a{display:block;color:#472a1d;text-decoration:none;padding:11px 14px;border-radius:9px;text-align:left;font:600 15px/1.45 system-ui,sans-serif}
+.career-menu>div>a:is(:focus-visible,:hover){background:#fff0df;color:#96390b}
+@media(max-width:991px){.jobe-site .bw-home-guide-list.career-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navbar .career-menu>div{position:static;box-shadow:none}}
+@media(max-width:740px){.jobe-reading .jobe-top-inner{flex-wrap:wrap;height:auto}.jobe-reading .jobe-top-actions{width:100%;justify-content:space-between;gap:4px}.jobe-reading .career-menu summary{font-size:13px;padding:10px 2px}.jobe-reading .career-menu>div{left:0;right:auto;max-height:55vh;overflow:auto}}
+@media(max-width:520px){.jobe-site .bw-home-guide-list.career-grid{grid-template-columns:1fr}}
