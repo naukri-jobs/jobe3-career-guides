@@ -27,7 +27,7 @@ jobs:
           from pathlib import Path
           import json, subprocess, sys
           before,head=sys.argv[1:]
-          if before!='95d3f8c754fd5e45bea67da6a956a8ac077bcbad' or subprocess.check_output(['git','rev-list','-1','--parents','HEAD']).decode().split()!=[head,before]:
+          if before!='4999de2349ef1b2768ebb7654fb6fcda5845dab2' or subprocess.check_output(['git','rev-list','-1','--parents','HEAD']).decode().split()!=[head,before]:
               raise SystemExit('unexpected parent')
           root=Path('site')
           if root.is_symlink() or not root.is_dir():
@@ -38,7 +38,7 @@ jobs:
                   raise SystemExit('symlink')
               if p.is_file():
                   files[p.relative_to(root).as_posix()]=sha256(p.read_bytes()).hexdigest()
-          if sha256(json.dumps(files,sort_keys=True,separators=(',',':')).encode()).hexdigest()!='dca3aef1a2c3b354648eaae977697b26b193f3996158662c2a50b077e459828e':
+          if sha256(json.dumps(files,sort_keys=True,separators=(',',':')).encode()).hexdigest()!='166c254ab980bbac170054ccfb2767421493c2f93b9e42aebe2dd5b8bc9dc2ef':
               raise SystemExit('static files not approved')
           print('Verified',len(files),'static files')
           PY
