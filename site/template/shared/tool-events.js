@@ -7,7 +7,7 @@ try{domain=new URL(document.referrer).hostname}catch{}
 const preview=embedded&&(()=>{try{return parent.location.origin===location.origin&&parent.location.pathname==='/jobe3-career-guides/embed-tools/'}catch{return false}})();
 const source=result?'result':widget?(embedded?'embed':'direct'):$('#widget')?'studio':'gallery';
 const partnerOrigin=document.body.dataset.partnerOrigin;
-const log=(...a)=>{
+const log=(...a)=>{window.labTool?.(a[0]);
  if(preview)return;
  // Only partner-labelled frames notify their verified parent. Never pass the event payload.
  if(embedded&&partnerOrigin&&['view','start','finish'].includes(a[0])){
