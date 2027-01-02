@@ -59,6 +59,8 @@
  function compare(field){
    const actual=field.value, wanted=field.dataset.key;
    if(mode==='copy')return actual===wanted;
+   if(mode==='amount'&&el('model')?.dataset.example==='gst-formula-in-excel')
+     return /^\d+(?:\.\d{1,2})?$/.test(actual.trim())&&Number(actual)===Number(wanted);
    if(mode==='amount')return /^-?\d+(\.0+)?$/.test(actual.trim())&&Number(actual)===Number(wanted);
    return actual.trim()===wanted;
  }

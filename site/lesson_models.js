@@ -6,7 +6,23 @@
  const fmt=n=>n.toLocaleString('en-IN');
  const pct=(ok,total)=>(ok*100/total).toFixed(2)+'%';
  const day=86400000;
+ const gst=section.dataset.example==='gst-formula-in-excel';
+ if(gst){
+   inputs[1].max='100';
+   for(const i of inputs){i.step='0.01';i.inputMode='decimal'}
+ }
+ function splitGST(){
+   if(inputs.some(i=>!i.value||!i.validity.valid))
+     return 'Check the source. Use ₹0 to ₹99,99,999 and a rate from 0 to 100. Use up to two decimal places.';
+   const [paise,bps]=inputs.map(i=>Math.round(i.valueAsNumber*100));
+   const base=Math.round(paise*10000/(10000+bps));
+   const tax=Math.round(paise*bps/10000);
+   const money=n=>'₹'+(n/100).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+   return 'If GST is included: base '+money(base)+' + GST '+money(paise-base)+
+     '. If GST is extra: GST '+money(tax)+' · total '+money(paise+tax)+'.';
+ }
  function calculate(){
+   if(gst)return splitGST();
    if(inputs.some(i=>!i.value||!i.validity.valid||!Number.isSafeInteger(i.valueAsNumber)))
      return 'Check the source. Fill each date or enter a whole number from 0 to 9,999,999.';
    const [a,b,c,d,e]=inputs.map(i=>i.valueAsNumber);
