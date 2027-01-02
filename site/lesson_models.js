@@ -7,8 +7,9 @@
  const pct=(ok,total)=>(ok*100/total).toFixed(2)+'%';
  const day=86400000;
  const gst=section.dataset.example==='gst-formula-in-excel';
- if(gst){
-   inputs[1].max='100';
+ const discount=section.dataset.example==='discount-formula-in-excel';
+ if(gst||discount){
+   for(const rate of inputs.slice(1))rate.max='100';
    for(const i of inputs){i.step='0.01';i.inputMode='decimal'}
  }
  function splitGST(){
@@ -21,7 +22,20 @@
    return 'If GST is included: base '+money(base)+' + GST '+money(paise-base)+
      '. If GST is extra: GST '+money(tax)+' · total '+money(paise+tax)+'.';
  }
+ function priceAfterCoupons(){
+   if(inputs.some(i=>!i.value||!i.validity.valid)||inputs[0].valueAsNumber<=0)
+     return 'Enter a positive price up to ₹99,99,999 and two rates from 0 to 100. Use up to two decimal places.';
+   const [price,first,second]=inputs.map(i=>Math.round(i.valueAsNumber*100));
+   const intermediate=Math.round(price*(10000-first)/10000);
+   const final=Math.round(intermediate*(10000-second)/10000);
+   // Only the once-rounded comparison can exceed the safe integer range.
+   const once=Number((BigInt(price)*BigInt(10000-first)*BigInt(10000-second)+50000000n)/100000000n);
+   const money=n=>'₹'+(n/100).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+   return 'After first '+money(intermediate)+' · Final '+money(final)+' · Saved '+money(price-final)+
+     ' ('+((price-final)*100/price).toFixed(2)+'%). Rounded only at the end: '+money(once)+'.';
+ }
  function calculate(){
+   if(discount)return priceAfterCoupons();
    if(gst)return splitGST();
    if(inputs.some(i=>!i.value||!i.validity.valid||!Number.isSafeInteger(i.valueAsNumber)))
      return 'Check the source. Fill each date or enter a whole number from 0 to 9,999,999.';
