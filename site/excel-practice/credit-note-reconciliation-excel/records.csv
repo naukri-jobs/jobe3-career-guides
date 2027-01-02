@@ -1,0 +1,7 @@
+﻿Supplier,Invoice,Type,Reference,Amount INR
+Lila,84,Invoice,I84,4200
+Lila,84,Credit,CN11,500
+Lila,85,Credit,CN12,350
+Arun,84,Credit,CN13,300
+Lila,84,Payment,P20,2000
+Lila,84,Credit,CN14,250
