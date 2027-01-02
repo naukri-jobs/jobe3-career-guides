@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-IN"><head><script src="/jobe3-career-guides/site-bridge.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Profit Margin Formula in Excel | Margin vs Markup Calculator</title>
+<meta name="description" content="Calculate gross profit margin in Excel, compare it with markup and find the selling price for a target margin. Try a rupee example and download five practice rows.">
+<link rel="canonical" href="https://naukri-jobs.github.io/jobe3-career-guides/excel-practice/profit-margin-formula-in-excel/">
+<meta name="robots" content="index,follow">
+<meta property="og:url" content="https://naukri-jobs.github.io/jobe3-career-guides/excel-practice/profit-margin-formula-in-excel/">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffaf3;color:#30261e;font:17px/1.62 system-ui,sans-serif}
+header{border-bottom:1px solid #e5dace;background:white}nav,main{width:min(1050px,92%);margin:auto}
+nav, .line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav{padding:17px 0}nav a:first-child{font-size:21px;letter-spacing:-1px;text-decoration:none;color:#35251c}
+strong,summary{font-weight:700}a,nav span{color:#a44113;text-underline-offset:3px}main{padding:36px 0 60px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.032em;margin:12px 0}h1{font-size:clamp(34px,5vw,56px)}h2{font-size:clamp(25px,3vw,32px)}
+small,.eyebrow{color:#745d48;font-size:14px}.eyebrow{font-weight:800;letter-spacing:1.8px;color:#10654f}
+p{max-width:76ch;margin:12px 0 18px}code{font: .95em/1.6 ui-monospace,monospace;overflow-wrap:anywhere;color:#005843;background:#eaf5ee;padding:2px 4px;border-radius:4px}
+section{padding-top:22px;margin-top:24px;border-top:1px solid #e5dace}
+.lab{border:1px solid #dfd1c1;border-radius:18px;background:white;padding:clamp(15px,3vw,32px);box-shadow:0 8px 24px #7a451509}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}.fields,.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label,button,.download{font-weight:650;font-size:16px}input,button,.download{display:block;font:inherit;color:inherit;width:100%;padding:11px;border-radius:9px;background:white;border:1px solid #c9b5a5}
+input{margin-top:5px}button,.download{width:auto;cursor:pointer;font-weight:700;text-decoration:none}button{font-size:15px}.download{background:#a44113;color:white;border:0;padding:12px 18px}
+:focus-visible{outline:3px solid #0b7564;outline-offset:3px}.results{background:#123f35;color:#dbf6ec;padding:18px;border-radius:13px;font-size:14px}
+.results b{display:block;color:white;font-size:clamp(20px,2.3vw,28px);overflow-wrap:anywhere;line-height:1.3}
+#note{margin-bottom:0;font-weight:600;color:#10533f}#note.bad{color:#a32c10}
+details{border-bottom:1px solid #dfd1c1;padding:14px 0}summary{cursor:pointer;color:#10533f}li{margin:10px 0}
+.split{display:grid;grid-template-columns:1.7fr 1fr;gap:26px}.split aside{align-self:start;background:#f8eedf;padding:17px;border-radius:12px}
+ol{padding-left:24px}@media(max-width:760px){.grid,.split{grid-template-columns:1fr}main{padding-top:24px}.fields,.results{gap:10px}label{font-size:15px}input{font-size:16px}.results{padding:12px}.lab h2{font-size:22px}nav{font-size:15px}}
+</style><script defer src="/jobe3-career-guides/full-site-events.js?full=1"></script></head><body>
+<header><nav><a href="/jobe3-career-guides/">BIG <span>WINNER</span></a><a href="/jobe3-career-guides/online-jobs/excel-practice-online/">Excel practice →</a></nav></header>
+<main><article><div class="eyebrow">EXCEL PRACTICE &nbsp; / &nbsp; PRICING</div>
+<h1>Profit margin formula in Excel</h1>
+<p>With cost in B2 and selling price in E2, enter <code>=(E2-B2)/E2</code> and format the result as Percentage. A lamp that costs ₹1,440 and sells for ₹1,800 earns ₹360 in gross profit. Divide ₹360 by ₹1,800 and you get a <strong>20% gross margin</strong>.</p>
+<p>Divide the same ₹360 by the cost instead and you get <strong>25% markup</strong>. A buyer asking for a 25% margin would need a higher selling price. Try changing the target below to find out how much higher.</p>
+<section class="lab" aria-labelledby="calc"><div class="line"><h2 id="calc">Check a discounted quote</h2><button type="button" id="reset">Reset example</button></div>
+<div class="grid"><div class="fields">
+<label>Unit cost (₹)<input id="cost" type="number" inputmode="decimal" min="0" max="9999999" step="0.01" value="1440"></label>
+<label>List price (₹)<input id="list" type="number" inputmode="decimal" min="0" max="9999999" step="0.01" value="2500"></label>
+<label>Discount (%)<input id="off" type="number" inputmode="decimal" min="0" max="100" step="0.01" value="28"></label>
+<label>Target margin (%)<input id="target" type="number" inputmode="decimal" min="0" max="99.99" step="0.01" value="25"></label>
+</div>
+<div class="results">
+<div>Sale price<b id="sale">₹1,800.00</b></div><div>Gross profit<b id="profit">₹360.00</b></div>
+<div>Margin<b id="margin">20.00%</b></div><div>Markup<b id="markup">25.00%</b></div>
+</div></div>
+<p role="status" id="note">For a 25% margin, sell at ₹1,920.00 or more. The quote is ₹120.00 short.</p>
+<small>Enter 28 for 28%. Use prices before tax and up to two decimal places. Calculations stay on this device.</small>
+<noscript><p>Enable JavaScript to recalculate. The worked example and CSV below also work offline once saved.</p></noscript></section>
+<section><div class="line"><h2>Build the worksheet in Excel</h2>
+<a class="download" download="margin-practice.csv" href="/jobe3-career-guides/excel-practice/profit-margin-formula-in-excel/margin-practice.csv">Download practice CSV ↓</a></div>
+<p>The five sample products have cost, list price and discount filled in. Columns E to H are yours to complete. Open the CSV in Excel. If it opens as one column, import it through Data → From Text/CSV and select comma. Save a copy as an Excel workbook (.xlsx) to keep your formulas.</p>
+<div class="split"><ol>
+<li><strong>E2 · Sale price</strong><br><code>=ROUND(C2*(1-D2),2)</code><br>For the lamp, two successive discounts of 20% and 10% leave 80% × 90% = 72% of the original price. D2 contains the combined discount of 28%. <a href="/jobe3-career-guides/excel-practice/discount-formula-in-excel/">Practise stacking discounts</a>.</li>
+<li><strong>F2 · Gross profit per unit</strong><br><code>=E2-B2</code><br>Subtract unit cost from the discounted price. Keep the minus sign if the sale loses money.</li>
+<li><strong>G2 · Gross margin</strong><br><code>=IF(E2=0,"No sales",F2/E2)</code><br>Each rupee of sales leaves ₹0.20 before overheads in the lamp example. Rent and other operating expenses are outside this exercise.</li>
+<li><strong>H2 · Markup on cost</strong><br><code>=IF(B2=0,"No cost",F2/B2)</code><br>Each rupee spent on the lamp earns ₹0.25. The zero check belongs on cost here.</li>
+</ol><aside><h3>Check the first row</h3><p>E2 &nbsp; ₹1,800.00<br>F2 &nbsp; ₹360.00<br>G2 &nbsp; 20.00%<br>H2 &nbsp; 25.00%</p>
+<p>Format E and F as currency and G and H as percentages with two decimals. Select E2:H6 and press Ctrl+D to fill down.</p>
+<p>Seeing 2,000% in G2? Remove any extra multiplication by 100. <a href="/jobe3-career-guides/online-jobs/percentage-formula-in-excel/">Review percentage formatting</a>.</p></aside></div></section>
+<section><h2>Work backwards from a target margin</h2>
+<p>Put <strong>25%</strong> in J1. For a positive cost and a target below 100%, the cost must cover the remaining 75% of the sale price. In I2 use <code>=ROUNDUP(B2/(1-$J$1),2)</code>. The dollar signs keep J1 fixed as you copy the formula down.</p>
+<p>For the lamp, ₹1,440 ÷ 0.75 gives <strong>₹1,920</strong>. Multiplying cost by 1.25 gives only ₹1,800. Check your quote by substituting ₹1,920 into the margin formula. ₹480 ÷ ₹1,920 is exactly 25%.</p>
+<p>Why round up? A cost of ₹100 and a 30% target require ₹142.857… per unit. ₹142.85 falls short even if the displayed percentage looks close. Use ₹142.86. To find the largest discount from the lamp’s ₹2,500 list price, use <code>=1-I2/C2</code>. The answer is 23.2%. A negative result means the list price is already too low.</p></section>
+<section><h2>Check your five rows</h2><p>Try each question before opening its answer. Assume one unit per row and use the figures in the CSV.</p>
+<details><summary>1. Does the notebook set reach a 20% margin?</summary><p>No. ₹600 less 10% leaves ₹540. Profit is ₹90, so G3 is 90 ÷ 540 = <strong>16.67%</strong>. H3 shows 20% because the denominator is ₹450. For a 20% margin you need ₹450 ÷ 0.8 = ₹562.50.</p></details>
+<details><summary>2. Why is the keyboard’s margin negative?</summary><p>At 10% off, the customer pays ₹900 for an item costing ₹950. F4 is −₹50. G4 shows <strong>−5.56%</strong> and H4 shows −5.26%. To break even at the same list price, reduce the discount to 5%.</p></details>
+<details><summary>3. Is the sample pack’s margin zero?</summary><p>The 100% discount makes E5 zero. F5 is −₹80, G5 reads <strong>No sales</strong> because division by zero is undefined, and H5 is −100%. A zero margin would describe a positive sale at cost.</p></details>
+<details><summary>4. Which two items have the same margin?</summary><p>The monitor earns ₹2,000 on ₹10,000 and the lamp earns ₹360 on ₹1,800. Both margins are <strong>20%</strong>. Selling one monitor adds more rupees of profit.</p></details>
+<details><summary>5. What is the gross margin for the whole order?</summary><p>Use <code>=SUM(F2:F6)/SUM(E2:E6)</code>. Gross profit of ₹2,320 divided by ₹13,240 in sales gives <strong>17.52%</strong>. An average of the percentages ignores the sample cost and gives the notebook the same weight as the monitor.</p></details></section>
+<section><h2>Continue with the invoice</h2><p>If a quote includes tax, <a href="/jobe3-career-guides/excel-practice/gst-formula-in-excel/">extract the base price in Excel</a> before comparing it with a cost recorded on the same basis. Then try <a href="/jobe3-career-guides/online-jobs/excel-practice-online/">another worksheet in the Excel practice centre</a>.</p></section>
+</article></main>
+<script>
+(()=>{
+const el=id=>document.getElementById(id);
+const inputs=['cost','list','off','target'].map(el);
+const money=p=>(p/100).toLocaleString('en-IN',{style:'currency',currency:'INR'});
+const percent=(p,q)=>q?(p*100/q).toFixed(2)+'%':'Undefined';
+function update(){
+ const bad=inputs.find(x=>!x.value||!x.validity.valid);
+ const note=el('note');
+ note.className=bad?'bad':'';
+ if(bad){
+   for(const key of ['sale','profit','margin','markup'])el(key).textContent='—';
+   note.textContent='Enter '+bad.labels[0].textContent+' between 0 and '+bad.max+' with up to two decimal places.';
+   return;
+ }
+ const [cost,list,off,target]=inputs.map(x=>Math.round(x.valueAsNumber*100));
+ const sale=Math.round(list*(10000-off)/10000);
+ const profit=sale-cost;
+ el('sale').textContent=money(sale);
+ el('profit').textContent=money(profit);
+ el('margin').textContent=percent(profit,sale);
+ el('markup').textContent=percent(profit,cost);
+ const floor=Math.ceil(cost*10000/(10000-target));
+ note.textContent=(!sale?'Zero sales make margin undefined. ':'')+
+ (!cost?'Zero cost makes markup undefined. Any positive price gives a 100% margin.':
+ 'For a '+target/100+'% margin, sell at '+money(floor)+' or more. '+
+ (sale<floor?'The quote is '+money(floor-sale)+' short.':'The quote meets the target.'));
+}
+inputs.forEach(x=>x.addEventListener('input',update));
+el('reset').onclick=()=>{inputs.forEach(x=>x.value=x.defaultValue);update()};
+update();
+})();
+</script></body></html>
