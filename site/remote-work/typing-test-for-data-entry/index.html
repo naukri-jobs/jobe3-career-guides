@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-IN">
-<head><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="connect-src https://s01.jobe3.com/api/v1/_events/tools; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/measure.js" data-root="/jobe3-career-guides/" data-path="/remote-work/typing-test-for-data-entry/" data-origin="https://naukri-jobs.github.io" data-endpoint="https://s01.jobe3.com/api/v1/_events/tools?metrics=1"></script>
+<head><script src="/jobe3-career-guides/site-bridge.js"></script>
     <link rel="icon" sizes="64x64" href="/jobe3-career-guides/favicon.ico">
     <meta charset="utf-8">
         
@@ -9,8 +9,8 @@
     <meta name="description" content="Take a free 1, 3 or 5 minute data entry test. Practise numeric keypad and alphanumeric typing, compare KPH and accuracy, then retry missed records.">
     <link rel="canonical" href="https://jobe3.com/remote-work/typing-test-for-data-entry/">        <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Data Entry Typing Test | 10 Key & Alphanumeric Practice","description":"Take a free 1, 3 or 5 minute data entry test. Practise numeric keypad and alphanumeric typing, compare KPH and accuracy, then retry missed records.","inLanguage":"en-IN","url":"https://jobe3.com/remote-work/typing-test-for-data-entry/","mainEntityOfPage":{"@type":"WebPage","@id":"https://jobe3.com/remote-work/typing-test-for-data-entry/"},"datePublished":"2026-12-13T12:56:17+00:00","dateModified":"2026-12-24T17:12:41+08:00"}</script>
         <link rel="stylesheet" href="/jobe3-career-guides/template/shared/content.css">
-        <link rel="stylesheet" href="/jobe3-career-guides/template/shared/typing-challenge.css?v=2">                            <script defer src="/jobe3-career-guides/local/lesson-start.js"></script><meta name="jobe3-source" content="42998116aa32ccf4487c68aaf05ac6ed07c112ce029bf30c9c14c985cade4528"><meta name="jobe3-static-release" content="d-42998116aa32ccf4"></head>
-<body id="top" class="jobe-reading">
+        <link rel="stylesheet" href="/jobe3-career-guides/template/shared/typing-challenge.css?v=2">                            <script defer src="/jobe3-career-guides/full-site-events.js?full=1"></script></head>
+<body class="jobe-reading">
 <a class="jobe-skip" href="#main-content">Skip to content</a>
 <link rel="stylesheet" href="/jobe3-career-guides/template/shared/main-navigation.css?v=3">
 <nav class="jn" aria-label="Main navigation">
@@ -104,7 +104,7 @@ Payments</summary>
 Guides</summary>
 <div class="jn-sheet jn-wide">
 <div><div class="jn-label">BIG WINNER</div>
-<a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+<a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
 <a href="/jobe3-career-guides/big-winner-guides/">App &amp; account help</a>
 <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Download Android APK</a>
 <a href="/jobe3-career-guides/big-winner-guides/apk-not-installing/">Installation help</a>
@@ -117,7 +117,7 @@ Guides</summary>
 <a href="/jobe3-career-guides/online-jobs/chat-process-interview-questions/">Chat support</a>
 </div>
 <div><div class="jn-label">Resources</div>
-<a href="https://jobe3.com/blog.html">All guides</a>
+<a href="/jobe3-career-guides/blog.html">All guides</a>
 <a href="/jobe3-career-guides/creator-guides/">Creator guides</a>
 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Verify a job offer</a>
 <a href="/jobe3-career-guides/big-winner-guides/upi-fraud-complaint-india/">Report UPI fraud</a>
@@ -160,7 +160,7 @@ Free Tools</summary>
         <header class="jobe-intro">
             <div class="jobe-wrap">
                 <nav class="jobe-breadcrumb" aria-label="Breadcrumb">
-                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="https://jobe3.com/blog.html">Guides</a></li>
+                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="/jobe3-career-guides/blog.html">Guides</a></li>
                     <li><a href="/jobe3-career-guides/remote-work/">Work From Home Jobs in India: Choose by Schedule and Equipment</a></li></ol>
                 </nav>
                                                                                 <h1>Data Entry Typing Test | 10 Key &amp; Alphanumeric Practice</h1>
@@ -329,7 +329,7 @@ Free Tools</summary>
 <script defer src="/jobe3-career-guides/template/shared/qrcode.js"></script>
 <script defer src="/jobe3-career-guides/template/shared/typing-poster.js?v=1"></script>
 <script defer src="/jobe3-career-guides/template/shared/typing-social.js?v=2"></script>
-<script defer src="/jobe3-career-guides/template/shared/typing-race.js?v=5"></script>
+<script defer src="/jobe3-career-guides/template/shared/typing-race.js?full=1"></script>
 <script defer src="/jobe3-career-guides/template/shared/typing-challenge.js?v=6"></script>
                                                         <div class="jobe-wrap jobe-reading-grid">
                                         <nav class="jobe-outline" aria-label="On this page">
@@ -424,7 +424,138 @@ Free Tools</summary>
 <a href="/jobe3-career-guides/online-jobs/data-entry-operator-interview-questions/#order-check">Ready for a work sample? Check five orders &rarr;</a>
 <noscript>Enable JavaScript to run the timer. The examples below also work on paper.</noscript>
 </div></section>
-<script src="/jobe3-career-guides/local/exercise-b1ac32da2f8d943a0ca0f533.js"></script>
+<script>
+(()=>{
+const el=id=>document.getElementById(id),input=el('entry'),sample=el('sample'),score=el('score');
+const modes=[...el('typing-drill').querySelectorAll('[data-mode]')];
+const formats={
+ tenkey:['10 Key','Use the number pad to enter each reference or amount, including zeros and decimal points. Press Enter between records. On a phone, use the standard keyboard for Enter.'],
+ alpha:['Alphanumeric','Copy each stock code exactly. Keep capital letters, hyphens and leading zeros. Watch for O and 0, or I and 1. Press Enter after each code.'],
+ rows:['Mixed orders','Copy the order ID, city, quantity and amount. Use a single space between fields and Enter between rows.'],
+ digits:['Numeric records','Copy record number, branch, units and amount. Keep all zeros, with one space between fields. Press Enter between rows.']
+};
+let kind,limit,panel,lines,start,timer,previous,assisted,current,retry,errors=[];
+const rand=n=>Math.floor(Math.random()*n);
+const digits=n=>String(rand(10**n)).padStart(n,'0');
+function makeRow(i){
+ switch(kind){
+  case 'tenkey': return i%3===1?String(10+rand(9990))+'.'+digits(2):(i%3===0?'00'+digits(5):digits(8));
+  case 'alpha': return ['K0','PO','B1','IN','SO','IQ'][i%6]+digits(3)+'-'+String.fromCharCode(65+rand(26))+digits(2);
+  case 'digits': return [100000+i,digits(3),10+i%90,1000+i*7].join(' ');
+  default:return ['IN'+String(i+1).padStart(3,'0'),['Pune','Delhi','Kochi','Surat'][i%4],10+rand(80),(100+Math.random()*1900).toFixed(2)].join(' ');
+ }
+}
+function configure(next){
+ kind=next;limit=Number(el('entry-limit').value);
+ modes.forEach(b=>b.setAttribute('aria-pressed',String(kind===b.dataset.mode)));
+ el('entry-panel').replaceChildren();
+ panel=window.jobeTypingPanel?.(el('typing-drill'),kind+(limit===60?'':'-'+limit),formats[kind][0]+' · '+limit+' s');
+ if(panel)el('entry-panel').append(panel.card);
+ reset();
+}
+function highlight(i){
+ if(current===i)return;
+ sample.children[current]?.removeAttribute('aria-current');
+ current=i;sample.children[i]?.setAttribute('aria-current','true');
+ sample.scrollTop=Math.max(0,i-1)*parseFloat(getComputedStyle(sample).lineHeight);
+ el('entry-row').textContent='Row '+(i+1);
+}
+function reset(again=false){
+ panel?.reset();clearInterval(timer);start=null;assisted=false;previous='';retry=again;
+ input.value='';input.readOnly=false;el('finish').disabled=true;el('entry-retry').hidden=true;
+ el('entry-review').replaceChildren();
+ lines=again?errors.slice():Array.from({length:limit*3},(_,i)=>makeRow(i));errors=[];
+ el('entry-state').textContent=again?'Error review · unranked':'Ready';
+ el('entry-help').textContent=(again?'Retry just the missed records. ':'')+formats[kind][1];
+ sample.replaceChildren(...lines.map((s,i)=>{const line=document.createElement('div');line.dataset.n=i+1;line.textContent=s;return line}));
+ current=-1;highlight(0);
+ score.textContent='';el('seconds').textContent=limit+' s';el('entry-time').max=limit;el('entry-time').value=0;
+}
+function diagnose(want,got){
+ if(!got)return 'missing';
+ let j=0;
+ while(j<Math.min(want.length,got.length)&&want[j]===got[j])j++;
+ if(got.length===want.length-1 && want.slice(j+1)===got.slice(j))return want[0]==='0'&&want[j]==='0'&&/^0*$/.test(want.slice(0,j))?'missing leading zero':'one character omitted';
+ if(got.length===want.length+1&&want.slice(j)===got.slice(j+1))return 'one extra character';
+ if(got.toUpperCase()===want.toUpperCase())return 'letter case';
+ if(got[j]===want[j+1]&&got[j+1]===want[j]&&got.slice(j+2)===want.slice(j+2))return 'adjacent characters swapped';
+ return 'check character '+(j+1);
+}
+function finish(){
+ if(start===null||input.readOnly)return;
+ clearInterval(timer);input.readOnly=true;el('finish').disabled=true;
+ const secs=Math.min(limit,Math.max(.01,(performance.now()-start)/1000));
+ let total=0,correct=0,exact=0,attempts=0;
+ const rows=input.value.split('\n'),notes=el('entry-review');
+ const labels={rows:['Order ID','City','Quantity','Amount'],digits:['Record','Branch','Units','Amount']};
+ rows.forEach((row,i)=>{
+  const target=lines[i],last=i===rows.length-1;
+  if(!row&&last)return;
+  attempts++;
+  const n=last?row.length:Math.max(row.length,(target||'').length);
+  total+=n;
+  for(let j=0;j<n;j++)if(row[j]!==undefined&&row[j]===target?.[j])correct++;
+  if(target===row){exact++;return}
+  if(target)errors.push(target);
+  if(notes.children.length>=20)return;
+  const msg=[];
+  if(!target)msg.push('Extra line.');
+  else if(last&&target.startsWith(row))msg.push('Unfinished. Complete the record as '+target+'.');
+  else{
+   const fields=labels[kind]?row.split(' '):[row];
+   const wanted=target.split(' ');
+   if(fields.length!==wanted.length)msg.push('Check spacing. Expected '+target+'.');
+   else wanted.forEach((v,k)=>{
+    if(v!==fields[k])msg.push((labels[kind]?.[k]||'Value')+' ('+diagnose(v,fields[k])+'): '+(fields[k].slice(0,35)||'blank')+' → '+v+'.');
+   });
+  }
+  const li=document.createElement('li');li.textContent='Row '+(i+1)+' · '+msg.join(' ');notes.append(li);
+ });
+ const count=input.value.replace(/\n/g,'').length;
+ const acc=total?100*correct/total:0, speed=count*12/secs;
+ const eligible=count>0&&!assisted&&!retry&&secs>=5;
+ el('entry-state').textContent=secs>=limit?'Time up':'Finished';
+ el('seconds').textContent=secs.toFixed(1)+' s';el('entry-time').value=secs;
+ el('entry-retry').hidden=!errors.length;
+ if(!count){score.textContent='No characters to score. Start a new round.';return}
+ score.textContent=(eligible?Math.round(count*3600/secs).toLocaleString('en-IN')+' estimated KPH · '+speed.toFixed(1)+' gross WPM':assisted?'Pasted text · speed excluded':retry?'Error review · practice only':'Under 5 seconds · speed excluded')+
+ ' · '+acc.toFixed(1)+'% accuracy · '+exact+' / '+attempts+' exact records.'+(attempts-exact>20?' First 20 differences shown.':'');
+ if(eligible)panel?.finish(secs,speed,acc,secs>=limit);
+}
+function tick(){
+ const used=(performance.now()-start)/1000;
+ if(used>=limit){finish();return}
+ el('seconds').textContent=Math.ceil(limit-used)+' s';el('entry-time').value=used;
+}
+input.addEventListener('paste',()=>assisted=true);
+input.addEventListener('drop',()=>assisted=true);
+input.oninput=e=>{
+ if(input.readOnly)return;
+ if(e.inputType==='insertFromPaste'||e.inputType==='insertFromDrop')assisted=true;
+ if(start===null){
+  if(!input.value)return;
+  start=performance.now();timer=setInterval(tick,150);el('finish').disabled=false;el('entry-state').textContent=retry?'Error review':'In progress';
+ }
+ if(performance.now()-start>=limit*1000){input.value=previous;finish();return}
+ previous=input.value;
+ const rows=previous.split('\n');
+ if(rows.length>lines.length||(rows.length===lines.length&&rows.at(-1)===lines.at(-1))){finish();return}
+ highlight(rows.length-1);
+};
+el('entry-limit').onchange=()=>configure(kind);
+modes.forEach(b=>b.onclick=()=>{if(kind!==b.dataset.mode)configure(b.dataset.mode)});
+el('restart').onclick=()=>{reset();input.focus()};
+el('entry-retry').onclick=()=>{reset(true);input.focus()};
+el('finish').onclick=finish;
+const route=()=>modes.find(b=>b.id && '#'+b.id===location.hash)?.dataset.mode;
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[href]');
+ if(a && a.pathname===location.pathname && a.hash===location.hash && route() && route()!==kind)configure(route());
+});
+configure(route()||'tenkey');
+window.addEventListener('hashchange',()=>{if(route()&&route()!==kind)configure(route())});
+})();
+</script>
                                                                                                                                                                     <h2 id="section-1">How to take the data entry test</h2>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <p>Choose 1, 3 or 5 minutes and a record type. The timer begins when you type the first character. Changing either setting clears the current attempt. A completed round saves the score for that mode and duration in this browser. To estimate gross KPH, multiply gross WPM by 300.</p>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <p>Copy one line at a time, including spaces, capital letters and decimal points. Press Enter between rows. The test ends when your selected timer expires or when you finish the last record. Use Finish to score a shorter practice run.</p>
@@ -470,7 +601,7 @@ Free Tools</summary>
 <h2 id="tv-title">1 minute English typing test</h2>
 <p>Can you reach 40 WPM? Watch the demo or try the same test. The timer starts with your first character. For a shorter round, <a href="#typing-challenge/video/two-keys">race the 48 WPM Short in 15 seconds</a>.</p>
 <div class="tv-grid"><div>
-<iframe loading="lazy" title="BIG WINNER — 1 minute typing challenge" data-lesson="https://www.youtube-nocookie.com/embed/5LdpILclPnk" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe loading="lazy" title="BIG WINNER — 1 minute typing challenge" src="https://www.youtube-nocookie.com/embed/5LdpILclPnk" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <div class="tv-links"><button type="button" id="tv-go">Try 60 seconds</button><a href="https://youtu.be/5LdpILclPnk" target="_blank" rel="noopener">YouTube ↗</a> <a class="watch-link" href="/jobe3-career-guides/watch/one-minute-typing-test/">Video lesson →</a></div>
 </div><nav aria-label="Typing video chapters">
 <div class="tv-line"><a data-start="0" href="https://youtu.be/5LdpILclPnk?t=0"><time>00:00</time>The 40 WPM challenge</a></div>
@@ -486,7 +617,61 @@ Free Tools</summary>
 <div class="tv-line"><a data-start="174" href="https://youtu.be/5LdpILclPnk?t=174"><time>02:54</time>Set a speed target</a></div>
 </nav></div>
 <div class="tv-links"><a href="/jobe3-career-guides/online-jobs/typing-practice-paragraph/#paragraph-practice">Paragraph drills</a><a href="/jobe3-career-guides/online-jobs/5-minute-typing-test/#five-minute">5 minutes</a><a href="/jobe3-career-guides/online-jobs/10-minute-typing-test/#ten-minute">10 minutes</a><a href="/jobe3-career-guides/online-jobs/indian-english-typing-test/#skills">Indian English mock test</a></div>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","@id":"https://jobe3.com/watch/one-minute-typing-test/#video","url":"https://jobe3.com/watch/one-minute-typing-test/","name":"1 Minute Typing Test in English | Can You Type 40 WPM? Speed & Accuracy Challenge","description":"Follow a one-minute typing test with one uncorrected letter. See why 200 characters earn 40 gross WPM and 99.5% accuracy.","uploadDate":"2026-12-25T19:34:56Z","duration":"PT3M15S","thumbnailUrl":"https://i.ytimg.com/vi/5LdpILclPnk/maxresdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/5LdpILclPnk"}</script><script src="/jobe3-career-guides/local/exercise-cf748f15bc53dfb4d3da0ac3.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","@id":"https://jobe3.com/watch/one-minute-typing-test/#video","url":"https://jobe3.com/watch/one-minute-typing-test/","name":"1 Minute Typing Test in English | Can You Type 40 WPM? Speed & Accuracy Challenge","description":"Follow a one-minute typing test with one uncorrected letter. See why 200 characters earn 40 gross WPM and 99.5% accuracy.","uploadDate":"2026-12-25T19:34:56Z","duration":"PT3M15S","thumbnailUrl":"https://i.ytimg.com/vi/5LdpILclPnk/maxresdefault.jpg","embedUrl":"https://www.youtube-nocookie.com/embed/5LdpILclPnk"}</script><script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const panel=document.getElementById('typing-video'),lab=document.getElementById('english-speed');
+ const frame=panel.querySelector('iframe'), chapters=[...panel.querySelectorAll('[data-start]')];
+ const params=new URLSearchParams(location.search),yt=params.get('utm_source')==='youtube',med=params.get('utm_medium');
+ const ref=document.referrer?new URL(document.referrer):null;
+ const channel=yt&&params.get('utm_campaign')==='1_minute_typing_test'&&['video','comment'].includes(med)?med:
+ ref?.origin===location.origin&&ref.pathname==='/jobe3-career-guides/watch/one-minute-typing-test/'?'lesson':
+ yt||/^https?:\/\/([\w-]+\.)*(youtube\.com|youtu\.be)\//i.test(document.referrer)?'other':'site';
+ const seen=new Set();
+ function stat(event){
+  if(seen.has(event))return;
+  seen.add(event);
+  window.sendSiteEvent?.({event:'practice',tool:'/jobe3-career-guides/remote-work/typing-test-for-data-entry/#english-speed',action:'tv_'+channel+'_'+event,automated:!!navigator.webdriver});
+ }
+ stat('visit');
+ function play(sec){
+  for(const a of chapters)a.removeAttribute('aria-current');
+  const active=chapters.filter(a=>+a.dataset.start<=sec).pop();active.setAttribute('aria-current','true');
+  const nav=active.closest('nav');nav.scrollTop+=active.getBoundingClientRect().top-nav.getBoundingClientRect().top;
+  frame.src='https://www.youtube-nocookie.com/embed/5LdpILclPnk?autoplay=1&start='+sec;
+  frame.scrollIntoView({block:'center'});stat('chapter')
+ }
+ const plain=e=>!(e.altKey||e.ctrlKey||e.shiftKey||e.metaKey);
+ chapters.forEach(a=>a.onclick=e=>{if(plain(e)){e.preventDefault();play(+a.dataset.start)}});
+
+ if(!lab)return;
+ const input=lab.querySelector('textarea'),mode=lab.querySelector('select'),go=document.querySelector('#tv-go');
+ const score=document.createElement('div');
+ score.id='tv-score';score.hidden=true;
+ score.innerHTML='<strong>One-minute review</strong><p role="status"></p><button type="button">Try another minute</button> · <a href="#typing-video">Review the video</a>';
+ lab.after(score);
+ const reset=lab.querySelectorAll('button')[1];
+ function prepare(){
+  if(!mode.disabled){
+   lab.dispatchEvent(new Event('video-passage'));
+   clearReview();
+  }
+  input.focus({preventScroll:true});input.scrollIntoView({block:'center'});
+ }
+ go.onclick=prepare;
+ score.querySelector('button').onclick=()=>{stat('retry');prepare()};
+ function clearReview(){score.hidden=true;go.textContent='Try 60 seconds'}
+ reset.addEventListener('click',clearReview);mode.addEventListener('change',clearReview);
+ lab.addEventListener('timed-start',()=>{go.textContent='Resume typing';if(mode.value==='60')stat('start')});
+ lab.addEventListener('minute-result',({detail:{n,good,first}})=>{
+  stat('finish');
+  const gap=200-n;
+  score.hidden=false;go.textContent='Try another minute';
+  score.querySelector('p').textContent=n+' characters ÷ 5 = '+(n/5).toFixed(1)+' gross WPM. '+good+' of '+n+' positions matched ('+(good*100/n).toFixed(1)+'%). '+(first?'Check position '+first+' first. Repeat that word slowly, including the space after it. ':'Every position matched. ')+(gap>0?gap+' more characters would reach 40 WPM.':'You reached the 40 WPM speed target.');
+  score.querySelector('a').onclick=e=>{e.preventDefault();play(first?137:174)};
+ });
+ panel.querySelectorAll('a[href^="/jobe3-career-guides/online-jobs/"]').forEach(a=>a.addEventListener('click',()=>stat('related')));
+});
+</script>
 </section>
 <section class="skillkit" id="english-speed">
 <div class="tc-warmup"><strong>English typing test</strong><a href="#typing-challenge">Try the 15-second Shorts drills ↑</a></div>
@@ -497,7 +682,63 @@ Free Tools</summary>
 <span></span><button type="button">Finish</button><button type="button">New passage</button>
 <output aria-live="polite"></output>
 </section>
-<script src="/jobe3-career-guides/local/exercise-9a0a7ebd6d4783d180302424.js"></script>
+<script>
+((f)=>{
+ const box=f.querySelector('.draft'),input=f.querySelector('textarea'),out=f.querySelector('output'),time=f.querySelector('span'),mode=f.querySelector('select'),[end,reset]=f.querySelectorAll('button');
+ const parts=['Please check the delivery address before printing the label. The customer has moved to a new office near the railway station.','The afternoon team received three boxes of paper and a new printer. Keep the receipt with the order form for the weekly review.','A customer wants to collect a parcel on Friday. Send a short reply with the collection time and the reference number.','Our supplier confirmed the revised price this morning. Update the shared sheet and ask the supervisor to check the final amount.'];
+ let started=null,timer,prev='',round=0,passage,assisted;
+ const panels=['60','180'].map(key=>window.jobeTypingPanel?.(f,key));
+ const shareArea=document.createElement('div');
+ shareArea.id='minute-share';f.append(shareArea);
+ function fresh(){
+  shareArea.replaceChildren();
+  panels.forEach((p,i)=>{if(p){p.card.hidden=i!==mode.selectedIndex;p.reset()}});
+  clearInterval(timer);started=null;prev=input.value='';input.readOnly=false;mode.disabled=false;end.disabled=true;assisted=false;out.textContent='';
+  passage=Array.from({length:16},(_,i)=>parts[(round+i)%4]).join(' ');round++;box.textContent=passage;box.scrollTop=0;time.textContent=mode.value+' s ';
+ }
+ function finish(){
+  if(started===null||input.readOnly)return;
+  clearInterval(timer);input.readOnly=true;end.disabled=true;mode.disabled=false;
+  const secs=Math.min(+mode.value,(performance.now()-started)/1000),n=prev.length;
+  let good=0;for(let i=0;i<n;i++)if(prev[i]===passage[i])good++;
+  if(n&&!assisted&&secs>=60&&mode.value==="60")f.dispatchEvent(new CustomEvent("minute-result",{detail:{n,good,first:Array.from(prev).findIndex((c,i)=>c!==passage[i])+1}}));if(n&&!assisted&&secs>=5)panels[mode.selectedIndex]?.finish(secs,n*12/secs,100*good/n,secs>=+mode.value);
+  if(n&&!assisted&&secs>=+mode.value){
+   const replay=location.origin+location.pathname+'#english-speed/'+mode.value+'/'+((round-1)%parts.length);
+   document.dispatchEvent(new CustomEvent('typing-practice-complete',{detail:{
+    host:shareArea,replay,label:secs===60?'1-minute test':'3-minute test',seconds:secs,timed:true,
+    goal:40,speed:n*12/secs,accuracy:100*good/n,history:panels[mode.selectedIndex]?.history?.().slice(1)??[]
+   }}));
+  }
+  time.textContent=Math.ceil(mode.value-secs)+' s ';
+  out.textContent=assisted?'Pasted or dropped text detected. Start a new passage for a timed score.':secs<5||!n?'Type for at least five seconds before finishing a new round.':(n*12/secs).toFixed(1)+' gross WPM · '+(100*good/n).toFixed(1)+'% accuracy\n'+good+' of '+n+' positions match. '+(good<n?'First mismatch at character '+(Array.from(prev).findIndex((c,i)=>c!==passage[i])+1)+'.':'');
+ }
+ function tick(){let left=mode.value-(performance.now()-started)/1000;if(left<=0)finish();else time.textContent=Math.ceil(left)+' s '}
+ input.onpaste=input.ondrop=()=>assisted=true;
+ input.oninput=()=>{
+  if(input.readOnly)return;
+  if(started===null){if(!input.value)return;started=performance.now();mode.disabled=true;f.dispatchEvent(new Event("timed-start"));end.disabled=false;timer=setInterval(tick,100)}
+  if(performance.now()-started>=mode.value*1000){input.value=prev;finish();return}
+  prev=input.value;box.replaceChildren();const mark=document.createElement('mark');mark.textContent=passage[prev.length]||'';
+  box.append(passage.slice(0,prev.length),mark,passage.slice(prev.length+1));
+  box.scrollTop+=mark.getBoundingClientRect().top-box.getBoundingClientRect().top-40;
+  if(prev.length>=passage.length)finish();
+ };
+ f.addEventListener('video-passage',()=>{
+  if(mode.disabled)return;
+  round=0;mode.value='60';fresh();
+ });
+ function sharedPassage(){
+  const match=/^#english-speed\/(60|180)\/([0-3])$/.exec(location.hash);
+  if(!match||mode.disabled)return false;
+  mode.value=match[1];round=+match[2];fresh();
+  const score=document.getElementById('tv-score');if(score)score.hidden=true;
+  requestAnimationFrame(()=>f.scrollIntoView({block:'start'}));
+  return true;
+ }
+ window.addEventListener('hashchange',sharedPassage);
+ end.onclick=finish;reset.onclick=fresh;mode.onchange=fresh;if(!sharedPassage())fresh();
+})(document.currentScript.previousElementSibling);
+</script>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <h2 id="section-3">How to read your result</h2>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 <ul><li>Gross WPM counts five typed characters as one word. It includes spaces and excludes line breaks. Corrections you delete do not count.</li><li>Accuracy compares each character with the same position in the source row. A missing space can shift the rest of that row. The next line starts a fresh comparison.</li><li>Exact rows count only complete records with every field correct. An unfinished last row can have perfect accuracy so far and still earn zero complete rows.</li></ul>
                                                                                                                                                                                                                                                                                                                                                     <p>Imagine typing 150 characters in one minute, with three wrong digits. Your gross speed is 30 WPM and your accuracy is 98%. If those three digits occur in three separate records, three records need review. That is why it helps to track complete rows alongside speed.</p>
@@ -561,7 +802,27 @@ Free Tools</summary>
 
 <a download="typing-test-for-data-entry-key.csv" href="data:text/csv;charset=utf-8;base64,77u/IlN0ZXAiLCJBbnN3ZXIgb3IgY2VsbHMiLCJGb3JtdWxhIGFzIHRleHQiLCJIb3cgdG8gY2hlY2siDQoiUnVuIEEgZ3Jvc3MgV1BNIiwiNDAiLCJGb3JtdWxhOiA9QzIvNS8oQjIvNjApIiwiVXNlIGFsbCB0eXBlZCBjaGFyYWN0ZXJzIGZvciBncm9zcyBzcGVlZC4gRGl2aWRlIDIwMCBieSBmaXZlIGNoYXJhY3RlcnMgcGVyIHdvcmQsIHRoZW4gYnkgdGhlIGVsYXBzZWQgbWludXRlcy4gVXNpbmcgRDIgZ2l2ZXMgYW4gYWNjdXJhY3ktYWRqdXN0ZWQgZmlndXJlIGluc3RlYWQuIg0KIlJ1biBBIGVzdGltYXRlZCBLUEgiLCIxMjAwMCIsIkZvcm11bGE6ID1DMiozNjAwL0IyIiwiU2NhbGUgMjAwIHJlY29yZGVkIGNoYXJhY3RlcnMgaW4gNjAgc2Vjb25kcyB0byBhbiBob3VyLiBUaGlzIGVzdGltYXRlcyBjaGFyYWN0ZXIgdGhyb3VnaHB1dCwgbm90IHBoeXNpY2FsIGtleSBwcmVzc2VzIHN1Y2ggYXMgU2hpZnQgb3IgQmFja3NwYWNlLiINCiJSdW4gQiB1c2FibGUgcm93cyIsIjgiLCJGb3JtdWxhOiA9RTMtRjMiLCJTdGFydCB3aXRoIG5pbmUgY29tcGxldGVkIHJvd3MgYW5kIHN1YnRyYWN0IHRoZSBvbmUgcm93IHdpdGggZXJyb3JzLiBSdW4gQSBsZWF2ZXMgMTAgbWludXMgNCwgc28gUnVuIEIgcHJvZHVjZXMgdHdvIG1vcmUgdXNhYmxlIHJvd3MgZGVzcGl0ZSBsb3dlciBncm9zcyBzcGVlZC4iDQo=">Answer key CSV ↓</a>
 </section>
-<script src="/jobe3-career-guides/local/exercise-8cbe624ea82519e8398de7c5.js"></script>
+<script>
+((box)=>{
+ const fields=[...box.querySelectorAll('input')],result=box.querySelector('output'),form=box.querySelector('form');
+ form.onsubmit=e=>{
+   e.preventDefault();
+   let n=0;
+   for(const field of fields){
+     const ok=field.valueAsNumber===Number(field.dataset.key);
+     if(ok)n++;
+     const note=field.nextElementSibling;
+     note.textContent=(ok?'Correct. ':'Review. Answer: '+field.dataset.key+'. ')+field.dataset.reason+' ';
+     const step=document.getElementById('worked-q'+(fields.indexOf(field)+1));
+     step.open=true;
+     const a=document.createElement('a');a.href='#'+step.id;a.textContent='See formula and steps';note.append(a);
+   }
+   result.textContent=n+' of '+fields.length+' correct';
+ };
+ form.onreset=()=>{document.querySelectorAll('#worked-guide details').forEach(d=>d.open=false);form.oninput()};
+ form.oninput=()=>{result.textContent='';fields.forEach(f=>f.nextElementSibling.textContent='')};
+})(document.currentScript.previousElementSibling);
+</script>
 <style>
 .worksheet-guide{margin:20px 0;color:#39291d;min-width:0;overflow-wrap:anywhere}
 .worksheet-guide .wg-index{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:12px 0}
@@ -589,7 +850,27 @@ Free Tools</summary>
 <div class="wg-step"><strong>Answer &middot; 8</strong><code>=E3-F3</code><button type="button" class="wg-copy">Copy formula</button><p>Start with nine completed rows and subtract the one row with errors. Run A leaves 10 minus 4, so Run B produces two more usable rows despite lower gross speed.</p></div>
 <a href="#case-questions">Back to the exercise</a></details>
 </section>
-<script src="/jobe3-career-guides/local/exercise-5c950608fe08826f2e7e9d85.js"></script>                                                                            <p>Run A is 98% accurate and Run B is 98.33% accurate. B still releases two more rows per minute because the errors are concentrated. For the next round, compare exact rows per minute using the same mode. Avoid comparing a five-minute numeric run with a one-minute English passage.</p>
+<script>
+(()=>{
+ const guide=document.getElementById('worked-guide');
+ function openStep(){
+  if(!/^#worked-(q\d+|setup)$/.test(location.hash))return;
+  const step=document.getElementById(location.hash.slice(1));
+  if(step){step.open=true;step.scrollIntoView({block:'start'})}
+ }
+ window.addEventListener('hashchange',openStep);
+ if(location.hash.startsWith('#worked-'))openStep();
+ document.addEventListener('click',async e=>{
+  const link=e.target.closest('a[href^="#worked-"]');
+  if(link){const step=document.getElementById(link.hash.slice(1));if(step)step.open=true}
+  const b=e.target.closest('button.wg-copy');if(!b)return;
+  const c=b.previousElementSibling;
+  try{await navigator.clipboard.writeText(c.textContent);b.textContent='Copied'}
+  catch{window.getSelection().selectAllChildren(c);b.textContent='Selected for copying'}
+  setTimeout(()=>b.textContent='Copy formula',2000)
+ })
+})();
+</script>                                                                            <p>Run A is 98% accurate and Run B is 98.33% accurate. B still releases two more rows per minute because the errors are concentrated. For the next round, compare exact rows per minute using the same mode. Avoid comparing a five-minute numeric run with a one-minute English passage.</p>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <p>Estimated KPH here measures characters entered per elapsed hour. It excludes newlines, corrections already removed and idle breaks outside the timer. An employer may use a different scoring rule. A partial final row can contribute to speed but cannot count as a completed record.</p>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     <p><a href="/jobe3-career-guides/online-jobs/data-entry-excel-practice-sheet/">Try a spreadsheet accuracy check</a></p>
                                                                                                                                                                                                                                                                                                                                                     <h2 id="section-9">How to take a 10 key typing test</h2>
@@ -677,8 +958,8 @@ Free Tools</summary>
                 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Check a job offer</a>
                 <a href="/jobe3-career-guides/upi/">UPI guides</a>
                 <a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
-                <a href="https://jobe3.com/publishers/">Publisher partnerships</a>
-                <a href="https://jobe3.com/blog.html">All guides</a>
+                <a href="/jobe3-career-guides/publishers/">Publisher partnerships</a>
+                <a href="/jobe3-career-guides/blog.html">All guides</a>
               </nav>
           </div>
     <span id="Contact_us" aria-hidden="true"></span>
@@ -687,24 +968,24 @@ Free Tools</summary>
         <h2 id="bw-app-heading">BIG WINNER Android app</h2>
         <p>This payment app is separate from our free job guides and practice tools.</p>
         <div class="bw-foot-help">
-          <a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+          <a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
           <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Installation guide</a>
         </div>
       </div>
       <div class="bw-foot-actions">
-        <a href="https://jobe3.com/big-winner-guides/android-apk-download/" data-jobe-click="apk">
+        <a href="https://github.com/big-winner-plus/big-winner/raw/refs/heads/main/BigWinnerPlus.apk" data-jobe-click="apk" download="BigWinner.apk">
           <svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>
           Download APK
         </a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
+        <a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+        <a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
     </section>
         <div class="bw-foot-end">
       <small>© 2027 BIG WINNER</small>
       <nav aria-label="Site policies">
-        <a href="https://jobe3.com/privacy-policy.html">Privacy Policy</a>
-        <a href="https://jobe3.com/terms-service.html">Terms of Service</a>
-        <a href="https://jobe3.com/sitemap.xml">Sitemap</a>
+        <a href="/jobe3-career-guides/privacy-policy.html">Privacy Policy</a>
+        <a href="/jobe3-career-guides/terms-service.html">Terms of Service</a>
+        <a href="/jobe3-career-guides/sitemap.xml">Sitemap</a>
       </nav>
       <a class="bw-foot-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
@@ -712,18 +993,42 @@ Free Tools</summary>
 </footer>
     <link rel="stylesheet" href="/jobe3-career-guides/template/shared/contact-float.css?v=visible2">
 <div class="jobe-float" role="group" aria-label="BIG WINNER app support">
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
+<a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M2.1 10.5 20.7 3c1.2-.46 1.8.32 1.6 1.55l-3.16 15.12c-.24 1.12-.95 1.4-1.87.78l-7.02-5.19c-.82-.57-.49-1.02-.04-1.46l7.06-6.52c.49-.47.13-.75-.41-.39l-9.35 5.9c-.56.34-1.11.4-1.88.17l-3.52-1.1c-1.18-.37-1.16-.91-.01-1.36Z"/></svg>
 <span>Telegram</span>
 </a>
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
+<a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 1a10.9 10.9 0 0 0-9.46 16.3L1 23l5.84-1.53A10.9 10.9 0 1 0 12 1Zm0 1.95A8.95 8.95 0 1 1 7.5 19.6l-.36-.21-3.4.9.92-3.31-.23-.38A8.95 8.95 0 0 1 12 2.95Z"/><path d="M8.12 6.8c.28-.24.56-.24.91-.24.43 0 .58.08.75.5l1.07 2.57c.11.28.06.48-.11.74l-.83 1.02c-.15.19-.16.37-.03.57a8.97 8.97 0 0 0 4.12 3.5c.27.11.44.08.61-.14l1.14-1.41c.19-.24.36-.28.67-.15l2.43 1.16c.29.14.4.27.36.59-.13 1.76-1.57 2.69-3.11 2.61-3.65-.22-9.29-5.06-9.19-8.83.02-.99.51-1.91 1.21-2.49Z"/></svg>
 <span>WhatsApp</span>
 </a>
 </div>
-<script src="/jobe3-career-guides/local/exercise-380f56a785e73dad75394f53.js"></script>
+<script>
+((group) => {
+    const anchor = document.createComment('Jobe3 contacts');
+    group.before(anchor);
+    const viewport = window.visualViewport;
+    function position() {
+        if (viewport) group.style.setProperty('--contact-center', (viewport.offsetTop + viewport.height / 2) + 'px');
+    }
+    viewport?.addEventListener('resize', position);
+    viewport?.addEventListener('scroll', position);
+    position();
 
-<script type="application/json" id="practice-data">["\/remote-work\/typing-test-for-data-entry\/#typing-challenge","\/remote-work\/typing-test-for-data-entry\/#english-speed","\/remote-work\/typing-test-for-data-entry\/#typing-drill"]</script>
+    // Modal dialogs make controls outside the dialog inert, regardless of z-index.
+    document.addEventListener('DOMContentLoaded', () => {
+        const preview = document.querySelector('dialog.jobe-image-preview');
+        if (!preview) return;
+        const sync = () => {
+            if (preview.open) preview.append(group);
+            else anchor.after(group);
+        };
+        new MutationObserver(sync).observe(preview, {attributes:true, attributeFilter:['open']});
+        if (preview.open) sync();
+    }, {once:true});
+})(document.currentScript.previousElementSibling);
+</script>
+<script src="/jobe3-career-guides/template/shared/click-tracking.js?v=float1" defer></script>
+<script type="application/json" id="practice-data">["\/jobe3-career-guides\/remote-work\/typing-test-for-data-entry\/#typing-challenge","\/jobe3-career-guides\/remote-work\/typing-test-for-data-entry\/#english-speed","\/jobe3-career-guides\/remote-work\/typing-test-for-data-entry\/#typing-drill"]</script>
 <script defer src="/jobe3-career-guides/template/shared/practice-activity.js?v=3"></script>
 </body>
 </html>

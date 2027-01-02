@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-IN">
-<head><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="connect-src https://s01.jobe3.com/api/v1/_events/tools; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/measure.js" data-root="/jobe3-career-guides/" data-path="/settings/resume-builder.html" data-origin="https://naukri-jobs.github.io" data-endpoint="https://s01.jobe3.com/api/v1/_events/tools?metrics=1"></script>
+<head><script src="/jobe3-career-guides/site-bridge.js"></script>
     <link rel="icon" sizes="64x64" href="/jobe3-career-guides/favicon.ico">
     <meta charset="utf-8">
         
@@ -8,8 +8,8 @@
     <title>Embed free tools on your website</title>
     <meta name="description" content="Choose a calculator, attendance sheet or typing test. Preview the design and copy one iframe into your site.">
     <link rel="canonical" href="https://jobe3.com/embed-tools/">        <link rel="stylesheet" href="/jobe3-career-guides/template/shared/content.css">
-                                    <script src="/jobe3-career-guides/local/studio-route.js"></script><meta name="jobe3-source" content="42998116aa32ccf4487c68aaf05ac6ed07c112ce029bf30c9c14c985cade4528"><meta name="jobe3-static-release" content="d-42998116aa32ccf4"></head>
-<body id="top" class="jobe-reading">
+                                    <script defer src="/jobe3-career-guides/full-site-events.js?full=1"></script></head>
+<body class="jobe-reading">
 <a class="jobe-skip" href="#main-content">Skip to content</a>
 <link rel="stylesheet" href="/jobe3-career-guides/template/shared/main-navigation.css?v=3">
 <nav class="jn" aria-label="Main navigation">
@@ -103,7 +103,7 @@ Payments</summary>
 Guides</summary>
 <div class="jn-sheet jn-wide">
 <div><div class="jn-label">BIG WINNER</div>
-<a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+<a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
 <a href="/jobe3-career-guides/big-winner-guides/">App &amp; account help</a>
 <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Download Android APK</a>
 <a href="/jobe3-career-guides/big-winner-guides/apk-not-installing/">Installation help</a>
@@ -116,7 +116,7 @@ Guides</summary>
 <a href="/jobe3-career-guides/online-jobs/chat-process-interview-questions/">Chat support</a>
 </div>
 <div><div class="jn-label">Resources</div>
-<a href="https://jobe3.com/blog.html">All guides</a>
+<a href="/jobe3-career-guides/blog.html">All guides</a>
 <a href="/jobe3-career-guides/creator-guides/">Creator guides</a>
 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Verify a job offer</a>
 <a href="/jobe3-career-guides/big-winner-guides/upi-fraud-complaint-india/">Report UPI fraud</a>
@@ -159,14 +159,14 @@ Free Tools</summary>
         <header class="jobe-intro">
             <div class="jobe-wrap">
                 <nav class="jobe-breadcrumb" aria-label="Breadcrumb">
-                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="https://jobe3.com/blog.html">Guides</a></li>
+                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="/jobe3-career-guides/blog.html">Guides</a></li>
                     </ol>
                 </nav>
                                                                                 <h1>Embed free tools on your website</h1>
                                                                 <p class="jobe-lead">Start practising for free or embed a tool on your site. No sign-up. Jobe3 credit included.</p>
                                                                                                                                                                                     </div>
         </header>
-                <link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-studio.css?v=6">
+                <link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-studio.css?v=5">
 <nav class="eb-jump jobe-wrap" aria-label="Widget controls"><a href="/jobe3-career-guides/embed-tools/">All tools</a><a href="#stage">Preview</a><a href="#settings">Customise</a><a href="#snippet">Get code</a></nav>
 <style>
 :is(#excel-tour,#typing-tour,#data-entry-tour){container-type:inline-size;box-sizing:border-box;min-width:0;margin:14px auto 0;width:min(1230px,calc(100% - 172px));scroll-margin-top:115px;color:#39251d;background:#fff9f2;border:1px solid #edcdb5;border-radius:16px;overflow-wrap:anywhere}
@@ -222,7 +222,61 @@ Free Tools</summary>
 <div class="et-row"><a data-sec="307" href="https://youtu.be/S5EHHnydzpE?t=307"><time>05:07</time>Submit and check scores</a><a data-jump="stage" aria-label="Submit and check scores — open Try it" href="/jobe3-career-guides/embed-tools/?tool=excel-sheet#tour-stage">Try it</a></div>
 <div class="et-row"><a data-sec="325" href="https://youtu.be/S5EHHnydzpE?t=325"><time>05:25</time>Review missed questions</a><a data-jump="stage" aria-label="Review missed questions — open Try it" href="/jobe3-career-guides/embed-tools/?tool=excel-sheet#tour-stage">Try it</a></div>
 </div></div></details>
-<script src="/jobe3-career-guides/local/exercise-ee485746c71e7da5c354e2cf.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const root=document.querySelector('#excel-tour'),frame=root.querySelector('iframe'),form=document.querySelector('#settings'),widget=document.querySelector('#widget'),key='excel-sheet',params=new URLSearchParams(location.search);
+ const yt=params.get('utm_source')==='youtube',medium=params.get('utm_medium'),campaign=yt&&params.get('utm_campaign')==='embed_excel_practice';
+ const channel=campaign&&['video','comment'].includes(medium)?medium:yt||/^https?:\/\/([\w-]+\.)*(youtube\.com|youtu\.be)\//i.test(document.referrer)?'other':'site';
+ const seen=new Set(),track=name=>{if(!root.hidden&&!seen.has(name)){seen.add(name);window.toolLog?.('et_'+channel+'_'+name,key)}};
+ function sync(){root.hidden=!!widget&&widget.value!==key;if(root.hidden){root.open=false;frame.removeAttribute('src')}else track('visit')}
+ sync();
+ if(location.hash==='#excel-tour')root.open=true;
+ root.addEventListener('toggle',()=>{if(root.open){if(!frame.hasAttribute('src'))frame.src='https://www.youtube-nocookie.com/embed/S5EHHnydzpE';track('expand')}else frame.removeAttribute('src')});
+ const targets=new Set([...root.querySelectorAll('[data-jump]')].map(a=>a.dataset.jump));
+ let current;
+ function jump(id){
+  if(!targets.has(id)||root.hidden||!form)return;
+  let el=document.getElementById(id)||form.querySelector('[name="'+id+'"]');
+  if(!el)return;
+  const details=el.closest('details');if(details)details.open=true;
+  if(key==='typing-test'&&el.closest('[hidden]')){
+   const mode=form.querySelector('[name="challengeMode"]'),paper=form.querySelector('[name="paper"]');
+   const challenge=mode&&mode.value!=='Off';
+   el=challenge?mode:paper;
+   const cls=challenge?'tour-challenge-note':'tour-paper-note';
+   let note=form.querySelector('.'+cls);
+   if(!note){
+    note=document.createElement('small');note.className=cls;note.setAttribute('role','status');
+    el.after(note);el.addEventListener('change',()=>note.hidden=true)
+   }
+   note.textContent=challenge?'Set Typing challenge to Off to edit practice settings.':'Choose Custom to edit duration and content. Then apply your changes.';
+   if(challenge&&id==='text'&&paper.value!=='Custom')note.textContent+=' Then choose Custom under Practice format.';
+   note.hidden=false
+  }
+  const target=el.type==='radio'?el.closest('fieldset'):el;
+  current?.classList.remove('et-focus');current=target;target.classList.add('et-focus');
+  setTimeout(()=>target.classList.remove('et-focus'),3500);
+  if(target===el&&el.matches('button,select,input'))el.focus({preventScroll:true});
+  target.scrollIntoView({block:id==='stage'?'start':'center'});
+  if(id==='stage')scrollBy(0,-105);
+ }
+ if(form){
+  widget.addEventListener('change',sync);form.addEventListener('reset',()=>setTimeout(sync,5));
+  form.addEventListener('change',e=>{if(e.target!==widget)track('edit')});
+  document.getElementById('lab-apply').addEventListener('click',()=>{if(document.getElementById('lab-state').textContent==='Preview and code updated.')track('apply')});
+  if(location.hash.startsWith('#tour-'))jump(location.hash.slice(6));
+ } root.addEventListener('click',e=>{
+  const a=e.target.closest('a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  if(a.dataset.jump){track('guide');if(form){e.preventDefault();jump(a.dataset.jump)}return}
+  if(!a.dataset.sec)return;
+  e.preventDefault();track('chapter');
+  root.querySelector('[aria-current]')?.removeAttribute('aria-current');a.setAttribute('aria-current','true');
+  frame.src='https://www.youtube-nocookie.com/embed/S5EHHnydzpE?autoplay=1&start='+a.dataset.sec;
+  root.querySelector('.et-hint').textContent=+a.dataset.sec>=250?'Try Practice mode with all job tracks. In E2 compare =SUM(D2:D5) with =SUM(D2:D6). The five orders total 3,000.':+a.dataset.sec>=225?'Copy the complete snippet after applying your changes. Preview it on a draft page before publishing.':+a.dataset.sec>=112?'Class fields are public. Apply & restart updates the preview and resets the current exercise.':'Try Light, Teal and Responsive. Compare Full and Mobile before copying.';
+    frame.scrollIntoView({block:'center'})
+ })
+});
+</script>
 <details class="embed-tour" id="typing-tour" hidden>
 <summary><span>Embed a typing speed test on your website<small>BIG WINNER · Desktop tutorial · 6:48 · 25 chapters</small></span></summary>
 <div class="et-body"><div>
@@ -257,7 +311,61 @@ Free Tools</summary>
 <div class="et-row"><a data-sec="380" href="https://youtu.be/CCOCknCzNYE?t=380"><time>06:20</time>Scorecards and retries</a><a data-jump="stage" aria-label="Scorecards and retries — open Retry" href="/jobe3-career-guides/embed-tools/?tool=typing-test#tour-stage">Retry</a></div>
 <div class="et-row"><a data-sec="398" href="https://youtu.be/CCOCknCzNYE?t=398"><time>06:38</time>Build your own test</a><a data-jump="settings" aria-label="Build your own test — open Setup" href="/jobe3-career-guides/embed-tools/?tool=typing-test#tour-settings">Setup</a></div>
 </div></div></details>
-<script src="/jobe3-career-guides/local/exercise-5bb0e7126c0ff3f7cac0ef21.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const root=document.querySelector('#typing-tour'),frame=root.querySelector('iframe'),form=document.querySelector('#settings'),widget=document.querySelector('#widget'),key='typing-test',params=new URLSearchParams(location.search);
+ const yt=params.get('utm_source')==='youtube',medium=params.get('utm_medium'),campaign=yt&&params.get('utm_campaign')==='embed_typing_speed_test';
+ const channel=campaign&&['video','comment'].includes(medium)?medium:yt||/^https?:\/\/([\w-]+\.)*(youtube\.com|youtu\.be)\//i.test(document.referrer)?'other':'site';
+ const seen=new Set(),track=name=>{if(!root.hidden&&!seen.has(name)){seen.add(name);window.toolLog?.('et_'+channel+'_'+name,key)}};
+ function sync(){root.hidden=!!widget&&widget.value!==key;if(root.hidden){root.open=false;frame.removeAttribute('src')}else track('visit')}
+ sync();
+ if(location.hash==='#typing-tour')root.open=true;
+ root.addEventListener('toggle',()=>{if(root.open){if(!frame.hasAttribute('src'))frame.src='https://www.youtube-nocookie.com/embed/CCOCknCzNYE';track('expand')}else frame.removeAttribute('src')});
+ const targets=new Set([...root.querySelectorAll('[data-jump]')].map(a=>a.dataset.jump));
+ let current;
+ function jump(id){
+  if(!targets.has(id)||root.hidden||!form)return;
+  let el=document.getElementById(id)||form.querySelector('[name="'+id+'"]');
+  if(!el)return;
+  const details=el.closest('details');if(details)details.open=true;
+  if(key==='typing-test'&&el.closest('[hidden]')){
+   const mode=form.querySelector('[name="challengeMode"]'),paper=form.querySelector('[name="paper"]');
+   const challenge=mode&&mode.value!=='Off';
+   el=challenge?mode:paper;
+   const cls=challenge?'tour-challenge-note':'tour-paper-note';
+   let note=form.querySelector('.'+cls);
+   if(!note){
+    note=document.createElement('small');note.className=cls;note.setAttribute('role','status');
+    el.after(note);el.addEventListener('change',()=>note.hidden=true)
+   }
+   note.textContent=challenge?'Set Typing challenge to Off to edit practice settings.':'Choose Custom to edit duration and content. Then apply your changes.';
+   if(challenge&&id==='text'&&paper.value!=='Custom')note.textContent+=' Then choose Custom under Practice format.';
+   note.hidden=false
+  }
+  const target=el.type==='radio'?el.closest('fieldset'):el;
+  current?.classList.remove('et-focus');current=target;target.classList.add('et-focus');
+  setTimeout(()=>target.classList.remove('et-focus'),3500);
+  if(target===el&&el.matches('button,select,input'))el.focus({preventScroll:true});
+  target.scrollIntoView({block:id==='stage'?'start':'center'});
+  if(id==='stage')scrollBy(0,-105);
+ }
+ if(form){
+  widget.addEventListener('change',sync);form.addEventListener('reset',()=>setTimeout(sync,5));
+  form.addEventListener('change',e=>{if(e.target!==widget)track('edit')});
+  document.getElementById('lab-apply').addEventListener('click',()=>{if(document.getElementById('lab-state').textContent==='Preview and code updated.')track('apply')});
+  if(location.hash.startsWith('#tour-'))jump(location.hash.slice(6));
+ } root.addEventListener('click',e=>{
+  const a=e.target.closest('a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  if(a.dataset.jump){track('guide');if(form){e.preventDefault();jump(a.dataset.jump)}return}
+  if(!a.dataset.sec)return;
+  e.preventDefault();track('chapter');
+  root.querySelector('[aria-current]')?.removeAttribute('aria-current');a.setAttribute('aria-current','true');
+  frame.src='https://www.youtube-nocookie.com/embed/CCOCknCzNYE?autoplay=1&start='+a.dataset.sec;
+  root.querySelector('.et-hint').textContent=+a.dataset.sec>=274?'In the preview, type to start. Finish the timer to review accuracy and practise missed sentences.':+a.dataset.sec>=245?'Paste the full snippet, including the credit, into a custom HTML block.':+a.dataset.sec>=132?'Choose Custom, 60 seconds, Passages and Beginner. Set the accuracy target to 90% and enable result tools. Apply to restart.':+a.dataset.sec>=250?'Try Practice mode with all job tracks. In E2 compare =SUM(D2:D5) with =SUM(D2:D6). The five orders total 3,000.':+a.dataset.sec>=225?'Copy the complete snippet after applying your changes. Preview it on a draft page before publishing.':+a.dataset.sec>=112?'Class fields are public. Apply & restart updates the preview and resets the current exercise.':'Try Light, Teal and Responsive. Compare Full and Mobile before copying.';
+    frame.scrollIntoView({block:'center'})
+ })
+});
+</script>
 <details class="embed-tour" id="data-entry-tour" hidden>
 <summary><span>Embed a data entry test on your website<small>BIG WINNER · Desktop tutorial · 3:35 · 14 chapters</small></span></summary>
 <div class="et-body"><div>
@@ -281,7 +389,67 @@ Free Tools</summary>
 <div class="et-row"><a data-sec="183" href="https://youtu.be/5KgOnBNH5TE?t=183"><time>03:03</time>Retry incorrect fields</a><a data-jump="stage" aria-label="Retry incorrect fields — open Preview" href="/jobe3-career-guides/embed-tools/?tool=data-entry#tour-stage">Preview</a></div>
 <div class="et-row"><a data-sec="195" href="https://youtu.be/5KgOnBNH5TE?t=195"><time>03:15</time>Review results and reports</a><a data-jump="card" aria-label="Review results and reports — open Results" href="/jobe3-career-guides/embed-tools/?tool=data-entry#tour-card">Results</a></div>
 </div></div></details>
-<script src="/jobe3-career-guides/local/exercise-363b38db80287b37d886dd4a.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+ const root=document.querySelector('#data-entry-tour'),frame=root.querySelector('iframe'),form=document.querySelector('#settings'),widget=document.querySelector('#widget'),key='data-entry',params=new URLSearchParams(location.search);
+ const yt=params.get('utm_source')==='youtube',medium=params.get('utm_medium'),campaign=yt&&params.get('utm_campaign')==='embed_data_entry_test';
+ const channel=campaign&&['video','comment'].includes(medium)?medium:yt||/^https?:\/\/([\w-]+\.)*(youtube\.com|youtu\.be)\//i.test(document.referrer)?'other':'site';
+ const seen=new Set(),track=name=>{if(!root.hidden&&!seen.has(name)){seen.add(name);window.toolLog?.('et_'+channel+'_'+name,key)}};
+ function sync(){root.hidden=!!widget&&widget.value!==key;if(root.hidden){root.open=false;frame.removeAttribute('src')}else track('visit')}
+ sync();
+ if(location.hash==='#data-entry-tour')root.open=true;
+ root.addEventListener('toggle',()=>{if(root.open){if(!frame.hasAttribute('src'))frame.src='https://www.youtube-nocookie.com/embed/5KgOnBNH5TE';track('expand')}else frame.removeAttribute('src')});
+ const targets=new Set([...root.querySelectorAll('[data-jump]')].map(a=>a.dataset.jump));
+ let current;
+ function jump(id){
+  if(!targets.has(id)||root.hidden||!form)return;
+  let el=document.getElementById(id)||form.querySelector('[name="'+id+'"]');
+  if(!el)return;
+  const details=el.closest('details');if(details)details.open=true;
+  if(key==='typing-test'&&el.closest('[hidden]')){
+   const mode=form.querySelector('[name="challengeMode"]'),paper=form.querySelector('[name="paper"]');
+   const challenge=mode&&mode.value!=='Off';
+   el=challenge?mode:paper;
+   const cls=challenge?'tour-challenge-note':'tour-paper-note';
+   let note=form.querySelector('.'+cls);
+   if(!note){
+    note=document.createElement('small');note.className=cls;note.setAttribute('role','status');
+    el.after(note);el.addEventListener('change',()=>note.hidden=true)
+   }
+   note.textContent=challenge?'Set Typing challenge to Off to edit practice settings.':'Choose Custom to edit duration and content. Then apply your changes.';
+   if(challenge&&id==='text'&&paper.value!=='Custom')note.textContent+=' Then choose Custom under Practice format.';
+   note.hidden=false
+  }
+  const target=el.type==='radio'?el.closest('fieldset'):el;
+  current?.classList.remove('et-focus');current=target;target.classList.add('et-focus');
+  setTimeout(()=>target.classList.remove('et-focus'),3500);
+  if(target===el&&el.matches('button,select,input'))el.focus({preventScroll:true});
+  target.scrollIntoView({block:id==='stage'?'start':'center'});
+  if(id==='stage')scrollBy(0,-105);
+ }
+ if(form){
+  widget.addEventListener('change',sync);form.addEventListener('reset',()=>setTimeout(sync,5));
+  form.addEventListener('change',e=>{if(e.target!==widget)track('edit')});
+  document.getElementById('lab-apply').addEventListener('click',()=>{if(document.getElementById('lab-state').textContent==='Preview and code updated.')track('apply')});
+  if(location.hash.startsWith('#tour-'))jump(location.hash.slice(6));
+ } root.addEventListener('click',e=>{
+  const a=e.target.closest('a');if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  if(a.dataset.jump){track('guide');if(form){e.preventDefault();jump(a.dataset.jump)}return}
+  if(!a.dataset.sec)return;
+  e.preventDefault();track('chapter');
+  root.querySelector('[aria-current]')?.removeAttribute('aria-current');a.setAttribute('aria-current','true');
+  frame.src='https://www.youtube-nocookie.com/embed/5KgOnBNH5TE?autoplay=1&start='+a.dataset.sec;
+  root.querySelector('.et-hint').textContent=   +a.dataset.sec>=195?'Save the first Excel or CSV report before retrying if you need both scores.':
+   +a.dataset.sec>=183?'Choose Retry errors and correct the last date to 2026-09-06. Check your answers again.':
+   +a.dataset.sec>=166?'14 of 15 fields gives 93.3% accuracy, but only four complete invoices. Check the last date.':
+   +a.dataset.sec>=121?'In Preview, start the timer and press Tab between fields. Keep the leading zeros in each vendor code.':
+   +a.dataset.sec>=103?'Paste the complete snippet into a custom HTML block. Keep the resize script and credit link.':
+   +a.dataset.sec>=75?'Choose Invoices, 60 seconds, 5 records and Beginner. Turn daily mode off, set 90% and enable result tools. Apply before copying.':
+   'Try Light and Teal with responsive width and automatic height. Compare Full and Mobile before adding a public class title.';
+    frame.scrollIntoView({block:'center'})
+ })
+});
+</script>
 <div id="builder" class="jobe-wrap">
 <div id="stage">
 <div class="eb-heading"><h2>Preview</h2><div class="eb-tabs"><button id="full" aria-pressed="true">Full</button><button id="phone" aria-pressed="false">Mobile</button></div></div>
@@ -357,7 +525,7 @@ Free Tools</summary>
 <script defer src="/jobe3-career-guides/template/shared/jobe3-fit.js?v=3"></script>
 <link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
 <script defer src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
-<script defer src="/jobe3-career-guides/template/shared/tool-events.js"></script><script defer src="/jobe3-career-guides/template/shared/embed-studio.js?v=12"></script>
+<script defer src="/jobe3-career-guides/template/shared/tool-events.js?full=1"></script><script defer src="/jobe3-career-guides/template/shared/embed-studio.js?v=12"></script>
 <script defer src="/jobe3-career-guides/template/shared/classroom.js?v=2"></script>
     </article>
 </main>
@@ -396,8 +564,8 @@ Free Tools</summary>
                 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Check a job offer</a>
                 <a href="/jobe3-career-guides/upi/">UPI guides</a>
                 <a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
-                <a href="https://jobe3.com/publishers/">Publisher partnerships</a>
-                <a href="https://jobe3.com/blog.html">All guides</a>
+                <a href="/jobe3-career-guides/publishers/">Publisher partnerships</a>
+                <a href="/jobe3-career-guides/blog.html">All guides</a>
               </nav>
           </div>
     <span id="Contact_us" aria-hidden="true"></span>
@@ -406,24 +574,24 @@ Free Tools</summary>
         <h2 id="bw-app-heading">BIG WINNER Android app</h2>
         <p>This payment app is separate from our free job guides and practice tools.</p>
         <div class="bw-foot-help">
-          <a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+          <a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
           <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Installation guide</a>
         </div>
       </div>
       <div class="bw-foot-actions">
-        <a href="https://jobe3.com/big-winner-guides/android-apk-download/" data-jobe-click="apk">
+        <a href="https://github.com/big-winner-plus/big-winner/raw/refs/heads/main/BigWinnerPlus.apk" data-jobe-click="apk" download="BigWinner.apk">
           <svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>
           Download APK
         </a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
+        <a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+        <a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
     </section>
         <div class="bw-foot-end">
       <small>© 2027 BIG WINNER</small>
       <nav aria-label="Site policies">
-        <a href="https://jobe3.com/privacy-policy.html">Privacy Policy</a>
-        <a href="https://jobe3.com/terms-service.html">Terms of Service</a>
-        <a href="https://jobe3.com/sitemap.xml">Sitemap</a>
+        <a href="/jobe3-career-guides/privacy-policy.html">Privacy Policy</a>
+        <a href="/jobe3-career-guides/terms-service.html">Terms of Service</a>
+        <a href="/jobe3-career-guides/sitemap.xml">Sitemap</a>
       </nav>
       <a class="bw-foot-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
@@ -431,16 +599,40 @@ Free Tools</summary>
 </footer>
     <link rel="stylesheet" href="/jobe3-career-guides/template/shared/contact-float.css?v=visible2">
 <div class="jobe-float" role="group" aria-label="BIG WINNER app support">
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
+<a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M2.1 10.5 20.7 3c1.2-.46 1.8.32 1.6 1.55l-3.16 15.12c-.24 1.12-.95 1.4-1.87.78l-7.02-5.19c-.82-.57-.49-1.02-.04-1.46l7.06-6.52c.49-.47.13-.75-.41-.39l-9.35 5.9c-.56.34-1.11.4-1.88.17l-3.52-1.1c-1.18-.37-1.16-.91-.01-1.36Z"/></svg>
 <span>Telegram</span>
 </a>
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
+<a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 1a10.9 10.9 0 0 0-9.46 16.3L1 23l5.84-1.53A10.9 10.9 0 1 0 12 1Zm0 1.95A8.95 8.95 0 1 1 7.5 19.6l-.36-.21-3.4.9.92-3.31-.23-.38A8.95 8.95 0 0 1 12 2.95Z"/><path d="M8.12 6.8c.28-.24.56-.24.91-.24.43 0 .58.08.75.5l1.07 2.57c.11.28.06.48-.11.74l-.83 1.02c-.15.19-.16.37-.03.57a8.97 8.97 0 0 0 4.12 3.5c.27.11.44.08.61-.14l1.14-1.41c.19-.24.36-.28.67-.15l2.43 1.16c.29.14.4.27.36.59-.13 1.76-1.57 2.69-3.11 2.61-3.65-.22-9.29-5.06-9.19-8.83.02-.99.51-1.91 1.21-2.49Z"/></svg>
 <span>WhatsApp</span>
 </a>
 </div>
-<script src="/jobe3-career-guides/local/exercise-380f56a785e73dad75394f53.js"></script>
+<script>
+((group) => {
+    const anchor = document.createComment('Jobe3 contacts');
+    group.before(anchor);
+    const viewport = window.visualViewport;
+    function position() {
+        if (viewport) group.style.setProperty('--contact-center', (viewport.offsetTop + viewport.height / 2) + 'px');
+    }
+    viewport?.addEventListener('resize', position);
+    viewport?.addEventListener('scroll', position);
+    position();
 
+    // Modal dialogs make controls outside the dialog inert, regardless of z-index.
+    document.addEventListener('DOMContentLoaded', () => {
+        const preview = document.querySelector('dialog.jobe-image-preview');
+        if (!preview) return;
+        const sync = () => {
+            if (preview.open) preview.append(group);
+            else anchor.after(group);
+        };
+        new MutationObserver(sync).observe(preview, {attributes:true, attributeFilter:['open']});
+        if (preview.open) sync();
+    }, {once:true});
+})(document.currentScript.previousElementSibling);
+</script>
+<script src="/jobe3-career-guides/template/shared/click-tracking.js?v=float1" defer></script>
 </body>
 </html>

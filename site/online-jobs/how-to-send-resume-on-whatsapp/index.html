@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-IN">
-<head><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="connect-src https://s01.jobe3.com/api/v1/_events/tools; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/measure.js" data-root="/jobe3-career-guides/" data-path="/online-jobs/how-to-send-resume-on-whatsapp/" data-origin="https://naukri-jobs.github.io" data-endpoint="https://s01.jobe3.com/api/v1/_events/tools?metrics=1"></script>
+<head><script src="/jobe3-career-guides/site-bridge.js"></script>
     <link rel="icon" sizes="64x64" href="/jobe3-career-guides/favicon.ico">
     <meta charset="utf-8">
         
@@ -9,8 +9,8 @@
     <meta name="description" content="Write a WhatsApp message to HR, attach your CV as a PDF and follow up politely. Try an editable message builder and examples for freshers in India.">
     <link rel="canonical" href="https://jobe3.com/online-jobs/how-to-send-resume-on-whatsapp/">        <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Send a Resume on WhatsApp to HR With Sample Messages","description":"Write a WhatsApp message to HR, attach your CV as a PDF and follow up politely. Try an editable message builder and examples for freshers in India.","inLanguage":"en-IN","url":"https://jobe3.com/online-jobs/how-to-send-resume-on-whatsapp/","mainEntityOfPage":{"@type":"WebPage","@id":"https://jobe3.com/online-jobs/how-to-send-resume-on-whatsapp/"},"datePublished":"2026-12-24T17:53:47+08:00","dateModified":"2026-12-24T17:53:47+08:00"}</script>
         <link rel="stylesheet" href="/jobe3-career-guides/template/shared/content.css">
-                                    <meta name="jobe3-source" content="42998116aa32ccf4487c68aaf05ac6ed07c112ce029bf30c9c14c985cade4528"><meta name="jobe3-static-release" content="d-42998116aa32ccf4"></head>
-<body id="top" class="jobe-reading">
+                                    <script defer src="/jobe3-career-guides/full-site-events.js?full=1"></script></head>
+<body class="jobe-reading">
 <a class="jobe-skip" href="#main-content">Skip to content</a>
 <link rel="stylesheet" href="/jobe3-career-guides/template/shared/main-navigation.css?v=3">
 <nav class="jn" aria-label="Main navigation">
@@ -104,7 +104,7 @@ Payments</summary>
 Guides</summary>
 <div class="jn-sheet jn-wide">
 <div><div class="jn-label">BIG WINNER</div>
-<a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+<a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
 <a href="/jobe3-career-guides/big-winner-guides/">App &amp; account help</a>
 <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Download Android APK</a>
 <a href="/jobe3-career-guides/big-winner-guides/apk-not-installing/">Installation help</a>
@@ -117,7 +117,7 @@ Guides</summary>
 <a href="/jobe3-career-guides/online-jobs/chat-process-interview-questions/">Chat support</a>
 </div>
 <div><div class="jn-label">Resources</div>
-<a href="https://jobe3.com/blog.html">All guides</a>
+<a href="/jobe3-career-guides/blog.html">All guides</a>
 <a href="/jobe3-career-guides/creator-guides/">Creator guides</a>
 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Verify a job offer</a>
 <a href="/jobe3-career-guides/big-winner-guides/upi-fraud-complaint-india/">Report UPI fraud</a>
@@ -160,7 +160,7 @@ Free Tools</summary>
         <header class="jobe-intro">
             <div class="jobe-wrap">
                 <nav class="jobe-breadcrumb" aria-label="Breadcrumb">
-                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="https://jobe3.com/blog.html">Guides</a></li>
+                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="/jobe3-career-guides/blog.html">Guides</a></li>
                     <li><a href="/jobe3-career-guides/online-jobs/">Online Jobs Without Investment in India: Beginner Work Samples</a></li></ol>
                 </nav>
                                                                                 <h1>How to Send a Resume on WhatsApp to HR With Sample Messages</h1>
@@ -258,7 +258,146 @@ Free Tools</summary>
     <div class="wa-actions"><button type="button" class="wa-copy">Copy message</button><span role="status"></span></div>
     <div class="wa-foot">This tool only drafts text. Check the recipient and attach the file yourself. The floating contact buttons reach site support, not a recruiter.</div>
   </div>
-  <script src="/jobe3-career-guides/local/exercise-31128ebd995546851bd09d82.js"></script>
+  <script>(()=>{const host=document.getElementById('application-message');
+const find=selector=>host.querySelector(selector);
+const buttons=[...host.querySelectorAll('.wa-modes button')];
+const inputs=[...host.querySelectorAll('input')];
+const [name,job,hr,ref,proof,date]=inputs;
+const answer=find('#wa-text'), status=find('[role=status]'), undo=find('.wa-undo');
+const hints=[
+    'Use this when a vacancy explicitly invites applications on WhatsApp.',
+    'Reply in the existing chat. Mention the role so HR can match the file to your application.',
+    'Use this after the stated response date. Ask once about the next step, without attaching the CV again.'
+];
+let mode=0;
+const versions=[null,null,null];
+const sample=['Asha Rao','Data Entry Operator','Ms Shah','DE14','I checked duplicate rows in an Excel practice file.','18 December'];
+let example=false;
+let importedExampleName='';
+let fromResume=null;
+const resume=document.querySelector('#resume-builder[data-part-cv]');
+const changedResume=()=>fromResume && (
+    resume.querySelector('[data-field="0"]').value.trim()!==fromResume[0] ||
+    resume.querySelector('[data-field="3"]').value.trim()!==fromResume[1]);
+const reviewResume='Your CV name or role changed. Check this draft or import the current CV details.';
+function hasSample(){
+    return (importedExampleName && name.value.trim()===importedExampleName) ||
+        (example && inputs.some((field,i)=>!field.parentElement.hidden&&field.value===sample[i]));
+}
+function compose(){
+    const [who,role,person,code,line,when]=inputs.map(el=>el.value.trim());
+    const hello=person?'Hello '+person+',':'Hello,';
+    const opening=hello+' I’m '+(who||'[your name]')+'.';
+    const title=(role||'[job title]')+' role'+(code?' (ref '+code+')':'');
+    const evidence=line?' '+line+(/[.?!]$/.test(line)?'':'.'):'';
+    if(mode===2) return opening+' I sent my CV for the '+title+(when?' on '+when.replace(/^on\s+/i,''):'')+'. Could you please let me know if there is an update on the next step? Thank you.';
+    if(mode===1) return opening+' Thank you for getting in touch. As requested, I’ve attached my CV for the '+title+'.'+evidence+' Please let me know if you need any further details.';
+    return opening+' I’m applying for the '+title+'.'+evidence+' I’ve attached my CV for your review. Thank you.';
+}
+function showCount(){
+    const n=answer.value.trim().split(/\s+/).filter(Boolean).length;
+    find('#wa-counter').textContent=n+' word'+(n===1?'':'s')+' · '+answer.value.length+' characters';
+}
+function render(){
+    buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===mode)));
+    find('.wa-hint').textContent=hints[mode];
+    date.parentElement.hidden=mode!==2;
+    proof.parentElement.hidden=mode===2;
+    find('.wa-file').hidden=mode===2;
+    const safe=s=>s.trim().replace(/[^\p{L}\p{M}\p{N}]+/gu,'_').replace(/^_+|_+$/g,'');
+    find('.wa-file div div').textContent=(safe(name.value)||'Your_Name')+'_'+(safe(job.value)||'Job_Title')+'_CV.pdf';
+    const custom=versions[mode];
+    answer.value=custom?custom.text:compose();
+    undo.hidden=!custom;
+    status.textContent=changedResume()?reviewResume:custom&&custom.original!==compose()?'Your edits are preserved. Review the changed details or rebuild the message.':
+        hasSample()?'Example details are still in the fields. Replace them before applying.':'';
+    showCount();
+}
+buttons.forEach((button,i)=>button.onclick=()=>{mode=i;render();});
+inputs.forEach(input=>input.addEventListener('input',()=>{
+    if(input===name||input===job) fromResume=null;
+    render();
+}));
+answer.oninput=()=>{
+    const original=versions[mode]?.original??compose();
+    versions[mode]=answer.value===compose()?null:{text:answer.value,original};
+    undo.hidden=!versions[mode];
+    status.textContent=changedResume()?reviewResume:'';
+    showCount();
+};
+undo.onclick=()=>{versions[mode]=null;render();answer.focus();};
+find('.wa-clear').onclick=()=>{
+    fromResume=null;
+    importedExampleName='';
+    inputs.forEach(input=>input.value='');
+    example=false;versions.fill(null);mode=0;render();name.focus();
+};
+find('.wa-sample').onclick=()=>{
+    if((inputs.some(x=>x.value.trim())||versions.some(Boolean))&&!window.confirm('Replace all fields and edited drafts with the example?'))return;
+    fromResume=null;
+    importedExampleName='';
+    example=true;
+    sample.forEach((v,i)=>inputs[i].value=v);
+    versions.fill(null);render();
+    status.textContent='Example only. Replace the fictional details before applying.';
+};
+const fill=find('.wa-fill');
+if(fill && resume){
+    const cv=resume;
+    fill.onclick=()=>{
+        const source=cv.querySelectorAll('[data-field]');
+        if(!source[0].value.trim()||!source[3].value.trim()){
+            find('.wa-hint').textContent='Enter your name and target role in the resume builder first.';
+            return;
+        }
+        if(example){
+            if(versions.some(Boolean)&&!window.confirm('Replace edited example drafts with your CV details?'))return;
+            inputs.forEach((field,i)=>{if(field.value===sample[i])field.value='';});
+            versions.fill(null);example=false;
+        }
+        name.value=source[0].value;
+        job.value=source[3].value;
+        fromResume=[name.value.trim(),job.value.trim()];
+        importedExampleName=cv.querySelector('[data-sample].is-active') ? name.value.trim() : '';
+        render();
+    };
+    cv.addEventListener('cv-updated',()=>{
+        if(fromResume) status.textContent=changedResume()?reviewResume:
+            (hasSample()?'Example details are still in the fields. Replace them before applying.':'');
+    });
+    cv.addEventListener('cv-cleared',()=>{
+        fromResume=null;
+        importedExampleName='';
+        inputs.forEach(input=>input.value='');example=false;versions.fill(null);mode=0;render();
+    });
+}
+find('.wa-copy').onclick=async()=>{
+    const text=answer.value.trim();
+    if(!text||/\[(your name|job title)\]/i.test(text)){
+        status.textContent='Add your name and job title or edit the draft to replace the placeholders.';
+        if(!name.value.trim())name.focus();
+        else if(!job.value.trim())job.focus();
+        else answer.focus();
+        return;
+    }
+    const edited=versions[mode];
+    if(changedResume() || (edited&&edited.original!==compose())){
+        status.textContent=changedResume()?reviewResume:'Check your edited draft against the new details. Rebuild it or confirm the text before copying.';
+        if(!window.confirm('The fields have changed. Copy the edited message exactly as shown?'))return;
+    }
+    const selected=mode;
+    let copied=false;
+    try{await navigator.clipboard.writeText(text);copied=true;}catch{
+        answer.focus();answer.select();
+        try{copied=document.execCommand('copy');}catch{}
+    }
+    if(copied)host.dispatchEvent(new Event('practice-finish'));
+    if(selected!==mode||answer.value.trim()!==text)return;
+    status.textContent=copied&&hasSample()?'Example copied. Replace fictional details before applying.':copied?(mode===2?'Copied. Check the original chat before pasting.':'Copied. Attach the correct PDF in the recruiter’s chat.'):'Select the text and choose Copy on your device.';
+};
+render();
+host.hidden=false;
+})();</script>
 </section>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     <h2 id="section-2">How to send your resume as a PDF from your phone</h2>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <p>Start by opening the saved PDF on your phone. Read the top of the first page. Check that the role matches this vacancy and that the number and email are current. Scroll to the last line to catch any text cut off during export.</p>
@@ -368,8 +507,8 @@ Free Tools</summary>
                 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Check a job offer</a>
                 <a href="/jobe3-career-guides/upi/">UPI guides</a>
                 <a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
-                <a href="https://jobe3.com/publishers/">Publisher partnerships</a>
-                <a href="https://jobe3.com/blog.html">All guides</a>
+                <a href="/jobe3-career-guides/publishers/">Publisher partnerships</a>
+                <a href="/jobe3-career-guides/blog.html">All guides</a>
               </nav>
           </div>
     <span id="Contact_us" aria-hidden="true"></span>
@@ -378,24 +517,24 @@ Free Tools</summary>
         <h2 id="bw-app-heading">BIG WINNER Android app</h2>
         <p>This payment app is separate from our free job guides and practice tools.</p>
         <div class="bw-foot-help">
-          <a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+          <a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
           <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Installation guide</a>
         </div>
       </div>
       <div class="bw-foot-actions">
-        <a href="https://jobe3.com/big-winner-guides/android-apk-download/" data-jobe-click="apk">
+        <a href="https://github.com/big-winner-plus/big-winner/raw/refs/heads/main/BigWinnerPlus.apk" data-jobe-click="apk" download="BigWinner.apk">
           <svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>
           Download APK
         </a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
+        <a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+        <a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
     </section>
         <div class="bw-foot-end">
       <small>© 2027 BIG WINNER</small>
       <nav aria-label="Site policies">
-        <a href="https://jobe3.com/privacy-policy.html">Privacy Policy</a>
-        <a href="https://jobe3.com/terms-service.html">Terms of Service</a>
-        <a href="https://jobe3.com/sitemap.xml">Sitemap</a>
+        <a href="/jobe3-career-guides/privacy-policy.html">Privacy Policy</a>
+        <a href="/jobe3-career-guides/terms-service.html">Terms of Service</a>
+        <a href="/jobe3-career-guides/sitemap.xml">Sitemap</a>
       </nav>
       <a class="bw-foot-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
@@ -403,18 +542,42 @@ Free Tools</summary>
 </footer>
     <link rel="stylesheet" href="/jobe3-career-guides/template/shared/contact-float.css?v=visible2">
 <div class="jobe-float" role="group" aria-label="BIG WINNER app support">
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
+<a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M2.1 10.5 20.7 3c1.2-.46 1.8.32 1.6 1.55l-3.16 15.12c-.24 1.12-.95 1.4-1.87.78l-7.02-5.19c-.82-.57-.49-1.02-.04-1.46l7.06-6.52c.49-.47.13-.75-.41-.39l-9.35 5.9c-.56.34-1.11.4-1.88.17l-3.52-1.1c-1.18-.37-1.16-.91-.01-1.36Z"/></svg>
 <span>Telegram</span>
 </a>
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
+<a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 1a10.9 10.9 0 0 0-9.46 16.3L1 23l5.84-1.53A10.9 10.9 0 1 0 12 1Zm0 1.95A8.95 8.95 0 1 1 7.5 19.6l-.36-.21-3.4.9.92-3.31-.23-.38A8.95 8.95 0 0 1 12 2.95Z"/><path d="M8.12 6.8c.28-.24.56-.24.91-.24.43 0 .58.08.75.5l1.07 2.57c.11.28.06.48-.11.74l-.83 1.02c-.15.19-.16.37-.03.57a8.97 8.97 0 0 0 4.12 3.5c.27.11.44.08.61-.14l1.14-1.41c.19-.24.36-.28.67-.15l2.43 1.16c.29.14.4.27.36.59-.13 1.76-1.57 2.69-3.11 2.61-3.65-.22-9.29-5.06-9.19-8.83.02-.99.51-1.91 1.21-2.49Z"/></svg>
 <span>WhatsApp</span>
 </a>
 </div>
-<script src="/jobe3-career-guides/local/exercise-380f56a785e73dad75394f53.js"></script>
+<script>
+((group) => {
+    const anchor = document.createComment('Jobe3 contacts');
+    group.before(anchor);
+    const viewport = window.visualViewport;
+    function position() {
+        if (viewport) group.style.setProperty('--contact-center', (viewport.offsetTop + viewport.height / 2) + 'px');
+    }
+    viewport?.addEventListener('resize', position);
+    viewport?.addEventListener('scroll', position);
+    position();
 
-<script type="application/json" id="practice-data">["\/online-jobs\/how-to-send-resume-on-whatsapp\/#application-message"]</script>
+    // Modal dialogs make controls outside the dialog inert, regardless of z-index.
+    document.addEventListener('DOMContentLoaded', () => {
+        const preview = document.querySelector('dialog.jobe-image-preview');
+        if (!preview) return;
+        const sync = () => {
+            if (preview.open) preview.append(group);
+            else anchor.after(group);
+        };
+        new MutationObserver(sync).observe(preview, {attributes:true, attributeFilter:['open']});
+        if (preview.open) sync();
+    }, {once:true});
+})(document.currentScript.previousElementSibling);
+</script>
+<script src="/jobe3-career-guides/template/shared/click-tracking.js?v=float1" defer></script>
+<script type="application/json" id="practice-data">["\/jobe3-career-guides\/online-jobs\/how-to-send-resume-on-whatsapp\/#application-message"]</script>
 <script defer src="/jobe3-career-guides/template/shared/practice-activity.js?v=3"></script>
 </body>
 </html>

@@ -6,7 +6,7 @@
  const frames=()=>[...document.querySelectorAll('iframe[data-jobe3-fit],iframe[data-jobe3-credit]')].filter(f=>{
   try{return new URL(f.src).origin===origin}catch{return false}
  });
- const measured=new WeakSet();const sessions=new WeakMap(),quarantined=new WeakSet();
+ const sessions=new WeakMap(),quarantined=new WeakSet();
  function start(f){
   if(f.hasAttribute('data-jobe3-fit'))f.contentWindow?.postMessage('jobe3:measure:1',origin);
   f.contentWindow?.postMessage('jobe3:check-credit',origin)
@@ -61,9 +61,9 @@
   if(d.type==='jobe3:credit-ready'){
    sessions.set(f,d);inspect(f,true);return
   }
-  if(f.hasAttribute('data-jobe3-fit')&&Number.isInteger(d.height)&&d.height>=100&&d.height<=30000){measured.add(f);if(f.height!==String(d.height))f.height=d.height}
+  if(f.hasAttribute('data-jobe3-fit')&&Number.isInteger(d.height)&&d.height>=100&&d.height<=30000&&f.height!==String(d.height))f.height=d.height
  });
- document.addEventListener('load',e=>{if(e.target.tagName==='IFRAME'&&frames().includes(e.target)){measured.delete(e.target);start(e.target)}},true);
+ document.addEventListener('load',e=>{if(e.target.tagName==='IFRAME'&&frames().includes(e.target))start(e.target)},true);
  let pending=false;
  function schedule(){
   if(pending)return;pending=true;
@@ -75,9 +75,6 @@
      c.target.nodeType===1&&(c.target.matches('a,iframe')||c.target.querySelector('iframe[data-jobe3-credit],iframe[data-jobe3-fit]'))))schedule()
  });
  observer.observe(document.documentElement,{childList:true,subtree:true,attributes:true,characterData:true,attributeFilter:['style','class','hidden','href','aria-hidden','inert','data-jobe-credit']});
- setInterval(()=>{if(!document.hidden)frames().forEach(f=>{
-  inspect(f,true);
-  if(!measured.has(f)&&f.hasAttribute('data-jobe3-fit'))f.contentWindow?.postMessage('jobe3:measure:1',origin)
- })},3000);
+ setInterval(()=>{if(!document.hidden)frames().forEach(f=>inspect(f,true))},3000);
  window[key]=()=>frames().forEach(start);window[key]()
 })();

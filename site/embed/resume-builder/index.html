@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en" data-layout="full" data-tone="rust" data-theme="light">
-<head><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="connect-src https://s01.jobe3.com/api/v1/_events/tools; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/measure.js" data-root="/jobe3-career-guides/" data-path="/embed/resume-builder/" data-origin="https://naukri-jobs.github.io" data-endpoint="https://s01.jobe3.com/api/v1/_events/tools?metrics=1"></script><script src="/jobe3-career-guides/local/embed-options.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Part-time job resume builder</title>
+<head><script src="/jobe3-career-guides/site-bridge.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>Part-time job resume builder</title>
 
-<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-lessons.css?v=2"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-workshop.css?v=1"><meta name="jobe3-source" content="42998116aa32ccf4487c68aaf05ac6ed07c112ce029bf30c9c14c985cade4528"><meta name="jobe3-static-release" content="d-42998116aa32ccf4"></head>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-lessons.css?v=2"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-workshop.css?v=1"><script defer src="/jobe3-career-guides/full-site-events.js?full=1"></script></head>
 <body class="embed" data-practice="resume-builder"><main class="jobe-text">
 <link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
 <script src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
@@ -45,9 +45,24 @@
 <button type="button" class="cv-save" disabled>Download PDF</button><button type="button" class="cv-action">Download CV (.txt)</button><button type="button" class="cv-action">Copy email</button><button type="button" class="cv-action">Clear fields</button>
 <output aria-live="polite"></output>
 </section>
-<script src="/jobe3-career-guides/local/exercise-e7522e8bfa09b146e5d0be15.js"></script>
+<script>
+((f)=>{
+ const fields=[...f.querySelectorAll('input:not([type=radio]),textarea')],buttons=f.querySelectorAll('button.cv-action'),[cv,mail]=f.querySelectorAll('.draft'),status=f.querySelector('output');
+ function update(){
+  const [name,contact,city,role,edu,time,skills,work]=fields.map(x=>x.value.trim());
+  const section=(title,value)=>value?title+'\n'+value:'';
+  cv.textContent=[[name,role,[city,contact].filter(Boolean).join(' | ')].filter(Boolean).join('\n'),section('EDUCATION',edu),section('AVAILABILITY',time),section('SKILLS',skills),section('PROJECTS AND EXPERIENCE',work)].filter(Boolean).join('\n\n')||'Your preview will appear here.';
+  mail.textContent='Subject: Application for '+(role||'[role]')+' — '+(name||'[name]')+'\n\nHello [Hiring Manager],\n\nI am applying for the '+(role||'[role]')+' position. '+(skills?'My skills include '+skills+'. ':'')+(time?'My availability is '+time+'. ':'')+'I have attached my CV. Could you confirm the shift timings and the next step in the selection process?\n\nBest regards,\n'+(name||'[name]')+'\n'+contact;
+  status.textContent='';buttons[0].disabled=buttons[1].disabled=!(name&&contact&&role&&(work||skills||edu));
+ }
+ fields.forEach(x=>x.oninput=update);
+ buttons[0].onclick=()=>{const a=document.createElement('a');a.download='part-time-resume.txt';a.href=URL.createObjectURL(new Blob([cv.textContent],{type:'text/plain;charset=utf-8'}));a.click();document.getElementById('resume-builder').dispatchEvent(new CustomEvent('practice-finish',{bubbles:true}));setTimeout(()=>URL.revokeObjectURL(a.href),30000)};
+ buttons[1].onclick=async()=>{f.querySelector('details').open=true;try{await navigator.clipboard.writeText(mail.textContent);status.textContent='Email copied. Replace the greeting and attach your CV before sending.'}catch{status.textContent='Select the email above to copy it.'}};
+ buttons[2].onclick=()=>{fields.forEach(x=>x.value='');update()};update();
+})(document.currentScript.previousElementSibling);
+</script>
 <script src="/jobe3-career-guides/template/shared/resume-design.js?v=5" defer></script>
-<script defer src="/jobe3-career-guides/template/shared/embed-practice.js?v=5"></script><link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?v=6"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
+<script defer src="/jobe3-career-guides/template/shared/embed-practice.js?v=5"></script><link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?full=1"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
 <script defer src="/jobe3-career-guides/template/shared/resume-builder-plus.js?v=2"></script></main>
 <footer><a target="_blank" rel="noopener noreferrer" href="/jobe3-career-guides/remote-work/part-time-job-resume-india/">Powered by Jobe3 ↗</a></footer>
 <script defer src="/jobe3-career-guides/template/shared/embedded.js?v=5"></script><script defer src="/jobe3-career-guides/template/shared/embed-height.js?v=3"></script></body></html>

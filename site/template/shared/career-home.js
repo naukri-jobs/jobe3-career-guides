@@ -1,7 +1,7 @@
 (() => {
   const oldSection = () => {
     if (/^#(Overview|big-winner-overview|app-guides|brand-guides|Performance|usdt-work|bw-overview-title|app-previews-title|usdt-work-title)$/.test(location.hash))
-      location.replace('https://jobe3.com/big-winner-guides/platform-overview/' + location.search + location.hash);
+      location.replace('/jobe3-career-guides/big-winner-guides/platform-overview/' + location.search + location.hash);
   };
   oldSection();
   window.addEventListener('hashchange', oldSection);
@@ -68,7 +68,7 @@
     const preferred = cities ? '/jobe3-career-guides/part-time-jobs/' : weekend ? '/jobe3-career-guides/upi/weekend-jobs-for-students-india/' :
       shortShift ? planner : letter || partCv ? resume : oneHour || phoneJob ? mobileGuide : shortcuts[q];
     const branded = ['jobe3', 'jobe3 com', 'www jobe3 com', 'big winner', 'bigwinner'].includes(q);
-    const matches = branded ? index.filter(item => item.href === '/jobe3-career-guides/' || item.href === 'https://jobe3.com/big-winner-guides/platform-overview/')
+    const matches = branded ? index.filter(item => item.href === '/' || item.href === '/jobe3-career-guides/big-winner-guides/platform-overview/')
       .sort((a,b) => a.href.length - b.href.length) : index.filter(item=>item.href===preferred || words.every(w=>item.text.includes(w)))
       .sort((a,b)=>Number(b.href===preferred)-Number(a.href===preferred) ||
         Number(b.heading.startsWith(q))-Number(a.heading.startsWith(q)) ||

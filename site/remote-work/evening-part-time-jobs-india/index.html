@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-IN">
-<head><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="connect-src https://s01.jobe3.com/api/v1/_events/tools; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/measure.js" data-root="/jobe3-career-guides/" data-path="/remote-work/evening-part-time-jobs-india/" data-origin="https://naukri-jobs.github.io" data-endpoint="https://s01.jobe3.com/api/v1/_events/tools?metrics=1"></script>
+<head><script src="/jobe3-career-guides/site-bridge.js"></script>
     <link rel="icon" sizes="64x64" href="/jobe3-career-guides/favicon.ico">
     <meta charset="utf-8">
         
@@ -9,8 +9,8 @@
     <meta name="description" content="Compare evening jobs from home with local shifts. Calculate your actual return time and hourly pay after travel, preparation and closing duties.">
     <link rel="canonical" href="https://jobe3.com/remote-work/evening-part-time-jobs-india/">        <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Evening Part-Time Jobs in India After 6 PM: Shift Calculator","description":"Compare evening jobs from home with local shifts. Calculate your actual return time and hourly pay after travel, preparation and closing duties.","inLanguage":"en-IN","url":"https://jobe3.com/remote-work/evening-part-time-jobs-india/","mainEntityOfPage":{"@type":"WebPage","@id":"https://jobe3.com/remote-work/evening-part-time-jobs-india/"},"datePublished":"2026-12-09","dateModified":"2026-12-23T21:45:50+08:00"}</script>
         <link rel="stylesheet" href="/jobe3-career-guides/template/shared/content.css">
-                                    <script defer src="/jobe3-career-guides/local/lesson-start.js"></script><meta name="jobe3-source" content="42998116aa32ccf4487c68aaf05ac6ed07c112ce029bf30c9c14c985cade4528"><meta name="jobe3-static-release" content="d-42998116aa32ccf4"></head>
-<body id="top" class="jobe-reading">
+                                    <script defer src="/jobe3-career-guides/full-site-events.js?full=1"></script></head>
+<body class="jobe-reading">
 <a class="jobe-skip" href="#main-content">Skip to content</a>
 <link rel="stylesheet" href="/jobe3-career-guides/template/shared/main-navigation.css?v=3">
 <nav class="jn" aria-label="Main navigation">
@@ -104,7 +104,7 @@ Payments</summary>
 Guides</summary>
 <div class="jn-sheet jn-wide">
 <div><div class="jn-label">BIG WINNER</div>
-<a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+<a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
 <a href="/jobe3-career-guides/big-winner-guides/">App &amp; account help</a>
 <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Download Android APK</a>
 <a href="/jobe3-career-guides/big-winner-guides/apk-not-installing/">Installation help</a>
@@ -117,7 +117,7 @@ Guides</summary>
 <a href="/jobe3-career-guides/online-jobs/chat-process-interview-questions/">Chat support</a>
 </div>
 <div><div class="jn-label">Resources</div>
-<a href="https://jobe3.com/blog.html">All guides</a>
+<a href="/jobe3-career-guides/blog.html">All guides</a>
 <a href="/jobe3-career-guides/creator-guides/">Creator guides</a>
 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Verify a job offer</a>
 <a href="/jobe3-career-guides/big-winner-guides/upi-fraud-complaint-india/">Report UPI fraud</a>
@@ -160,7 +160,7 @@ Free Tools</summary>
         <header class="jobe-intro">
             <div class="jobe-wrap">
                 <nav class="jobe-breadcrumb" aria-label="Breadcrumb">
-                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="https://jobe3.com/blog.html">Guides</a></li>
+                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="/jobe3-career-guides/blog.html">Guides</a></li>
                     <li><a href="/jobe3-career-guides/remote-work/">Work From Home Jobs in India: Choose by Schedule and Equipment</a></li></ol>
                 </nav>
                                                                                 <h1>Evening Part-Time Jobs in India After 6 PM: Shift Calculator</h1>
@@ -232,7 +232,26 @@ Free Tools</summary>
 <button>Compare hours</button><button type="reset">Reset example</button>
 <output aria-live="polite"></output>
 </form>
-<script src="/jobe3-career-guides/local/exercise-760a437cf7b430db1b038b28.js"></script>
+<script>
+((form)=>{
+ const out=form.querySelector('output');
+ function show(){
+  if(!form.checkValidity()){out.textContent='Enter valid times and non-negative amounts in every field.';return}
+  let [free,limit,start,end,before,after,pay,cost]=Array.from(form.querySelectorAll('input'),x=>x.type==='time'?x.valueAsNumber/60000:x.valueAsNumber);
+  if(free===limit||start===end){out.textContent='Use different start and end times for each window.';return}
+  if(limit<free){limit+=1440;if(start<free&&start<=limit-1440)start+=1440}
+  while(end<start)end+=1440;
+  const first=start-before,last=end+after,minutes=last-first,net=pay-cost;
+  const clock=n=>new Date(((n%1440)+1440)%1440*60000).toISOString().slice(11,16)+(n<0?' (previous day)':n>=2880?' (two days later)':n>=1440?' (next day)':'');
+  const issues=[];
+  if(first<free)issues.push('Start conflict: '+(free-first)+' min too early.');
+  if(last>limit)issues.push('Finish conflict: '+(last-limit)+' min too late.');
+  out.textContent=[issues.join(' ')||'Fits your available hours.',clock(first)+' to '+clock(last)+' IST, '+minutes+' minutes including extra time.','Rs '+net.toFixed(2)+' after costs, or Rs '+(net*60/minutes).toFixed(2)+' per committed hour.'].join('\n');
+ }
+ form.onsubmit=e=>{e.preventDefault();show()};
+ form.oninput=show;form.onreset=()=>setTimeout(show,0);show();
+})(document.currentScript.previousElementSibling);
+</script>
 </div>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    <h2 id="section-3">What changes when a shift runs late?</h2>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <p>Suppose a shop offers 6 pm to 9 pm and you are only free at 6 pm. A 15-minute journey means you need to leave at 5:45 pm. Even a free ride home cannot fix that start-time conflict. Ask for a 6:15 pm start before negotiating the rate.</p>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <p>For a home-based tutoring offer, try 7 pm to 8 pm with ten minutes of preparation, 20 minutes of notes, Rs 200 pay and zero travel costs. The calculator should show 6:50 pm to 8:20 pm and roughly Rs 133 per committed hour. If the last lesson ends at 9:45 pm, add the 20 minutes of notes before promising to finish by 10 pm.</p>
@@ -267,7 +286,7 @@ Free Tools</summary>
                                     <p>Have exactly two hours? <a href="/jobe3-career-guides/part-time-jobs/2-hours-work-from-home-india/">Compare one block with two one-hour sessions</a> before agreeing to a daily quota.</p>
                                                                     <section class="jobe-resource jobe-video" id="video" aria-labelledby="video-title">
                         <h2 id="video-title">Padhai Ke Sath Part Time Job Kaise Kare | Padhai Ke Sath Sath Paise Kaise Kamaye | Student Guide</h2>
-                        <p class="jobe-meta">YouTube channel: Right Info Club</p>                        <iframe data-lesson="https://www.youtube-nocookie.com/embed/LEh1bgUMiKU"
+                        <p class="jobe-meta">YouTube channel: Right Info Club</p>                        <iframe src="https://www.youtube-nocookie.com/embed/LEh1bgUMiKU"
                             title="Padhai Ke Sath Part Time Job Kaise Kare | Padhai Ke Sath Sath Paise Kaise Kamaye | Student Guide" loading="lazy"
                             referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         <p>Use the scheduling advice alongside the article&#039;s checklist for commuting, late finishes and written shift terms.</p>                        <p><strong>From the video description:</strong> This Hindi-language guide discusses part-time roles and ways for students to fit work around classes and exam preparation.</p>                        <a href="https://www.youtube.com/watch?v=LEh1bgUMiKU">Watch on YouTube <span aria-hidden="true">↗</span></a>
@@ -331,8 +350,8 @@ Free Tools</summary>
                 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Check a job offer</a>
                 <a href="/jobe3-career-guides/upi/">UPI guides</a>
                 <a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
-                <a href="https://jobe3.com/publishers/">Publisher partnerships</a>
-                <a href="https://jobe3.com/blog.html">All guides</a>
+                <a href="/jobe3-career-guides/publishers/">Publisher partnerships</a>
+                <a href="/jobe3-career-guides/blog.html">All guides</a>
               </nav>
           </div>
     <span id="Contact_us" aria-hidden="true"></span>
@@ -341,24 +360,24 @@ Free Tools</summary>
         <h2 id="bw-app-heading">BIG WINNER Android app</h2>
         <p>This payment app is separate from our free job guides and practice tools.</p>
         <div class="bw-foot-help">
-          <a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+          <a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
           <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Installation guide</a>
         </div>
       </div>
       <div class="bw-foot-actions">
-        <a href="https://jobe3.com/big-winner-guides/android-apk-download/" data-jobe-click="apk">
+        <a href="https://github.com/big-winner-plus/big-winner/raw/refs/heads/main/BigWinnerPlus.apk" data-jobe-click="apk" download="BigWinner.apk">
           <svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>
           Download APK
         </a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
+        <a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+        <a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
     </section>
         <div class="bw-foot-end">
       <small>© 2027 BIG WINNER</small>
       <nav aria-label="Site policies">
-        <a href="https://jobe3.com/privacy-policy.html">Privacy Policy</a>
-        <a href="https://jobe3.com/terms-service.html">Terms of Service</a>
-        <a href="https://jobe3.com/sitemap.xml">Sitemap</a>
+        <a href="/jobe3-career-guides/privacy-policy.html">Privacy Policy</a>
+        <a href="/jobe3-career-guides/terms-service.html">Terms of Service</a>
+        <a href="/jobe3-career-guides/sitemap.xml">Sitemap</a>
       </nav>
       <a class="bw-foot-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
@@ -366,18 +385,42 @@ Free Tools</summary>
 </footer>
     <link rel="stylesheet" href="/jobe3-career-guides/template/shared/contact-float.css?v=visible2">
 <div class="jobe-float" role="group" aria-label="BIG WINNER app support">
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
+<a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M2.1 10.5 20.7 3c1.2-.46 1.8.32 1.6 1.55l-3.16 15.12c-.24 1.12-.95 1.4-1.87.78l-7.02-5.19c-.82-.57-.49-1.02-.04-1.46l7.06-6.52c.49-.47.13-.75-.41-.39l-9.35 5.9c-.56.34-1.11.4-1.88.17l-3.52-1.1c-1.18-.37-1.16-.91-.01-1.36Z"/></svg>
 <span>Telegram</span>
 </a>
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
+<a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 1a10.9 10.9 0 0 0-9.46 16.3L1 23l5.84-1.53A10.9 10.9 0 1 0 12 1Zm0 1.95A8.95 8.95 0 1 1 7.5 19.6l-.36-.21-3.4.9.92-3.31-.23-.38A8.95 8.95 0 0 1 12 2.95Z"/><path d="M8.12 6.8c.28-.24.56-.24.91-.24.43 0 .58.08.75.5l1.07 2.57c.11.28.06.48-.11.74l-.83 1.02c-.15.19-.16.37-.03.57a8.97 8.97 0 0 0 4.12 3.5c.27.11.44.08.61-.14l1.14-1.41c.19-.24.36-.28.67-.15l2.43 1.16c.29.14.4.27.36.59-.13 1.76-1.57 2.69-3.11 2.61-3.65-.22-9.29-5.06-9.19-8.83.02-.99.51-1.91 1.21-2.49Z"/></svg>
 <span>WhatsApp</span>
 </a>
 </div>
-<script src="/jobe3-career-guides/local/exercise-380f56a785e73dad75394f53.js"></script>
+<script>
+((group) => {
+    const anchor = document.createComment('Jobe3 contacts');
+    group.before(anchor);
+    const viewport = window.visualViewport;
+    function position() {
+        if (viewport) group.style.setProperty('--contact-center', (viewport.offsetTop + viewport.height / 2) + 'px');
+    }
+    viewport?.addEventListener('resize', position);
+    viewport?.addEventListener('scroll', position);
+    position();
 
-<script type="application/json" id="practice-data">["\/remote-work\/evening-part-time-jobs-india\/#section-2"]</script>
+    // Modal dialogs make controls outside the dialog inert, regardless of z-index.
+    document.addEventListener('DOMContentLoaded', () => {
+        const preview = document.querySelector('dialog.jobe-image-preview');
+        if (!preview) return;
+        const sync = () => {
+            if (preview.open) preview.append(group);
+            else anchor.after(group);
+        };
+        new MutationObserver(sync).observe(preview, {attributes:true, attributeFilter:['open']});
+        if (preview.open) sync();
+    }, {once:true});
+})(document.currentScript.previousElementSibling);
+</script>
+<script src="/jobe3-career-guides/template/shared/click-tracking.js?v=float1" defer></script>
+<script type="application/json" id="practice-data">["\/jobe3-career-guides\/remote-work\/evening-part-time-jobs-india\/#section-2"]</script>
 <script defer src="/jobe3-career-guides/template/shared/practice-activity.js?v=3"></script>
 </body>
 </html>

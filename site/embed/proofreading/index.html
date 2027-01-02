@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en" data-layout="full" data-tone="rust" data-theme="light">
-<head><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="connect-src https://s01.jobe3.com/api/v1/_events/tools; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/measure.js" data-root="/jobe3-career-guides/" data-path="/embed/proofreading/" data-origin="https://naukri-jobs.github.io" data-endpoint="https://s01.jobe3.com/api/v1/_events/tools?metrics=1"></script><script src="/jobe3-career-guides/local/embed-options.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>English proofreading</title>
+<head><script src="/jobe3-career-guides/site-bridge.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>English proofreading</title>
 
-<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-lessons.css?v=2"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-workshop.css?v=1"><meta name="jobe3-source" content="42998116aa32ccf4487c68aaf05ac6ed07c112ce029bf30c9c14c985cade4528"><meta name="jobe3-static-release" content="d-42998116aa32ccf4"></head>
+<link rel="stylesheet" href="/jobe3-career-guides/template/shared/embedded.css?v=6"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-lessons.css?v=2"><link rel="stylesheet" href="/jobe3-career-guides/template/shared/embed-workshop.css?v=1"><script defer src="/jobe3-career-guides/full-site-events.js?full=1"></script></head>
 <body class="embed" data-practice="proofreading"><main class="jobe-text">
 <link rel="stylesheet" href="/jobe3-career-guides/template/shared/practice-plus.css?v=1">
 <script src="/jobe3-career-guides/template/shared/practice-config.js?v=3"></script>
@@ -112,7 +112,56 @@
 <button type="reset">Start over</button>
 </form>
 </section>
-<script src="/jobe3-career-guides/local/exercise-fd6537625e81cc51c4fa9e24.js"></script><script defer src="/jobe3-career-guides/template/shared/embed-practice.js?v=5"></script><link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?v=6"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
+<script>
+((root)=>{
+ const form=root.querySelector('form'),items=[...form.querySelectorAll('.item')],out=form.querySelector('output'),retry=form.querySelector('.retry');
+ const normalize=s=>s.trim().replace(/[\u2018\u2019]/g,"'").replace(/\s+/g,' ');
+ const value=q=>normalize(q.querySelector('input').value);
+ const correct=q=>value(q)===normalize(q.dataset.key);
+ function update(){
+   out.textContent=items.filter(value).length+' of '+items.length+' answered';
+   retry.hidden=true;
+   form.querySelectorAll('.subtotal').forEach(s=>s.textContent='');
+ }
+ function edit(q,choice){
+   q.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===choice)));
+   q.querySelector('small').textContent='';
+   update();
+ }
+ items.forEach(q=>{
+   const input=q.querySelector('input');
+   input.oninput=()=>edit(q);
+   q.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+     input.value=b.dataset.choice==='query'?'QUERY':q.querySelector('mark').textContent;
+     edit(q,b);
+   });
+ });
+ function scoreItem(q){
+   const note=q.querySelector('small'),ok=correct(q);
+   note.className=ok?'':'miss';
+   note.textContent=(ok?'Correct. ':'Review. ')+(q.dataset.key==='QUERY'?'Query the client. ':'Answer: '+q.dataset.key+'. ')+q.dataset.why;
+   return ok;
+ }
+ items.forEach(q=>q.scoreItem=()=>scoreItem(q));
+ form.onsubmit=event=>{
+   event.preventDefault();
+   const blank=items.find(q=>!value(q));
+   if(blank){out.textContent='Complete item '+blank.querySelector('input').id.split('-')[1]+' before scoring.';blank.querySelector('small').textContent='Enter a replacement or choose Keep or Query.';blank.querySelector('input').focus();return}
+   items.forEach(scoreItem);
+   form.querySelectorAll('fieldset').forEach(f=>f.querySelector('.subtotal').textContent=[...f.querySelectorAll('.item')].filter(correct).length+' / 4 correct');
+   const total=items.filter(correct).length;
+   out.textContent=total+' / 12 correct. '+(total===12?'All three briefs checked.':'Read the notes above or retry only the missed items.');
+   window.lab?.score(total,12,total+' / 12 edits',0,items.filter(q=>!correct(q)).map(q=>q.dataset.why));
+   retry.hidden=total===12;out.focus();
+ };
+ retry.onclick=()=>{
+   const missed=items.filter(q=>!correct(q));
+   for(const q of missed){q.querySelector('input').value='';edit(q)}
+   missed[0]?.querySelector('input').focus();
+ };
+ form.onreset=()=>setTimeout(()=>{items.forEach(q=>edit(q));items[0].querySelector('input').focus()},0);
+})(document.currentScript.previousElementSibling);
+</script><script defer src="/jobe3-career-guides/template/shared/embed-practice.js?v=5"></script><link rel="stylesheet" href="/jobe3-career-guides/template/shared/p0.css"><script defer src="/jobe3-career-guides/template/shared/tool-events.js?full=1"></script><script defer src="/jobe3-career-guides/template/shared/practice-results.js?v=7"></script>
 </main>
 <footer><a target="_blank" rel="noopener noreferrer" href="/jobe3-career-guides/freelance-work/online-proofreading-jobs/">Powered by Jobe3 ↗</a></footer>
 <script defer src="/jobe3-career-guides/template/shared/embedded.js?v=5"></script><script defer src="/jobe3-career-guides/template/shared/embed-height.js?v=3"></script></body></html>

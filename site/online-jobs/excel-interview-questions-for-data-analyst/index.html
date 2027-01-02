@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en-IN">
-<head><meta name="robots" content="index,follow"><meta http-equiv="Content-Security-Policy" content="connect-src https://s01.jobe3.com/api/v1/_events/tools; object-src 'none'; base-uri 'none'; form-action 'none'"><script src="/jobe3-career-guides/measure.js" data-root="/jobe3-career-guides/" data-path="/online-jobs/excel-interview-questions-for-data-analyst/" data-origin="https://naukri-jobs.github.io" data-endpoint="https://s01.jobe3.com/api/v1/_events/tools?metrics=1"></script>
+<head><script src="/jobe3-career-guides/site-bridge.js"></script>
     <link rel="icon" sizes="64x64" href="/jobe3-career-guides/favicon.ico">
     <meta charset="utf-8">
         
@@ -9,8 +9,8 @@
     <meta name="description" content="Solve 14 Excel tasks on orders and refunds, check each formula and practise six data analyst interview answers. Download the free Excel workbook with solutions.">
     <link rel="canonical" href="https://jobe3.com/online-jobs/excel-interview-questions-for-data-analyst/">        <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Excel Interview Questions for Data Analysts With a Practice Test","description":"Solve 14 Excel tasks on orders and refunds, check each formula and practise six data analyst interview answers. Download the free Excel workbook with solutions.","inLanguage":"en-IN","url":"https://jobe3.com/online-jobs/excel-interview-questions-for-data-analyst/","mainEntityOfPage":{"@type":"WebPage","@id":"https://jobe3.com/online-jobs/excel-interview-questions-for-data-analyst/"},"datePublished":"2026-12-24T11:38:44+00:00","dateModified":"2026-12-24T11:42:43+00:00"}</script>
         <link rel="stylesheet" href="/jobe3-career-guides/template/shared/content.css">
-                                    <meta name="jobe3-source" content="42998116aa32ccf4487c68aaf05ac6ed07c112ce029bf30c9c14c985cade4528"><meta name="jobe3-static-release" content="d-42998116aa32ccf4"></head>
-<body id="top" class="jobe-reading">
+                                    <script defer src="/jobe3-career-guides/full-site-events.js?full=1"></script></head>
+<body class="jobe-reading">
 <a class="jobe-skip" href="#main-content">Skip to content</a>
 <link rel="stylesheet" href="/jobe3-career-guides/template/shared/main-navigation.css?v=3">
 <nav class="jn" aria-label="Main navigation">
@@ -104,7 +104,7 @@ Payments</summary>
 Guides</summary>
 <div class="jn-sheet jn-wide">
 <div><div class="jn-label">BIG WINNER</div>
-<a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+<a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
 <a href="/jobe3-career-guides/big-winner-guides/">App &amp; account help</a>
 <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Download Android APK</a>
 <a href="/jobe3-career-guides/big-winner-guides/apk-not-installing/">Installation help</a>
@@ -117,7 +117,7 @@ Guides</summary>
 <a href="/jobe3-career-guides/online-jobs/chat-process-interview-questions/">Chat support</a>
 </div>
 <div><div class="jn-label">Resources</div>
-<a href="https://jobe3.com/blog.html">All guides</a>
+<a href="/jobe3-career-guides/blog.html">All guides</a>
 <a href="/jobe3-career-guides/creator-guides/">Creator guides</a>
 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Verify a job offer</a>
 <a href="/jobe3-career-guides/big-winner-guides/upi-fraud-complaint-india/">Report UPI fraud</a>
@@ -160,7 +160,7 @@ Free Tools</summary>
         <header class="jobe-intro">
             <div class="jobe-wrap">
                 <nav class="jobe-breadcrumb" aria-label="Breadcrumb">
-                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="https://jobe3.com/blog.html">Guides</a></li>
+                    <ol><li><a href="/jobe3-career-guides/">Home</a></li><li><a href="/jobe3-career-guides/blog.html">Guides</a></li>
                     <li><a href="/jobe3-career-guides/online-jobs/">Online Jobs Without Investment in India: Beginner Work Samples</a></li></ol>
                 </nav>
                                                                                 <h1>Excel Interview Questions for Data Analysts With a Practice Test</h1>
@@ -533,7 +533,288 @@ Free Tools</summary>
  </details>
  </section>
 <script type="application/json" id="da-data">{"orders":[["Order","Week","Channel","Gross (INR)"],["O01","W1","Web",800],["O02","W1","Store",1200],["O03","W1","Web",900],["O04","W1","Store",1100],["O05","W2","Web",700],["O06","W2","Web",800],["O07","W2","Store",950],["O08","W2","Web",550],["O09","W2","Store",600],["O10","W2","Web",900]],"refunds":[["Refund","Order","INR","Status"],["R01","O02",200,"Paid"],["R02","O06",500,"Paid"],["R03","O06",200,"Paid"],["R04","O08",400,"Paid"],["R04","O08",400,"Repeat"],["R05","O09",300,"Pending"]],"tasks":[["F6","Paid refunds per order","=SUMIFS($D$19:$D$24,$C$19:$C$24,B6,$E$19:$E$24,\"Paid\")","Match the order in B6 and require Paid. Fill down to F15.","Sum the money in D, using C to match the order and E to keep only settled refunds. The dollar signs lock the six export rows. B6 moves with the order. F6 is 0. In F11, both R02 and R03 belong to O06, so the result is ₹700. A first-match lookup would miss ₹200."],["G6","Net sales per order","=E6-F6","Subtract the refund you just calculated. Fill down to G15.","Each row still represents one order. Take its gross value in E and deduct its paid refund in F once. G6 is ₹800. Check O06 at G11. It should retain only ₹100. A negative result would be worth investigating before you publish."],["D28","W1 orders","=COUNTIF(C6:C15,\"W1\")","Count order rows for the first week.","Column C on the order table identifies the week. Since B6:B15 contains one row per completed order, the four matches give four orders. Counting rows after a join to refunds could count O06 twice."],["D29","W2 orders","=COUNTIF(C6:C15,\"W2\")","Use the same order table for W2.","The six W2 rows include O09 even though its refund is pending. The order was completed. The increase is (6 − 4) \/ 4 = 50%. That figure measures volume alone."],["D30","W1 gross sales","=SUMIF(C6:C15,\"W1\",E6:E15)","Filter by week, sum the original order amounts.","SUMIF tests the week in C and adds the corresponding gross amount from E. ₹800 + ₹1,200 + ₹900 + ₹1,100 gives ₹4,000. Keep this total as a control when you bring in refunds."],["D31","W2 gross sales","=SUMIF(C6:C15,\"W2\",E6:E15)","Use E for gross sales. Save G for net sales.","The six order amounts total ₹4,500. Gross sales grew by ₹500, or 12.5%. Dividing gross sales by orders also reveals a smaller basket, down from ₹1,000 to ₹750."],["D32","W1 net sales","=SUMIF(C6:C15,\"W1\",G6:G15)","Sum the net column for W1.","G already accounts for paid refunds. Summing it gives ₹3,800. Cross-check against ₹4,000 less ₹200 on O02. Deducting that ₹200 again would understate sales."],["D33","W2 net sales","=SUMIF(C6:C15,\"W2\",G6:G15)","Sum the net column for W2.","The two affected orders are O06 and O08. Their paid refunds total ₹1,100, leaving ₹3,400. A result of ₹3,000 suggests the repeated R04 was included. ₹3,100 suggests the pending R05 was deducted."],["D34","Change in net sales","=D33-D32","Subtract the earlier week from the later week.","₹3,400 less ₹3,800 is −₹400. A separate check gives the same answer. Gross rose by ₹500 and paid refunds rose by ₹900. The difference is −₹400. Using ABS would hide the direction."],["D35","W2 net per order","=D33\/D29","Use all completed W2 orders as the denominator.","Divide ₹3,400 by six to get ₹566.67 per completed order. Keep the full value and display two decimals. W1 was ₹3,800 \/ 4 = ₹950. The overall average would be ₹7,200 \/ 10, since the two weeks have different order counts."],["D36","W2 share of orders refunded","=COUNTIFS(C6:C15,\"W2\",F6:F15,\"\u003E0\")\/D29","Count W2 orders with a positive paid refund. Divide by W2 orders.","COUNTIFS counts two orders with money returned, even though there were three paid refund events in W2. Two divided by six is 33.33%. Use a percentage format. Counting events instead gives a misleading 50%."],["D37","W2 refund value share","=SUMIF(C6:C15,\"W2\",F6:F15)\/D31","Divide W2 paid refund rupees by W2 gross rupees.","₹1,100 divided by ₹4,500 is 24.44%. D36 gives each order equal weight. D37 measures the value returned for every rupee sold. A single large refund can move the second metric sharply."],["D38","W2 Web net sales","=SUMIFS(G6:G15,C6:C15,\"W2\",D6:D15,\"Web\")","Use both the week and channel as conditions.","SUMIFS adds net sales from G only where C is W2 and D is Web. The four orders contribute ₹700, ₹100, ₹150 and ₹900. The result is ₹1,850. Using E would give gross Web sales of ₹2,950."],["D39","W2 Store net sales","=SUMIFS(G6:G15,C6:C15,\"W2\",D6:D15,\"Store\")","Calculate Store independently, then compare both channels with D33.","O07 and O09 contribute ₹950 and ₹600. Store net is ₹1,550. Add the Web figure to get ₹3,400, the W2 control total. An independent SUMIFS can expose an unclassified channel that subtraction from the total would hide."]],"round":[["Before combining the exports, what would you check first?",["Both files have the same number of rows.","Order IDs are unique in Orders and each refund maps to an order.","Both files are sorted by amount."],1,"I would check the unit of each row first. Orders has one row per order. Refunds can have several events for one order. I would check for orphan order IDs and duplicate refund IDs before summing anything."],["O06 appears twice in the refund export. How much belongs to it?",["₹500, the first result","₹200, the last result","₹700, two distinct paid events"],2,"R02 and R03 have different refund IDs and both are paid. I would keep both and use SUMIFS. A lookup that returns a single row would understate the refund."],["The same R04 is present twice. What would you do?",["Use the paid row once and keep the repeat for audit.","Delete both rows because the ID repeats.","Use both because both amounts are positive."],0,"The export identifies the second occurrence as a repeat. I would retain the original data and exclude that row from the total. With no status or reliable event key, I would confirm the duplicate with the source team first."],["A manager says the W2 refund rate is 50%. How do you respond?",["Accept it because there are three paid events.","Report 24.44% of orders as refunded.","Clarify the unit. Two of six orders had paid refunds."],2,"Three events relate to two orders. The share of orders with a paid refund is 33.33%. The share of gross value refunded is 24.44%. I would label the denominator next to either figure."],["Why are net sales lower even though orders rose?",["A marketing campaign must have failed.","Gross rose by ₹500 but paid refunds rose by ₹900.","The pending payment reduced net sales by ₹300."],1,"Net sales fell by ₹400. The increase in paid refunds exceeded the gain in gross sales. I would inspect the reasons for O06 and O08 before attributing the change to product quality or a campaign."],["R05 clears tomorrow. What should change in this report?",["Keep the original snapshot and show ₹3,100 in a refreshed W2 cohort view.","Silently overwrite the original report.","Move the entire O09 order into the next week."],0,"I would preserve the figures as of the original cut-off. In a refreshed view by order week, the extra ₹300 reduces W2 net from ₹3,400 to ₹3,100. A cash-flow report would require the actual settlement date."]]}</script>
-<script src="/jobe3-career-guides/local/exercise-6aa575e27d5b839221fa8518.js"></script>
+<script>(()=>{// Small, bounded evaluator for the training sheets and analyst interview. No script evaluation.
+function calculateSheet(raw,book=null,current=0){
+ const sheets=book||[raw];
+ const cache=new Map(),visiting=new Set(),fail=(s='#VALUE!')=>{throw Error(s)};
+ const numeric=x=>{if(typeof x==='boolean')return +x;if(x===''||x==null)return 0;return Number.isFinite(+x)?+x:fail()};
+ const upper=x=>String(x).toUpperCase(),flat=x=>[x].flat(3);
+ function compare(a,op,b){
+  if(typeof a==='string'&&typeof b==='string'){a=upper(a);b=upper(b)}
+  return {'=':a===b,'<>':a!==b,'<':a<b,'>':a>b,'<=':a<=b,'>=':a>=b}[op]
+ }
+ function criterion(a,b){
+  const [,op,target]=String(b).match(/^(<>|>=|<=|>|<|=)?(.*)$/s);
+  return compare(a,op||'=',typeof a==='number'&&target!==''&&isFinite(target)?+target:target)
+ }
+ const sum=r=>r.reduce((a,b)=>a+b,0),mean=r=>r.length?sum(r)/r.length:fail('#DIV/0!');
+ const day=v=>{const d=Date.parse(v+'T00:00:00Z');return isFinite(d)&&new Date(d).toISOString().slice(0,10)===v?d/86400000:fail()};
+ const iso=d=>new Date(d*86400000).toISOString().slice(0,10),weekday=d=>((d+3)%7+7)%7+1;
+ function call(fn,args){
+  const [a,b,c,d,e]=args,nums=flat(args).filter(x=>typeof x==='number'),sorted=nums.slice().sort((x,y)=>x-y);
+  const ix=(v,l)=>flat(l).findIndex(x=>compare(x,'=',v));
+  switch(fn){
+   case 'ABS':return Math.abs(numeric(a));
+   case 'SMALL':return flat(a).filter(x=>typeof x==='number').sort((x,y)=>x-y)[numeric(b)-1]??fail('#NUM!');
+   case 'YEAR':return new Date(day(a)*86400000).getUTCFullYear();
+   case 'DAY':return new Date(day(a)*86400000).getUTCDate();
+   case 'CONCAT':return flat(args).join('').slice(0,512);
+   case 'SUM':return sum(nums);
+   case 'AVERAGE':return mean(nums);
+   case 'MIN':return sorted[0]??0;
+   case 'MAX':return sorted.at(-1)??0;
+   case 'COUNT':return nums.length;
+   case 'COUNTA':return flat(args).filter(x=>x!=='').length;
+   case 'MEDIAN':return mean(sorted.slice(Math.floor((nums.length-1)/2),Math.floor(nums.length/2)+1));
+   case 'LARGE':return sorted[nums.length-b]??fail('#NUM!');
+   case 'ROUND':{const m=10**numeric(b);return Math.sign(a)*Math.round((Math.abs(a)+Number.EPSILON)*m)/m}
+   case 'IF':return a?b:c;
+   case 'OR':return flat(args).some(Boolean);
+   case 'AND':return flat(args).every(Boolean);
+   case 'SUMIF':case 'COUNTIF':case 'AVERAGEIF':case 'SUMIFS':case 'COUNTIFS':{
+    const multi=fn.endsWith('S'),count=fn.startsWith('COUNT');
+    const values=flat(multi?a:c??a),pairs=multi?args.slice(count?0:1):[a,b];
+    if(!pairs.length||pairs.length%2)fail();
+    let filtered=values;
+    const tests=[];
+    for(let i=0;i<pairs.length;i+=2){const column=flat(pairs[i]);if(column.length!==values.length)fail();tests.push([column,pairs[i+1]])}
+    filtered=values.filter((_,i)=>tests.every(([col,v])=>criterion(col[i],v)));
+    if(count)return filtered.length;
+    const n=filtered.filter(x=>typeof x==='number');return fn==='AVERAGEIF'?mean(n):sum(n)
+   }
+   case 'MATCH':if(c!==0)fail('#MODE!');return ix(a,b)<0?fail('#N/A'):ix(a,b)+1;
+   case 'INDEX':return a[b-1]?.[(c??1)-1]??fail('#REF!');
+   case 'VLOOKUP':if(d!==false&&d!==0)fail('#MODE!');return (b.find(r=>compare(r[0],'=',a))??fail('#N/A'))[c-1]??fail('#REF!');
+   case 'XLOOKUP':if(e&&e!==0)fail('#MODE!');return ix(a,b)<0?(d??fail('#N/A')):flat(c)[ix(a,b)]??fail('#REF!');
+   case 'TRIM':return String(a).trim().replace(/ +/g,' ');
+   case 'UPPER':return upper(a);
+   case 'LOWER':return String(a).toLowerCase();
+   case 'PROPER':return String(a).toLowerCase().replace(/\b[a-z]/g,x=>upper(x));
+   case 'LEN':return String(a).length;
+   case 'LEFT':return String(a).slice(0,b??1);
+   case 'RIGHT':return b===0?'':String(a).slice(-(b??1));
+   case 'SUBSTITUTE':if(String(a).length*Math.max(1,String(c).length)>40000)fail();return b===''?a:String(a).split(String(b)).join(String(c));
+   case 'DAYS':return day(a)-day(b);
+   case 'MONTH':return new Date(day(a)*86400000).getUTCMonth()+1;
+   case 'WEEKDAY':return b===2?weekday(day(a)):weekday(day(a))%7+1;
+   case 'EOMONTH':{const dt=new Date(day(a)*86400000);dt.setUTCMonth(dt.getUTCMonth()+1+Math.trunc(numeric(b)),0);return iso(dt/86400000)}
+   case 'NETWORKDAYS':{let x=day(a),y=day(b),n=0;if(Math.abs(x-y)>3660)fail('#NUM!');for(let z=Math.min(x,y);z<=Math.max(x,y);z++)if(weekday(z)<6)n++;return x>y?-n:n}
+   case 'WORKDAY':{let x=day(a),n=Math.trunc(numeric(b));if(Math.abs(n)>3660)fail('#NUM!');while(n){x+=Math.sign(n);if(weekday(x)<6)n-=Math.sign(n)}return iso(x)}
+   default:fail('#NAME?')
+  }
+ }
+ function parse(s,sheet){
+  const tokens=s.trim().slice(1).replace(/[\u201c\u201d]/g,'"').split(/("[^"]*")/).map((p,i)=>i%2?p:p.replace(/\$/g,'').replace(/;/g,',').toUpperCase()).join('').match(/"(?:[^"]|"")*"|[A-Z]+[0-9]*|(?:\d+\.?\d*|\.\d+)|<>|>=|<=|[^\s]/g)||[];
+  let i=0;
+  const take=x=>tokens[i]===x&&++i,need=x=>take(x)||fail('#FORMULA!');
+  function atom(){
+   if(take('-'))return -numeric(atom());
+   if(take('(')){const n=expr();need(')');return n}
+   let v=tokens[i++]??fail('#FORMULA!');
+   let source=sheet;
+   if(take('!')){
+    source=['SUMMARY','SALES','RETURNS'].indexOf(v);
+    if(!book||!sheets[source])fail('#REF!');
+    v=tokens[i++];if(!/^[A-E][1-6]$/.test(v))fail('#REF!')
+   }
+   if(v.startsWith('"')&&v.length>=2)return v.slice(1,-1).replace(/""/g,'"');
+   if(!isNaN(+v))return +v;
+   if(v==='TRUE'||v==='FALSE')return v==='TRUE';
+   if(/^[A-Z]+\d+$/.test(v)){
+    if(!take(':'))return cell(v,source);
+    const end=tokens[i++];if(!Object.hasOwn(sheets[source],v)||!Object.hasOwn(sheets[source],end))fail('#REF!');
+    const a=[];for(let r=Number(v.slice(1));r<=Number(end.slice(1));r++){const line=[];for(let j=v.charCodeAt(0);j<=end.charCodeAt(0);j++)line.push(cell(String.fromCharCode(j)+r,source));a.push(line)}
+    return a
+   }
+   need('(');const args=[];
+   if(!take(')')){do{args.push(tokens[i]===','?undefined:expr())}while(take(','));need(')')}
+   const result=call(v,args);if(typeof result==='string'&&result.length>512)fail();return result
+  }
+  const precedence={'=':1,'<>':1,'<':1,'>':1,'<=':1,'>=':1,'&':2,'+':3,'-':3,'*':4,'/':4};
+  function expr(min=1){
+   let a=atom();
+   while(precedence[tokens[i]]>=min){
+    const op=tokens[i++],b=expr(precedence[op]+1);
+    if(precedence[op]===1)a=compare(a,op,b);
+    else if(op==='&'){a=String(a)+String(b);if(a.length>512)fail()}
+    else{const x=numeric(a),y=numeric(b);a=op==='+'?x+y:op==='-'?x-y:op==='*'?x*y:y?x/y:fail('#DIV/0!')}
+   }
+   return a
+  }
+  const result=expr();if(i!==tokens.length||Array.isArray(result))fail('#FORMULA!');return result
+ }
+ function cell(address,sheet=current){const id=sheet+":"+address;
+  if(!Object.hasOwn(sheets[sheet],address))fail('#REF!');
+  if(visiting.has(id))fail('#CYCLE!');
+  if(cache.has(id)){const value=cache.get(id);if(value instanceof Error)throw value;return value}
+  visiting.add(id);
+  try{const s=sheets[sheet][address],value=s.trim().startsWith('=')?parse(s,sheet):/^-?\d+(\.\d+)?$/.test(s)?Number(s):s;
+   if(typeof value==='number'&&!isFinite(value))fail('#NUM!');
+   cache.set(id,value);return value
+  }catch(e){cache.set(id,e);throw e}finally{visiting.delete(id)}
+ }
+ return id=>{try{const v=cell(id);return typeof v==='boolean'?upper(v):typeof v==='number'?String(+v.toPrecision(12)):String(v??'')}catch(e){return e.message.startsWith('#')?e.message:'#VALUE!'}}
+}
+const $=id=>document.getElementById('da-'+id);
+const lab=document.getElementById('analyst-lab'), mock=document.getElementById('analyst-mock');
+const {orders,refunds,tasks,round}=JSON.parse($('data').textContent);
+const fields=new Map([...lab.querySelectorAll('[data-cell]')].map(el=>[el.dataset.cell,el]));
+const base={}, solution={},groups=[], owner={};
+for(const [rows,start] of [[orders,5],[refunds,18]]){
+ rows.forEach((row,i)=>row.forEach((value,j)=>base[String.fromCharCode(66+j)+(start+i)]=String(value)));
+}
+function shift(formula,delta){
+ return formula.replace(/"[^"]*"|(\$?[A-Z]+)(\$?)(\d+)/gi,(token,col,fixed,row)=>
+   !col||fixed?token:col+(Number(row)+delta));
+}
+tasks.forEach(([address,name,formula],i)=>{
+ const cells=i<2?orders.slice(1).map((_,n)=>address[0]+(6+n)):[address];
+ groups.push(cells);
+ cells.forEach((id,j)=>{owner[id]=i;solution[id]=shift(formula,j)});
+});
+const cases=[base,{...base,C10:'W1',E7:'1440',E14:'840',D12:'Web',D13:'Store',D19:'95',D21:'90',D22:'120',E24:'Paid'},
+ {...base,C9:'W2',D10:'Store',D14:'Web',E6:'520',E10:'950',C19:'O01',D19:'130',C20:'O10',C21:'O10',D20:'230',D22:'270',E21:'Pending',C24:'O04',E24:'Paid'}];
+const keys=cases.map(source=>calculateSheet({...source,...solution}));
+const same=(a,b)=>a!==''&&Number.isFinite(+a)&&Math.abs(+a-Number(b))<0.000001;
+const storageKey='jobe3.analyst.v1';
+let active='F6',done=[],finished=false;
+function save(){
+ try{localStorage.setItem(storageKey,JSON.stringify(Object.fromEntries([...fields].map(([id,el])=>[id,el.value]))))}catch{}
+}
+try{
+ const saved=JSON.parse(localStorage.getItem(storageKey));
+ for(const [id,el] of fields)if(typeof saved?.[id]==='string')el.value=saved[id].slice(0,240);
+}catch{}
+function select(id,focus=false){
+ fields.get(active).classList.remove('da-current');
+ active=id;
+ const field=fields.get(id);
+ field.classList.add('da-current');
+ if($('formula').value!==field.value)$('formula').value=field.value;
+ $('formula').setAttribute('aria-label','Formula for '+id);
+ const i=owner[id];
+ $('picker').value=tasks[i][0];
+ $('ref').textContent=id;
+ $('tip').textContent=tasks[i][3];
+ $('explain').href='#da-answer-'+(i+1);
+ $('fill').hidden=i>=2;
+ $('fill').textContent='Fill down '+id[0]+'6:'+id[0]+'15';
+ $('msg').textContent=field.value.trim() ? field.nextElementSibling.textContent+' · '+field.title : '';
+ if(focus){
+   const field=focus==='bar'?$('formula'):fields.get(id);
+   field.focus({preventScroll:true});
+   field.scrollIntoView({block:'center',inline:'center'});
+   field.select();
+ }
+}
+function grade(edited){
+ const input=Object.fromEntries([...fields].map(([id,el])=>[id,el.value.trim()]));
+ const trials=cases.map(source=>calculateSheet({...source,...input}));
+ const passed=new Set();
+ for(const [id,el] of fields){
+   const expr=input[id],value=trials[0](id);
+   let error='';
+   if(!expr)error='Enter a formula.';
+   else if(!expr.startsWith('=')||!/[a-z]\$?\d/i.test(expr))error='Use = and a cell reference.';
+   else if(value.startsWith('#'))error=value+' Check the formula and its references.';
+   else if(!same(value,keys[0](id)))error='Check the range, filters and inputs.';
+   else if(trials.some((calc,k)=>!same(calc(id),keys[k](id))))error='This matches once. Check references against changing orders.';
+   else passed.add(id);
+   const shown=!expr?'':isFinite(+value)&&value!==''?(+value).toLocaleString('en-IN',{style:['D36','D37'].includes(id)?'percent':'decimal',maximumFractionDigits:2}):value;
+   el.title=!expr?'':error||'Correct';
+   el.setAttribute('aria-invalid',String(!!expr&&!!error));
+   el.nextElementSibling.textContent=expr?(error?'Retry · ':'✓ ')+shown:'';
+   el.nextElementSibling.title=el.title;
+ }
+ done=groups.map(ids=>ids.every(id=>passed.has(id)));
+ const score=done.filter(Boolean).length;
+ $('progress').value=score;
+ $('score').textContent=score+' / 14 correct';
+ $('card').textContent='';
+ select(active);
+ if($('mark').disabled && $('total').textContent){
+   $('total').textContent=$('total').textContent.split('correct.')[0]+'correct. '+$('score').textContent+' in Excel. Read the sample responses above.';
+ }
+ if(edited){
+   save();
+   if(score===14&&!finished){finished=true;lab.dispatchEvent(new Event('practice-finish'));showScore()}
+ }
+}
+function showScore(){
+ const missed=tasks.filter((_,i)=>!done[i]).map(t=>t[0]);
+ $('card').textContent=missed.length?$('score').textContent+'. Revisit '+missed.join(', ')+'. Finish both filled columns before checking the summary.':'14 / 14 correct. W2 net sales fell by ₹400. Now explain the difference in the mock interview.';
+}
+for(const [id,el] of fields){
+ el.addEventListener('focus',()=>select(id));
+ el.addEventListener('input',()=>grade(true));
+ el.addEventListener('keydown',e=>{
+   if(e.key!=='Enter')return;
+   e.preventDefault();
+   const ids=[...fields.keys()],next=ids[ids.indexOf(id)+1];
+   if(next)select(next,true);else{showScore();$('card').scrollIntoView({block:'center'})}
+ });
+}
+$('formula').oninput=e=>{fields.get(active).value=e.target.value;grade(true)};
+$('formula').onkeydown=e=>{
+ if(e.key!=='Enter')return;
+ e.preventDefault();
+ if(owner[active]<2)$('fill').click();
+ else if(fields.get(active).title!=='Correct')$('formula').select();
+ else if(done.every(Boolean))showScore();
+ else $('next').click();
+};
+$('picker').onchange=e=>select(e.target.value,'bar');
+$('fill').onclick=()=>{
+ const start=active[0]+'6',formula=fields.get(start).value.trim();
+ if(!formula.startsWith('=')){select(start,'bar');$('msg').textContent='Start with a formula in '+start+'.';return}
+ const ids=groups[owner[start]];
+ if(ids.slice(1).some(id=>fields.get(id).value.trim())&&!confirm('Replace the formulas below '+start+'?'))return;
+ ids.forEach((id,i)=>fields.get(id).value=shift(formula,i));
+ grade(true);
+ const misses=ids.filter(id=>fields.get(id).getAttribute('aria-invalid')==='true');
+ $('msg').textContent=misses.length?'Review '+misses.join(', ')+'. Lock the refund ranges with $.':'All ten rows are correct.';
+};
+$('next').onclick=()=>{
+ const i=done.findIndex(x=>!x);
+ if(i<0){showScore();$('card').scrollIntoView({block:'center'});return}
+ select(groups[i].find(id=>fields.get(id).title!=='Correct'),'bar');
+};
+$('explain').onclick=()=>{document.querySelector($('explain').hash).open=true};
+document.querySelectorAll('[data-return]').forEach(a=>a.onclick=e=>{e.preventDefault();select(a.dataset.return,'bar')});
+$('review').onclick=showScore;
+$('reset').onclick=()=>{
+ if(!confirm('Clear all 32 formula cells on this device?'))return;
+ fields.forEach(el=>el.value='');finished=false;active='F6';grade(false);save();select('F6','bar');
+};
+grade(false);
+const questions=[...mock.querySelectorAll('fieldset')];
+const answers=()=>questions.map(q=>q.querySelector(':checked'));
+function count(){$('count').textContent=answers().filter(Boolean).length+' / 6 answered'}
+mock.onchange=()=>{count();$('total').textContent=''};
+$('mark').onclick=()=>{
+ const choices=answers(),first=choices.indexOf(null);
+ if(first>=0){$('total').textContent='Answer question '+(first+1)+' first.';questions[first].querySelector('input').focus();return}
+ let score=0;
+ questions.forEach((q,i)=>{
+   const n=round[i][2],pass=+choices[i].value===n;
+   if(pass)score++;
+   q.querySelectorAll('input').forEach((el,j)=>{el.disabled=true;el.parentElement.classList.toggle('right',j===n);el.parentElement.classList.toggle('wrong',el.checked&&!pass)});
+   const model=q.querySelector('.da-model');
+   model.hidden=false;
+   model.firstElementChild.textContent=pass?'Correct.':'Review the highlighted answer.';
+ });
+ $('total').textContent=score+' / 6 interview answers correct. '+$('score').textContent+' in Excel. Read the sample responses above.';
+ $('mark').disabled=true;
+ mock.dispatchEvent(new Event('practice-finish'));
+ $('total').scrollIntoView({block:'center'});
+};
+$('retry').onclick=()=>{
+ mock.querySelectorAll('input').forEach(el=>{el.disabled=false;el.checked=false;el.parentElement.classList.remove('right','wrong')});
+ mock.querySelectorAll('.da-model').forEach(el=>el.hidden=true);
+ $('mark').disabled=false;$('total').textContent='';count();mock.scrollIntoView({block:'start'});
+};
+count();
+})();</script>
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     <h2 id="section-3">How would you explain the sales decline in 30 seconds?</h2>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                             <p>“We completed six orders this week, up from four. Gross sales rose by ₹500, but we paid ₹900 more in refunds against those orders. That left ₹3,400 in net sales, down ₹400. I would check the reasons for the two affected Web orders and compare both weeks at the same age before calling this a trend.”</p>
@@ -644,8 +925,8 @@ Free Tools</summary>
                 <a href="/jobe3-career-guides/remote-work/verify-online-job-offers/">Check a job offer</a>
                 <a href="/jobe3-career-guides/upi/">UPI guides</a>
                 <a href="/jobe3-career-guides/embed-tools/">Embed tools</a>
-                <a href="https://jobe3.com/publishers/">Publisher partnerships</a>
-                <a href="https://jobe3.com/blog.html">All guides</a>
+                <a href="/jobe3-career-guides/publishers/">Publisher partnerships</a>
+                <a href="/jobe3-career-guides/blog.html">All guides</a>
               </nav>
           </div>
     <span id="Contact_us" aria-hidden="true"></span>
@@ -654,24 +935,24 @@ Free Tools</summary>
         <h2 id="bw-app-heading">BIG WINNER Android app</h2>
         <p>This payment app is separate from our free job guides and practice tools.</p>
         <div class="bw-foot-help">
-          <a href="https://jobe3.com/big-winner-guides/platform-overview/">Platform overview</a>
+          <a href="/jobe3-career-guides/big-winner-guides/platform-overview/">Platform overview</a>
           <a href="/jobe3-career-guides/big-winner-guides/android-apk-download/">Installation guide</a>
         </div>
       </div>
       <div class="bw-foot-actions">
-        <a href="https://jobe3.com/big-winner-guides/android-apk-download/" data-jobe-click="apk">
+        <a href="https://github.com/big-winner-plus/big-winner/raw/refs/heads/main/BigWinnerPlus.apk" data-jobe-click="apk" download="BigWinner.apk">
           <svg width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 14v3h14v-3"/></svg>
           Download APK
         </a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
-        <a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
+        <a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">↗</span></a>
+        <a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>      </div>
     </section>
         <div class="bw-foot-end">
       <small>© 2027 BIG WINNER</small>
       <nav aria-label="Site policies">
-        <a href="https://jobe3.com/privacy-policy.html">Privacy Policy</a>
-        <a href="https://jobe3.com/terms-service.html">Terms of Service</a>
-        <a href="https://jobe3.com/sitemap.xml">Sitemap</a>
+        <a href="/jobe3-career-guides/privacy-policy.html">Privacy Policy</a>
+        <a href="/jobe3-career-guides/terms-service.html">Terms of Service</a>
+        <a href="/jobe3-career-guides/sitemap.xml">Sitemap</a>
       </nav>
       <a class="bw-foot-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
     </div>
@@ -679,18 +960,42 @@ Free Tools</summary>
 </footer>
     <link rel="stylesheet" href="/jobe3-career-guides/template/shared/contact-float.css?v=visible2">
 <div class="jobe-float" role="group" aria-label="BIG WINNER app support">
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
+<a href="https://www.zzejob.com/" data-jobe-click="support" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on Telegram (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M2.1 10.5 20.7 3c1.2-.46 1.8.32 1.6 1.55l-3.16 15.12c-.24 1.12-.95 1.4-1.87.78l-7.02-5.19c-.82-.57-.49-1.02-.04-1.46l7.06-6.52c.49-.47.13-.75-.41-.39l-9.35 5.9c-.56.34-1.11.4-1.88.17l-3.52-1.1c-1.18-.37-1.16-.91-.01-1.36Z"/></svg>
 <span>Telegram</span>
 </a>
-<a href="https://jobe3.com/#Contact_us" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
+<a href="https://urlgo.net/t/f11ld39" data-jobe-click="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Contact BIG WINNER app support on WhatsApp (opens in a new tab)">
 <svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path fill-rule="evenodd" d="M12 1a10.9 10.9 0 0 0-9.46 16.3L1 23l5.84-1.53A10.9 10.9 0 1 0 12 1Zm0 1.95A8.95 8.95 0 1 1 7.5 19.6l-.36-.21-3.4.9.92-3.31-.23-.38A8.95 8.95 0 0 1 12 2.95Z"/><path d="M8.12 6.8c.28-.24.56-.24.91-.24.43 0 .58.08.75.5l1.07 2.57c.11.28.06.48-.11.74l-.83 1.02c-.15.19-.16.37-.03.57a8.97 8.97 0 0 0 4.12 3.5c.27.11.44.08.61-.14l1.14-1.41c.19-.24.36-.28.67-.15l2.43 1.16c.29.14.4.27.36.59-.13 1.76-1.57 2.69-3.11 2.61-3.65-.22-9.29-5.06-9.19-8.83.02-.99.51-1.91 1.21-2.49Z"/></svg>
 <span>WhatsApp</span>
 </a>
 </div>
-<script src="/jobe3-career-guides/local/exercise-380f56a785e73dad75394f53.js"></script>
+<script>
+((group) => {
+    const anchor = document.createComment('Jobe3 contacts');
+    group.before(anchor);
+    const viewport = window.visualViewport;
+    function position() {
+        if (viewport) group.style.setProperty('--contact-center', (viewport.offsetTop + viewport.height / 2) + 'px');
+    }
+    viewport?.addEventListener('resize', position);
+    viewport?.addEventListener('scroll', position);
+    position();
 
-<script type="application/json" id="practice-data">["\/online-jobs\/excel-interview-questions-for-data-analyst\/#analyst-lab","\/online-jobs\/excel-interview-questions-for-data-analyst\/#analyst-mock"]</script>
+    // Modal dialogs make controls outside the dialog inert, regardless of z-index.
+    document.addEventListener('DOMContentLoaded', () => {
+        const preview = document.querySelector('dialog.jobe-image-preview');
+        if (!preview) return;
+        const sync = () => {
+            if (preview.open) preview.append(group);
+            else anchor.after(group);
+        };
+        new MutationObserver(sync).observe(preview, {attributes:true, attributeFilter:['open']});
+        if (preview.open) sync();
+    }, {once:true});
+})(document.currentScript.previousElementSibling);
+</script>
+<script src="/jobe3-career-guides/template/shared/click-tracking.js?v=float1" defer></script>
+<script type="application/json" id="practice-data">["\/jobe3-career-guides\/online-jobs\/excel-interview-questions-for-data-analyst\/#analyst-lab","\/jobe3-career-guides\/online-jobs\/excel-interview-questions-for-data-analyst\/#analyst-mock"]</script>
 <script defer src="/jobe3-career-guides/template/shared/practice-activity.js?v=3"></script>
 </body>
 </html>

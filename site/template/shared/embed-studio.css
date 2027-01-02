@@ -111,9 +111,6 @@ body:has(#widget-library) .jobe-lead{font-size:17px}
 .eb-jump a{display:grid;align-items:center;padding:4px 2px;text-align:center;flex:1;font-size:13px}
 #builder .eb-size{grid-template-columns:1fr 1fr}
 #builder #stage .eb-heading{margin-bottom:6px}
-@media(max-width:480px){
- #builder #stage .eb-heading{justify-content:flex-start;gap:clamp(10px,4vw,18px)}
-}
 .wl-filter input{width:100%}
 .wl-filter div{display:grid;grid-template-columns:1fr 1fr;width:100%}
 #widget-library button{padding-inline:4px}

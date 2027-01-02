@@ -10,29 +10,9 @@ window.createTypingRace=({root,get,modes,active,reset,focusInput,path,track,entr
  const go=()=>requestAnimationFrame(()=>{if(!active())root.scrollIntoView({block:'start',behavior:'instant'})});
  const names={speed:'English speed',words:'Fix a typo',codes:'Number codes'};
  const score=r=>r.wpm.toFixed(1)+' WPM · '+pct(r.accuracy)+'%';
- const preview=(()=>{try{return window.parent!==window&&/^\/embed-tools\/?$/.test(parent.location.pathname)}catch{return false}})();
+ const preview=(()=>{try{return window.parent!==window&&(parent.location.pathname==='/jobe3-career-guides/embed-tools/'||parent.location.pathname.startsWith('/jobe3-career-guides/settings/'))}catch{return false}})();
  const privateMode=!!modes&&window.lab.config.card==='Off';
- const localOnly=true;
- // Opt-in readiness and server acknowledgements for the isolated partner check.
- // Never forward a score, visitor, session, ticket or typed text to the parent.
- const partner=modes && document.body.dataset.partnerOrigin;
- let reviewing=false;
- function notifyReview(event){
-  if(reviewing)parent.postMessage({type:'jobe3:challenge:1',event},partner);
- }
- if(partner && parent!==window) addEventListener('message',e=>{
-  if(e.source!==parent || e.origin!==partner || e.data!=='jobe3:challenge-check:1')return;
-  reviewing=true;
-  const styles=[...document.querySelectorAll('link[rel="stylesheet"]')];
-  const ready=!localOnly && !modes.hidden && typeof get('challenge')?.onclick==='function'
-   && typeof window.jobeTypingCore?.scorer==='function' && typeof window.finishTool==='function'
-   && ['typing-embed.css','typing-challenge.css'].every(name=>styles.some(link=>new URL(link.href).pathname.endsWith('/'+name)))
-   && styles.every(link=>{
-    // A failed request can still leave a CSSStyleSheet whose rules are unreadable.
-    try{return link.sheet?.cssRules.length>0}catch{return false}
-   });
-  notifyReview(ready?'ready':'unavailable');
- });
+ const localOnly=preview||privateMode;
  let visitor,turn,boardVersion=0,temporary=false;
  const management=()=>temporary?' Storage blocked. Manage it before closing this page.':'';
  function identify(){
@@ -49,9 +29,9 @@ window.createTypingRace=({root,get,modes,active,reset,focusInput,path,track,entr
  }
  async function api(action,params={}){
   if(localOnly)throw new Error('Preview');
-  const controller=new AbortController(),timer=window.JobeApi ? null : setTimeout(()=>controller.abort(),6500);
+  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6500);
   try{
-   const response=await fetch('/_events/typing-race',{method:'POST',credentials:'omit',referrerPolicy:'strict-origin',
+   const response=await fetch('/jobe3-career-guides/_events/typing-race',{method:'POST',credentials:'omit',referrerPolicy:'strict-origin',
     headers:{'Content-Type':'application/json','X-Jobe-Typing':'1'},signal:controller.signal,keepalive:true,
     body:JSON.stringify({action,visitor:identify(),source:modes?'embed':'site',...params})});
    const result=await response.json();
@@ -227,10 +207,8 @@ window.createTypingRace=({root,get,modes,active,reset,focusInput,path,track,entr
    // The first request can queue on a cold connection. Use its acknowledgement
    // as an upper bound for when the server actually started this round.
    t.acknowledged=performance.now();
-   if(t===turn && session.run && t.settings.seconds===15)notifyReview('start');
    return session;
   }).catch(e=>{
-   if(t===turn && t.settings.seconds===15)notifyReview('unconfirmed');
    if(e.status===409||e.status===400&&t.settings.day)t.expired=true;
    return null;
   });
@@ -389,7 +367,6 @@ window.createTypingRace=({root,get,modes,active,reset,focusInput,path,track,entr
   });
   t.result.then(result=>{
    if(t!==turn||preview)return;
-   if(t.settings.seconds===15)notifyReview(result?.ticket?'finish':'unconfirmed');
    if(pending)get('invite').disabled=get('wa-invite').disabled=false;
    if(!result?.ticket){
     hidden('invite',true);hidden('wa-invite',true);
