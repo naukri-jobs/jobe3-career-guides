@@ -24,14 +24,24 @@
  }
  function priceAfterCoupons(){
    if(inputs.some(i=>!i.value||!i.validity.valid)||inputs[0].valueAsNumber<=0)
-     return 'Enter a positive price up to ₹99,99,999 and two rates from 0 to 100. Use up to two decimal places.';
+     return 'Enter a positive price up to ₹99,99,999 and rates from 0 to 100. Use up to two decimal places.';
    const [price,first,second]=inputs.map(i=>Math.round(i.valueAsNumber*100));
    const intermediate=Math.round(price*(10000-first)/10000);
    const final=Math.round(intermediate*(10000-second)/10000);
    // Only the once-rounded comparison can exceed the safe integer range.
    const once=Number((BigInt(price)*BigInt(10000-first)*BigInt(10000-second)+50000000n)/100000000n);
    const money=n=>'₹'+(n/100).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
-   return 'After first '+money(intermediate)+' · Final '+money(final)+' · Saved '+money(price-final)+
+   // Preserve the original three-field lesson if served from a previous HTML cache.
+   let comparison='';
+   if(inputs.length===4){
+     const flatRate=Math.round(inputs[3].valueAsNumber*100);
+     const flat=Math.round(price*(10000-flatRate)/10000);
+     const gap=Math.abs(final-flat);
+     const verdict=gap===0?'Both offers cost the same.':
+       (flat<final?'Single discount wins by ':'Two coupons win by ')+money(gap)+'.';
+     comparison='Single price '+money(flat)+' · '+verdict+' ';
+   }
+   return comparison+'After first '+money(intermediate)+' · Final '+money(final)+' · Saved '+money(price-final)+
      ' ('+((price-final)*100/price).toFixed(2)+'%). Rounded only at the end: '+money(once)+'.';
  }
  function calculate(){
