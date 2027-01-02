@@ -11,6 +11,13 @@
      return 'Check the source. Fill each date or enter a whole number from 0 to 9,999,999.';
    const [a,b,c,d,e]=inputs.map(i=>i.valueAsNumber);
    switch(section.dataset.example){
+     case 'credit-note-reconciliation-excel':{
+       if(!a)return 'Enter the original invoice amount before applying credits.';
+       const credits=b+c, paid=d+e, remaining=a-credits-paid;
+       const note=credits>a?'Credits exceed invoice. Check the reference.':
+         remaining<0?'Review overpayment':remaining?'Outstanding':'Settled';
+       return 'Credits INR '+fmt(credits)+' · Paid INR '+fmt(paid)+' · Balance INR '+fmt(remaining)+' · '+note;
+     }
      case 'excel-invoice-ageing-report':{
        if(!c)return 'Closed · no open balance';
        const overdue=Math.max(0,(b-a)/day);
